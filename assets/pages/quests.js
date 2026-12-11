@@ -5,6 +5,8 @@ import { scenarioFlag } from '../lib/save.js';
 const fmt = n => n.toLocaleString('en-US');
 const stars = n => '★'.repeat(n) + '☆'.repeat(Math.max(0, 3 - n));
 const short = name => name.split(':')[0];
+// Game text is hard-wrapped for the in-game window; reflow it, keeping blank-line paragraph breaks.
+const flow = t => t.split(/\n\s*\n/).map(p => p.replace(/\s*\n\s*/g, ' ').trim()).filter(Boolean);
 
 // Status of one quest in the save: reported / in progress / missed / not started.
 function status(q, rec, s, fc) {
@@ -18,10 +20,12 @@ function status(q, rec, s, fc) {
 export async function render(root) {
   const save = progressOn() ? getSave().parsed : null;
   const data = await getJSON('data/quests.json');
+  const quests = data.quests.filter(x => x.counts);   // the 12 that never count are hidden
   const fcLabel = '1st Chapter (carried over)';
-  const groups = [...data.chapters.map((c, i) => ({ label: short(c), test: q => !q.fc && q.chapter === i })),
+  const groups = [...data.chapters.map((c, i) => ({ label: short(c), test: q => !q.fc && q.chapter === i }))
+      .filter(g => quests.some(g.test)),
     { label: fcLabel, test: q => q.fc }];
-  const all = [...data.quests.map(q => ({ ...q, fc: false })), ...data.questsFC.map(q => ({ ...q, fc: true }))];
+    const all = [...quests.map(q => ({ ...q, fc: false })), ...data.questsFC.map(q => ({ ...q, fc: true }))];
   const byId = Object.fromEntries(data.quests.map(q => [q.id, q]));
   const rec = save ? {
     live: Object.fromEntries(save.quests.map(r => [r.id, r])),
@@ -67,9 +71,7 @@ export async function render(root) {
           h('div', { class: 'muted' }, [x.client, x.fc ? '1st Chapter' : short(data.chapters[x.chapter] || ''), x.main ? 'Main' : 'Side']
             .filter(Boolean).join(' · ')),
           parent ? h('div', { class: 'muted small-note' }, `Continues “${parent.name}”`) : null,
-          !x.fc && !x.counts ? h('div', { class: 'muted small-note' }, x.notCountedReason === 'part'
-            ? 'Not counted for “Complete and report all quests”: it is reported along with the quest it continues.'
-            : 'Not counted for “Complete and report all quests”: the game never marks it as reported.') : null),
+          ),
         h('div', { class: 'quest-meta' },
           h('span', { class: 'stars', title: `Importance ${x.importance}` }, stars(x.importance)),
           x.bp ? h('span', { class: 'tag' }, `${x.bp} BP`) : null,
@@ -77,10 +79,10 @@ export async function render(root) {
           s ? h('span', { class: `tag status status-${s.kind}` }, s.text) : null)),
       desc || log.length ? h('details', {},
         h('summary', {}, 'Description and journal (spoilers)'),
-        desc ? h('p', { class: 'qtext' }, desc.text) : null,
+        desc ? flow(desc.text).map(para => h('p', { class: 'qtext' }, para)) : null,
         log.length ? h('ul', { class: 'steps' }, log.map(p => {
           const done = r && (r.stepMask >>> p.step) & 1;
-          return h('li', { class: done ? 'step-done' : '' }, p.text.replace(/^★\s*/, ''));
+          return h('li', { class: done ? 'step-done' : '' }, flow(p.text.replace(/^★\s*/, '')).join(' '));
         })) : null) : null);
   }
 
@@ -104,20 +106,18 @@ export async function render(root) {
   let note = '';
   const fcNote = h('span', {});
   if (save) {
-    const live = data.quests.filter(x => rec.live[x.id]?.reported);
-    const counted = data.quests.filter(x => x.counts);
-    const countedDone = counted.filter(x => rec.live[x.id]?.done).length;
+    const live = quests.filter(x => rec.live[x.id]?.done);
     const fcDone = data.questsFC.filter(x => rec.fc[x.id]?.reported).length;
     note = h('p', { class: 'note' },
-      `Your save: ${live.length} of ${data.quests.length} quests reported (${fmt(live.reduce((a, x) => a + x.bp, 0))} BP from them); `,
-      `${countedDone} of ${counted.length} count toward “Complete and report all quests”.`,
+      `Your save: ${live.length} of ${quests.length} quests reported (${fmt(live.reduce((a, x) => a + x.bp, 0))} BP from them).`,
       fcNote);
     fcNote.textContent = ` ${fcDone} of ${data.questsFC.length} 1st Chapter quests were carried over as reported.`;
   }
 
   root.append(
     h('h2', {}, 'Quests'),
-    h('p', { class: 'lead' }, `All ${data.quests.length} quests in the 2nd Chapter. ${data.quests.filter(x => x.counts).length} of them count toward the “Complete and report all quests” objective, and missing any one makes it unreachable.`),
+    h('p', { class: 'lead' }, `The ${quests.length} quests that count toward “Complete and report all quests”. Missing any one makes it unreachable. `,
+      `(${data.quests.length - quests.length} more are hidden: continuation parts reported with their main quest, and two Floating City quests the game never marks as reported.)`),
     h('label', { class: 'switch inline', for: 'fc-toggle' }, fcToggle, h('span', { class: 'track' }),
       `Show the ${data.questsFC.length} 1st Chapter quests a cleared save carries over`),
     note,
