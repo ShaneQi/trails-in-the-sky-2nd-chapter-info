@@ -1,0 +1,4866 @@
+{
+ "source": "table_en.pac: t_notemenu NoteCookItem / NoteCookRecipe / NoteCookCategory / NoteCookChara (Recipe Book), t_shop (shops that sell each dish), t_tips / t_help (cooking text)",
+ "tips": [
+  "You can use ingredients listed in your Recipe Book to cook meals. New recipes can be learned by tasting dishes.",
+  "When you successfully cook a dish for the first time, you gain special bonuses such as parameter boosts for all party members and additional support EXP.",
+  "Peculiar dishes resulting from cooking failures have slightly weaker effects, but they offer unique properties compared to regular dishes.",
+  "*Cooking certain dishes may even inspire you to discover new recipes."
+ ],
+ "counters": {
+  "success": 52,
+  "peculiar": 53
+ },
+ "categories": [
+  {
+   "id": 1,
+   "name": "Standard Menu"
+  },
+  {
+   "id": 2,
+   "name": "Specialty Menu"
+  },
+  {
+   "id": 3,
+   "name": "Customized Dishes"
+  }
+ ],
+ "dishes": [
+  {
+   "row": 0,
+   "category": 2,
+   "dish": {
+    "id": 2100,
+    "name": "Nature's Font",
+    "description": "A soda full of aromatic extracts, evoking the blessings of nature."
+   },
+   "peculiar": {
+    "id": 2200,
+    "name": "Sticky Water",
+    "description": "A beverage whose appeal comes from its unusual viscosity."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "Max HP +60 for all allies",
+   "ingredients": [
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 1
+    },
+    {
+     "id": 2004,
+     "name": "Royal Leaf",
+     "count": 1
+    },
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 1
+    },
+    {
+     "id": 2024,
+     "name": "Bear Claw",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Phyllis' Kitchen"
+   ]
+  },
+  {
+   "row": 1,
+   "category": 1,
+   "dish": {
+    "id": 2101,
+    "name": "Herb Sandwich",
+    "description": "A fresh-tasting, herbaceous sandwich perfect for breakfast."
+   },
+   "peculiar": {
+    "id": 2201,
+    "name": "Magical Sandwich",
+    "description": "An herbaceous sandwich whose strong fragrance sharpens the mind."
+   },
+   "customized": {
+    "id": 2300,
+    "name": "Ham & Egg Feast",
+    "description": "Estelle's specialty: a sandwich stuffed with ham and eggs."
+   },
+   "customized_by": [
+    "Estelle"
+   ],
+   "effect": "STR +3 for all allies",
+   "ingredients": [
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 1
+    },
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 1
+    },
+    {
+     "id": 2034,
+     "name": "Monster Meat",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Air-Letten - Cafeteria",
+    "Baral Coffee House",
+    "Phyllis' Kitchen"
+   ]
+  },
+  {
+   "row": 2,
+   "category": 1,
+   "dish": {
+    "id": 2102,
+    "name": "Jam Cookie",
+    "description": "A baked cookie topped with jams of varying tastes and colors."
+   },
+   "peculiar": {
+    "id": 2202,
+    "name": "Exploding Cookie",
+    "description": "A nuisance of a cookie that bursts into pieces when thrown."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "DEF +3 for all allies",
+   "ingredients": [
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 1
+    },
+    {
+     "id": 2006,
+     "name": "Fresh Milk",
+     "count": 1
+    },
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 1
+    },
+    {
+     "id": 2015,
+     "name": "Azelia Fruit",
+     "count": 1
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Rinon's General Goods",
+    "Sadie's Flower Shop",
+    "Irene's Flower Shop"
+   ]
+  },
+  {
+   "row": 3,
+   "category": 1,
+   "dish": {
+    "id": 2103,
+    "name": "Azelia Kiss",
+    "description": "A drink with a light kick characteristic of azelia fruit."
+   },
+   "peculiar": {
+    "id": 2203,
+    "name": "Red Liquid",
+    "description": "A gag-inducing substance inexplicably infused with orbal energy."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ATS +3 for all allies",
+   "ingredients": [
+    {
+     "id": 2015,
+     "name": "Azelia Fruit",
+     "count": 1
+    },
+    {
+     "id": 2020,
+     "name": "Century-Old Liquor",
+     "count": 1
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Lavantar Casino & Bar",
+    "Priam's Drink Shop"
+   ]
+  },
+  {
+   "row": 4,
+   "category": 1,
+   "dish": {
+    "id": 2104,
+    "name": "Roasted Fish Belly",
+    "description": "An indulgent dish made with specially selected fatty fish."
+   },
+   "peculiar": {
+    "id": 2204,
+    "name": "Crispy Fish Belly",
+    "description": "Fish stomach that's been deep fried to a crunchy, comfy crisp."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ADF +3 for all allies",
+   "ingredients": [
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 1
+    },
+    {
+     "id": 2024,
+     "name": "Bear Claw",
+     "count": 1
+    },
+    {
+     "id": 2036,
+     "name": "Monster Fish Meat",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "The Kingfisher Inn",
+    "Aqua Rossa Bar"
+   ]
+  },
+  {
+   "row": 5,
+   "category": 2,
+   "dish": {
+    "id": 2105,
+    "name": "Sea Breeze Soup",
+    "description": "A simple, unpretentious dish containing lightly salted pasta."
+   },
+   "peculiar": {
+    "id": 2205,
+    "name": "Tempest Soup",
+    "description": "A soup with an array of off-putting flavors thrown together."
+   },
+   "customized": {
+    "id": 2304,
+    "name": "Breeze Basil Pasta",
+    "description": "A fragrant pasta that pairs exquisitely with a dry white wine."
+   },
+   "customized_by": [
+    "Scherazard"
+   ],
+   "effect": "Support EXP +300 for all allies",
+   "ingredients": [
+    {
+     "id": 2004,
+     "name": "Royal Leaf",
+     "count": 1
+    },
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 1
+    },
+    {
+     "id": 2040,
+     "name": "Plump Fish Meat",
+     "count": 1
+    },
+    {
+     "id": 2028,
+     "name": "Monster Shell",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Aqua Rossa Bar"
+   ]
+  },
+  {
+   "row": 6,
+   "category": 2,
+   "dish": {
+    "id": 2106,
+    "name": "Ocean Froth",
+    "description": "A seafood delicacy whose squishy roe lends an addictive texture."
+   },
+   "peculiar": {
+    "id": 2206,
+    "name": "Calm Tide",
+    "description": "Fish roe with a restrained flavor profile for mainstream tastes."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "Max HP +80 for all allies",
+   "ingredients": [
+    {
+     "id": 2016,
+     "name": "Dragon Beans",
+     "count": 1
+    },
+    {
+     "id": 2019,
+     "name": "Ten-Year Miso",
+     "count": 1
+    },
+    {
+     "id": 2020,
+     "name": "Century-Old Liquor",
+     "count": 1
+    },
+    {
+     "id": 2038,
+     "name": "Monster Roe",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "The White Magnolia"
+   ]
+  },
+  {
+   "row": 7,
+   "category": 2,
+   "dish": {
+    "id": 2107,
+    "name": "Seaside Paradise",
+    "description": "An extravagant paella loaded with fresh seafood."
+   },
+   "peculiar": {
+    "id": 2207,
+    "name": "Befuddling Plot",
+    "description": "A paella overloaded with spices, drowning out everything else."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "STR +4 for all allies",
+   "ingredients": [
+    {
+     "id": 2000,
+     "name": "Crisp Onion",
+     "count": 1
+    },
+    {
+     "id": 2002,
+     "name": "Dirty Carrot",
+     "count": 1
+    },
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 1
+    },
+    {
+     "id": 2018,
+     "name": "Tri-Colored Brown Rice",
+     "count": 1
+    },
+    {
+     "id": 2032,
+     "name": "Monster Tail",
+     "count": 1
+    },
+    {
+     "id": 2036,
+     "name": "Monster Fish Meat",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "The White Magnolia"
+   ]
+  },
+  {
+   "row": 8,
+   "category": 1,
+   "dish": {
+    "id": 2108,
+    "name": "Minnow's Keep",
+    "description": "A plate of slowly steamed fish in an impeccably salted crust."
+   },
+   "peculiar": {
+    "id": 2208,
+    "name": "Minnow's Bastion",
+    "description": "A fish plate with such a hard crust, opening it is a challenge."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "DEF +4 for all allies",
+   "ingredients": [
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 1
+    },
+    {
+     "id": 2022,
+     "name": "Girderfish",
+     "count": 1
+    },
+    {
+     "id": 2027,
+     "name": "Monster Fang",
+     "count": 1
+    },
+    {
+     "id": 2036,
+     "name": "Monster Fish Meat",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Gurune Gate - Cafeteria",
+    "Air-Letten - Cafeteria"
+   ]
+  },
+  {
+   "row": 9,
+   "category": 1,
+   "dish": {
+    "id": 2109,
+    "name": "Toasty Potato Wedges",
+    "description": "The crispy exterior locks the heat inside, keeping them very hot."
+   },
+   "peculiar": {
+    "id": 2209,
+    "name": "Ice Cold Potatoes",
+    "description": "Fried potatoes that have been cooled down to the point of excess."
+   },
+   "customized": {
+    "id": 2310,
+    "name": "Thunderous Potato Soup",
+    "description": "Agate's specialty: simple, stomach-filling combat rations."
+   },
+   "customized_by": [
+    "Agate"
+   ],
+   "effect": "ATS +4 for all allies",
+   "ingredients": [
+    {
+     "id": 2001,
+     "name": "Flaky Potato",
+     "count": 2
+    },
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 1
+    },
+    {
+     "id": 2010,
+     "name": "Black Pepper",
+     "count": 1
+    },
+    {
+     "id": 2017,
+     "name": "Olive Oil",
+     "count": 1
+    },
+    {
+     "id": 2026,
+     "name": "Monster Horn",
+     "count": 1
+    },
+    {
+     "id": 2030,
+     "name": "Monster Seed",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Cafeteria",
+    "Sanktheim Gate - Cafeteria"
+   ]
+  },
+  {
+   "row": 10,
+   "category": 1,
+   "dish": {
+    "id": 2110,
+    "name": "Royal Gelato",
+    "description": "A popular gelato flavor that's sweet, but not overly rich."
+   },
+   "peculiar": {
+    "id": 2210,
+    "name": "Breakdown Gelato",
+    "description": "A lightly flavored gelato that melts in the blink of an eye."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ADF +4 for all allies",
+   "ingredients": [
+    {
+     "id": 2006,
+     "name": "Fresh Milk",
+     "count": 2
+    },
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 1
+    },
+    {
+     "id": 2013,
+     "name": "Ripe Apple",
+     "count": 2
+    },
+    {
+     "id": 2014,
+     "name": "Passion Orange",
+     "count": 2
+    },
+    {
+     "id": 2030,
+     "name": "Monster Seed",
+     "count": 1
+    },
+    {
+     "id": 2031,
+     "name": "Monster Powder",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Cafeteria",
+    "Sorbet's Ice Cream Shop"
+   ]
+  },
+  {
+   "row": 11,
+   "category": 2,
+   "dish": {
+    "id": 2111,
+    "name": "Young Lady Platter",
+    "description": "An opulent lunch that offers a taste of how the nobility eats."
+   },
+   "peculiar": {
+    "id": 2211,
+    "name": "Witch's Platter",
+    "description": "A whimsical lunch for the magical young woman in everyone."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "Support EXP +600 for all allies",
+   "ingredients": [
+    {
+     "id": 2000,
+     "name": "Crisp Onion",
+     "count": 2
+    },
+    {
+     "id": 2002,
+     "name": "Dirty Carrot",
+     "count": 1
+    },
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 1
+    },
+    {
+     "id": 2007,
+     "name": "Fresh Cheese",
+     "count": 1
+    },
+    {
+     "id": 2025,
+     "name": "Acerbic Tomato",
+     "count": 1
+    },
+    {
+     "id": 2035,
+     "name": "Monster Tender",
+     "count": 1
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Cafeteria"
+   ]
+  },
+  {
+   "row": 12,
+   "category": 2,
+   "dish": {
+    "id": 2112,
+    "name": "Rotund Meatballs",
+    "description": "Hearty meatballs stuffed full of savory goodness."
+   },
+   "peculiar": {
+    "id": 2212,
+    "name": "Firestarter Meat",
+    "description": "A batch of meatballs spicy enough to make anyone breathe fire."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "SPD +2 for all allies",
+   "ingredients": [
+    {
+     "id": 2010,
+     "name": "Black Pepper",
+     "count": 1
+    },
+    {
+     "id": 2011,
+     "name": "Red Pepper",
+     "count": 1
+    },
+    {
+     "id": 2016,
+     "name": "Dragon Beans",
+     "count": 1
+    },
+    {
+     "id": 2021,
+     "name": "Marbled Tenderloin",
+     "count": 1
+    },
+    {
+     "id": 2026,
+     "name": "Monster Horn",
+     "count": 1
+    },
+    {
+     "id": 2033,
+     "name": "Monster Eye",
+     "count": 1
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 13,
+   "category": 1,
+   "dish": {
+    "id": 2113,
+    "name": "Magma Wings",
+    "description": "Fried poultry that's crunchy, juicy, and tongue-tinglingly spicy."
+   },
+   "peculiar": {
+    "id": 2213,
+    "name": "Proud Chicken",
+    "description": "A special variety of fried chicken that stands above all others."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "Max HP +100 for all allies",
+   "ingredients": [
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 1
+    },
+    {
+     "id": 2010,
+     "name": "Black Pepper",
+     "count": 1
+    },
+    {
+     "id": 2011,
+     "name": "Red Pepper",
+     "count": 1
+    },
+    {
+     "id": 2017,
+     "name": "Olive Oil",
+     "count": 1
+    },
+    {
+     "id": 2035,
+     "name": "Monster Tender",
+     "count": 2
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Forgel Bar",
+    "Wolf Fort - Rest Area"
+   ]
+  },
+  {
+   "row": 14,
+   "category": 2,
+   "dish": {
+    "id": 2114,
+    "name": "Fruit Kingdom",
+    "description": "A regal tart, crowned with an abundance of fruit."
+   },
+   "peculiar": {
+    "id": 2214,
+    "name": "Fruit Free-For-All",
+    "description": "A blend of fruits combined with little thought for compatibility."
+   },
+   "customized": {
+    "id": 2308,
+    "name": "White Chiffon Cake",
+    "description": "Kloe's specialty: a cake she learned at the Royal Academy."
+   },
+   "customized_by": [
+    "Kloe"
+   ],
+   "effect": "STR +5 for all allies",
+   "ingredients": [
+    {
+     "id": 2013,
+     "name": "Ripe Apple",
+     "count": 1
+    },
+    {
+     "id": 2014,
+     "name": "Passion Orange",
+     "count": 1
+    },
+    {
+     "id": 2015,
+     "name": "Azelia Fruit",
+     "count": 1
+    },
+    {
+     "id": 2031,
+     "name": "Monster Powder",
+     "count": 2
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Forgel Bar"
+   ]
+  },
+  {
+   "row": 15,
+   "category": 1,
+   "dish": {
+    "id": 2115,
+    "name": "Acerbic Tomato Sandwich",
+    "description": "A sandwich whose tomato slices give it a bitter, adult flavor."
+   },
+   "peculiar": {
+    "id": 2215,
+    "name": "Bitter Bombast Sandwich",
+    "description": "A sandwich that dares to ask how bitter food can truly be."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "DEF +5 for all allies",
+   "ingredients": [
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 2
+    },
+    {
+     "id": 2007,
+     "name": "Fresh Cheese",
+     "count": 2
+    },
+    {
+     "id": 2010,
+     "name": "Black Pepper",
+     "count": 1
+    },
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 1
+    },
+    {
+     "id": 2025,
+     "name": "Acerbic Tomato",
+     "count": 2
+    },
+    {
+     "id": 2034,
+     "name": "Monster Meat",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Forgel Bar",
+    "Sunnybell Inn"
+   ]
+  },
+  {
+   "row": 16,
+   "category": 1,
+   "dish": {
+    "id": 2116,
+    "name": "Mysterious Paste",
+    "description": "A strange, yet intriguing paste with an equally enigmatic taste."
+   },
+   "peculiar": {
+    "id": 2216,
+    "name": "Undefined Liquid",
+    "description": "An indescribable liquid inexplicably infused with orbal energy."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ATS +5 for all allies",
+   "ingredients": [
+    {
+     "id": 2000,
+     "name": "Crisp Onion",
+     "count": 1
+    },
+    {
+     "id": 2001,
+     "name": "Flaky Potato",
+     "count": 1
+    },
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 1
+    },
+    {
+     "id": 2020,
+     "name": "Century-Old Liquor",
+     "count": 2
+    },
+    {
+     "id": 2023,
+     "name": "Firefly Mushroom",
+     "count": 1
+    },
+    {
+     "id": 2026,
+     "name": "Monster Horn",
+     "count": 1
+    },
+    {
+     "id": 2029,
+     "name": "Monster Bone",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Kirsche Bar",
+    "Priam's Drink Shop"
+   ]
+  },
+  {
+   "row": 17,
+   "category": 1,
+   "dish": {
+    "id": 2117,
+    "name": "Continental Eggs",
+    "description": "A smoked, soft boiled egg with a yolk packed with spices."
+   },
+   "peculiar": {
+    "id": 2217,
+    "name": "Continental Yolks",
+    "description": "Eggs with more flavor than their semi-raw state would suggest."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ADF +5 for all allies",
+   "ingredients": [
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 1
+    },
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 1
+    },
+    {
+     "id": 2019,
+     "name": "Ten-Year Miso",
+     "count": 2
+    },
+    {
+     "id": 2027,
+     "name": "Monster Fang",
+     "count": 1
+    },
+    {
+     "id": 2028,
+     "name": "Monster Shell",
+     "count": 1
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Maple Leaf Inn"
+   ]
+  },
+  {
+   "row": 18,
+   "category": 1,
+   "dish": {
+    "id": 2118,
+    "name": "Passionate Egg Roll",
+    "description": "A potently spicy egg dish with an invigorating aftertaste."
+   },
+   "peculiar": {
+    "id": 2218,
+    "name": "Naive Omelet Roll",
+    "description": "An omelet that is as pure of heart as the chef behind it."
+   },
+   "customized": {
+    "id": 2312,
+    "name": "Omelet Pilaf",
+    "description": "Tita's specialty: a nutritious fusion of a pilaf and omelet rice."
+   },
+   "customized_by": [
+    "Tita"
+   ],
+   "effect": "Support EXP +900 for all allies",
+   "ingredients": [
+    {
+     "id": 2007,
+     "name": "Fresh Cheese",
+     "count": 1
+    },
+    {
+     "id": 2011,
+     "name": "Red Pepper",
+     "count": 1
+    },
+    {
+     "id": 2040,
+     "name": "Plump Fish Meat",
+     "count": 2
+    },
+    {
+     "id": 2036,
+     "name": "Monster Fish Meat",
+     "count": 1
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 1
+    },
+    {
+     "id": 2038,
+     "name": "Monster Roe",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Maple Leaf Inn"
+   ]
+  },
+  {
+   "row": 19,
+   "category": 2,
+   "dish": {
+    "id": 2119,
+    "name": "Top-Rated Shake",
+    "description": "A milkshake loved for its simple, gentle flavor."
+   },
+   "peculiar": {
+    "id": 2219,
+    "name": "Wobbly Milk Pudding",
+    "description": "A dessert so jiggly and bouncy, it's like eating a pom."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "Max HP +120 for all allies",
+   "ingredients": [
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 2
+    },
+    {
+     "id": 2006,
+     "name": "Fresh Milk",
+     "count": 2
+    },
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 2
+    },
+    {
+     "id": 2026,
+     "name": "Monster Horn",
+     "count": 1
+    },
+    {
+     "id": 2028,
+     "name": "Monster Shell",
+     "count": 1
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "Maple Leaf Inn"
+   ]
+  },
+  {
+   "row": 20,
+   "category": 2,
+   "dish": {
+    "id": 2120,
+    "name": "Golden Risotto",
+    "description": "An ostentatious rice dish smothered in golden cheese."
+   },
+   "peculiar": {
+    "id": 2220,
+    "name": "Refined Risotto",
+    "description": "A risotto that reinvigorates the body from the first bite."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "STR +6 for all allies",
+   "ingredients": [
+    {
+     "id": 2002,
+     "name": "Dirty Carrot",
+     "count": 2
+    },
+    {
+     "id": 2007,
+     "name": "Fresh Cheese",
+     "count": 3
+    },
+    {
+     "id": 2018,
+     "name": "Tri-Colored Brown Rice",
+     "count": 3
+    },
+    {
+     "id": 2022,
+     "name": "Girderfish",
+     "count": 1
+    },
+    {
+     "id": 2030,
+     "name": "Monster Seed",
+     "count": 1
+    },
+    {
+     "id": 2032,
+     "name": "Monster Tail",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Sanktheim Gate - Cafeteria"
+   ]
+  },
+  {
+   "row": 21,
+   "category": 2,
+   "dish": {
+    "id": 2121,
+    "name": "Septium Jelly Beans",
+    "description": "Delightfully colorful candy. Each hue boasts its own flavor."
+   },
+   "peculiar": {
+    "id": 2221,
+    "name": "Mystic Prism Drops",
+    "description": "A candy whose fantastical glimmer confuses those who see it."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "DEF +6 for all allies",
+   "ingredients": [
+    {
+     "id": 2002,
+     "name": "Dirty Carrot",
+     "count": 2
+    },
+    {
+     "id": 2004,
+     "name": "Royal Leaf",
+     "count": 2
+    },
+    {
+     "id": 2016,
+     "name": "Dragon Beans",
+     "count": 1
+    },
+    {
+     "id": 2023,
+     "name": "Firefly Mushroom",
+     "count": 1
+    },
+    {
+     "id": 2024,
+     "name": "Bear Claw",
+     "count": 1
+    },
+    {
+     "id": 2030,
+     "name": "Monster Seed",
+     "count": 1
+    },
+    {
+     "id": 2033,
+     "name": "Monster Eye",
+     "count": 1
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 1
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 22,
+   "category": 1,
+   "dish": {
+    "id": 2122,
+    "name": "Homemade Faux Pie",
+    "description": "A machine-baked pie made to resemble the work of a human baker."
+   },
+   "peculiar": {
+    "id": 2222,
+    "name": "Buckler Pie",
+    "description": "A pie baked so long that it can be used as a shield."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ATS +6 for all allies",
+   "ingredients": [
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 2
+    },
+    {
+     "id": 2004,
+     "name": "Royal Leaf",
+     "count": 2
+    },
+    {
+     "id": 2007,
+     "name": "Fresh Cheese",
+     "count": 2
+    },
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 2
+    },
+    {
+     "id": 2013,
+     "name": "Ripe Apple",
+     "count": 2
+    },
+    {
+     "id": 2015,
+     "name": "Azelia Fruit",
+     "count": 2
+    },
+    {
+     "id": 2024,
+     "name": "Bear Claw",
+     "count": 1
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "Kirsche Bar",
+    "Sunnybell Inn"
+   ]
+  },
+  {
+   "row": 23,
+   "category": 2,
+   "dish": {
+    "id": 2123,
+    "name": "Refined Carapace",
+    "description": "A crustacean extract meant to be paired with fine alcohol."
+   },
+   "peculiar": {
+    "id": 2223,
+    "name": "Strange Shell Soup",
+    "description": "A perplexing soup that tastes neither good nor truly bad."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ADF +6 for all allies",
+   "ingredients": [
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 2
+    },
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 2
+    },
+    {
+     "id": 2019,
+     "name": "Ten-Year Miso",
+     "count": 2
+    },
+    {
+     "id": 2040,
+     "name": "Plump Fish Meat",
+     "count": 1
+    },
+    {
+     "id": 2028,
+     "name": "Monster Shell",
+     "count": 1
+    },
+    {
+     "id": 2038,
+     "name": "Monster Roe",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "Sunnybell Inn"
+   ]
+  },
+  {
+   "row": 24,
+   "category": 2,
+   "dish": {
+    "id": 2124,
+    "name": "Agile Popcorn",
+    "description": "A snack with a texture so light, it puts a spring in your step."
+   },
+   "peculiar": {
+    "id": 2224,
+    "name": "Hopcorn",
+    "description": "A snack that bursts when cooked. The char is part of the appeal."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "Support EXP +1200 for all allies",
+   "ingredients": [
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 3
+    },
+    {
+     "id": 2017,
+     "name": "Olive Oil",
+     "count": 3
+    },
+    {
+     "id": 2030,
+     "name": "Monster Seed",
+     "count": 3
+    }
+   ],
+   "sold_at": [
+    "Gaspard's Popcorn Shop"
+   ]
+  },
+  {
+   "row": 25,
+   "category": 1,
+   "dish": {
+    "id": 2125,
+    "name": "Sweet Crepe",
+    "description": "A very sweet, very creamy crepe. What else does it need?"
+   },
+   "peculiar": {
+    "id": 2225,
+    "name": "Chilly Crepe",
+    "description": "A crepe with freezing cold cream that chills to the bone."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "Max HP +140 for all allies",
+   "ingredients": [
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 2
+    },
+    {
+     "id": 2006,
+     "name": "Fresh Milk",
+     "count": 2
+    },
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 2
+    },
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 2
+    },
+    {
+     "id": 2013,
+     "name": "Ripe Apple",
+     "count": 2
+    },
+    {
+     "id": 2014,
+     "name": "Passion Orange",
+     "count": 2
+    },
+    {
+     "id": 2031,
+     "name": "Monster Powder",
+     "count": 2
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Nonna's Crepe Shop"
+   ]
+  },
+  {
+   "row": 26,
+   "category": 1,
+   "dish": {
+    "id": 2126,
+    "name": "Mystery Crepe",
+    "description": "A surprisingly low-calorie crepe for its size. It sure is a mystery..."
+   },
+   "peculiar": {
+    "id": 2226,
+    "name": "Spicy Crepe",
+    "description": "A spicy crepe born from an unforeseen reaction."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "STR +7 for all allies",
+   "ingredients": [
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 1
+    },
+    {
+     "id": 2006,
+     "name": "Fresh Milk",
+     "count": 2
+    },
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 1
+    },
+    {
+     "id": 2014,
+     "name": "Passion Orange",
+     "count": 1
+    },
+    {
+     "id": 2015,
+     "name": "Azelia Fruit",
+     "count": 2
+    },
+    {
+     "id": 2024,
+     "name": "Bear Claw",
+     "count": 2
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "Nonna's Crepe Shop"
+   ]
+  },
+  {
+   "row": 27,
+   "category": 1,
+   "dish": {
+    "id": 2127,
+    "name": "Sunshine Ice Cream",
+    "description": "Fancy ice cream made with real oranges. It shines like the sun."
+   },
+   "peculiar": {
+    "id": 2227,
+    "name": "Solar Liquid",
+    "description": "A sunlight-filled liquid inexplicably infused with orbal energy."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "DEF +7 for all allies",
+   "ingredients": [
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 1
+    },
+    {
+     "id": 2006,
+     "name": "Fresh Milk",
+     "count": 3
+    },
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 2
+    },
+    {
+     "id": 2014,
+     "name": "Passion Orange",
+     "count": 3
+    },
+    {
+     "id": 2031,
+     "name": "Monster Powder",
+     "count": 2
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 1
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Finel's Ice Cream Shop",
+    "C&F Sweets",
+    "The Moonlight Path",
+    "Sorbet's Ice Cream Shop"
+   ]
+  },
+  {
+   "row": 28,
+   "category": 1,
+   "dish": {
+    "id": 2128,
+    "name": "Moonlight Ice Cream",
+    "description": "Fancy ice cream made with real apples. It glimmers like the moon."
+   },
+   "peculiar": {
+    "id": 2228,
+    "name": "Lunar Liquid",
+    "description": "A moonlight-filled liquid inexplicably infused with orbal energy."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ATS +7 for all allies",
+   "ingredients": [
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 1
+    },
+    {
+     "id": 2006,
+     "name": "Fresh Milk",
+     "count": 3
+    },
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 2
+    },
+    {
+     "id": 2013,
+     "name": "Ripe Apple",
+     "count": 3
+    },
+    {
+     "id": 2030,
+     "name": "Monster Seed",
+     "count": 2
+    },
+    {
+     "id": 2031,
+     "name": "Monster Powder",
+     "count": 1
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Finel's Ice Cream Shop",
+    "C&F Sweets",
+    "The Moonlight Path",
+    "Sorbet's Ice Cream Shop"
+   ]
+  },
+  {
+   "row": 29,
+   "category": 2,
+   "dish": {
+    "id": 2129,
+    "name": "Sandman's Demise",
+    "description": "A coffee potent enough to wake up even the sleepiest drinker."
+   },
+   "peculiar": {
+    "id": 2229,
+    "name": "Caffeinated Jelly",
+    "description": "A coffee dessert that turned out surprisingly delicious."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ADF +7 for all allies",
+   "ingredients": [
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 2
+    },
+    {
+     "id": 2010,
+     "name": "Black Pepper",
+     "count": 1
+    },
+    {
+     "id": 2016,
+     "name": "Dragon Beans",
+     "count": 3
+    },
+    {
+     "id": 2024,
+     "name": "Bear Claw",
+     "count": 3
+    },
+    {
+     "id": 2033,
+     "name": "Monster Eye",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Baral Coffee House"
+   ]
+  },
+  {
+   "row": 30,
+   "category": 2,
+   "dish": {
+    "id": 2130,
+    "name": "Curry of Dreams",
+    "description": "A rich, fragrant curry that develops deep flavor when rested."
+   },
+   "peculiar": {
+    "id": 2230,
+    "name": "Obstinate Curry",
+    "description": "Mistakes were made, but this curry powered through to the end."
+   },
+   "customized": {
+    "id": 2306,
+    "name": "Red Wine Curry",
+    "description": "A certain bard's specialty, enriched with a hint of red wine."
+   },
+   "customized_by": [
+    "Olivier"
+   ],
+   "effect": "Support EXP +1500 for all allies",
+   "ingredients": [
+    {
+     "id": 2000,
+     "name": "Crisp Onion",
+     "count": 3
+    },
+    {
+     "id": 2001,
+     "name": "Flaky Potato",
+     "count": 3
+    },
+    {
+     "id": 2002,
+     "name": "Dirty Carrot",
+     "count": 3
+    },
+    {
+     "id": 2016,
+     "name": "Dragon Beans",
+     "count": 1
+    },
+    {
+     "id": 2018,
+     "name": "Tri-Colored Brown Rice",
+     "count": 3
+    },
+    {
+     "id": 2025,
+     "name": "Acerbic Tomato",
+     "count": 1
+    },
+    {
+     "id": 2032,
+     "name": "Monster Tail",
+     "count": 1
+    },
+    {
+     "id": 2035,
+     "name": "Monster Tender",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Baral Coffee House"
+   ]
+  },
+  {
+   "row": 31,
+   "category": 1,
+   "dish": {
+    "id": 2131,
+    "name": "Dual-Layer Tempura",
+    "description": "An Eastern fried food with a unique batter that's applied twice."
+   },
+   "peculiar": {
+    "id": 2231,
+    "name": "Fortunate Tempura",
+    "description": "Eastern fried fish that, for reasons unknown, bestows good luck."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "SPD +2 for all allies",
+   "ingredients": [
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 1
+    },
+    {
+     "id": 2017,
+     "name": "Olive Oil",
+     "count": 1
+    },
+    {
+     "id": 2022,
+     "name": "Girderfish",
+     "count": 2
+    },
+    {
+     "id": 2023,
+     "name": "Firefly Mushroom",
+     "count": 1
+    },
+    {
+     "id": 2036,
+     "name": "Monster Fish Meat",
+     "count": 2
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Gurune Gate - Cafeteria",
+    "The Kingfisher Inn"
+   ]
+  },
+  {
+   "row": 32,
+   "category": 2,
+   "dish": {
+    "id": 2132,
+    "name": "Bone-In Meat",
+    "description": "A chewy hunk of meat affixed to bone for a survivalist experience."
+   },
+   "peculiar": {
+    "id": 2232,
+    "name": "Bone-Ified Meat",
+    "description": "A meat cooked for far too long, diminishing the edible portion."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "HP +160 for all allies",
+   "ingredients": [
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 1
+    },
+    {
+     "id": 2010,
+     "name": "Black Pepper",
+     "count": 1
+    },
+    {
+     "id": 2026,
+     "name": "Monster Horn",
+     "count": 1
+    },
+    {
+     "id": 2027,
+     "name": "Monster Fang",
+     "count": 1
+    },
+    {
+     "id": 2029,
+     "name": "Monster Bone",
+     "count": 2
+    },
+    {
+     "id": 2034,
+     "name": "Monster Meat",
+     "count": 2
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 33,
+   "category": 1,
+   "dish": {
+    "id": 2133,
+    "name": "Silken Soup",
+    "description": "A gold-tinged soup whose contents are filtered through silk."
+   },
+   "peculiar": {
+    "id": 2233,
+    "name": "Turbid Soup",
+    "description": "A monster soup simmered for too long, turning the broth cloudy."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "STR +8 for all allies",
+   "ingredients": [
+    {
+     "id": 2002,
+     "name": "Dirty Carrot",
+     "count": 2
+    },
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 2
+    },
+    {
+     "id": 2028,
+     "name": "Monster Shell",
+     "count": 1
+    },
+    {
+     "id": 2029,
+     "name": "Monster Bone",
+     "count": 1
+    },
+    {
+     "id": 2033,
+     "name": "Monster Eye",
+     "count": 2
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "Abend Bar"
+   ]
+  },
+  {
+   "row": 34,
+   "category": 2,
+   "dish": {
+    "id": 2134,
+    "name": "Spring Spiral Noodles",
+    "description": "A pasta dish whose herbal undercurrents resemble a spring breeze."
+   },
+   "peculiar": {
+    "id": 2234,
+    "name": "Whirlwind Noodles",
+    "description": "A hastily prepared dish of al dente noodles that still turned out well."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "DEF +8 for all allies",
+   "ingredients": [
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 2
+    },
+    {
+     "id": 2017,
+     "name": "Olive Oil",
+     "count": 2
+    },
+    {
+     "id": 2024,
+     "name": "Bear Claw",
+     "count": 2
+    },
+    {
+     "id": 2032,
+     "name": "Monster Tail",
+     "count": 2
+    },
+    {
+     "id": 2036,
+     "name": "Monster Fish Meat",
+     "count": 1
+    }
+   ],
+   "sold_at": [
+    "Abend Bar"
+   ]
+  },
+  {
+   "row": 35,
+   "category": 2,
+   "dish": {
+    "id": 2135,
+    "name": "Strawberry Supreme Crepe",
+    "description": "Elissa's trademark mille crepe full of succulent strawberries."
+   },
+   "peculiar": {
+    "id": 2235,
+    "name": "Springy Mille Crepe",
+    "description": "A mille crepe with a far chewier dough than is typical."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ATS +8 for all allies",
+   "ingredients": [
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 2
+    },
+    {
+     "id": 2006,
+     "name": "Fresh Milk",
+     "count": 3
+    },
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 2
+    },
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 2
+    },
+    {
+     "id": 2015,
+     "name": "Azelia Fruit",
+     "count": 2
+    },
+    {
+     "id": 2016,
+     "name": "Dragon Beans",
+     "count": 3
+    },
+    {
+     "id": 2031,
+     "name": "Monster Powder",
+     "count": 3
+    }
+   ],
+   "sold_at": [
+    "Abend Bar"
+   ]
+  },
+  {
+   "row": 36,
+   "category": 2,
+   "dish": {
+    "id": 2136,
+    "name": "Three-Egg Rice Porridge",
+    "description": "An aptly-named porridge topped with runny soft-boiled eggs."
+   },
+   "peculiar": {
+    "id": 2236,
+    "name": "Warm Egg Gruel",
+    "description": "A rice porridge that's hardly a looker, but was earnestly made."
+   },
+   "customized": {
+    "id": 2314,
+    "name": "Tiger Dragon Stir-Fry",
+    "description": "An Eastern rice and egg dish, fried to fluffy perfection."
+   },
+   "customized_by": [
+    "Zin"
+   ],
+   "effect": "ADF +8 for all allies",
+   "ingredients": [
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 2
+    },
+    {
+     "id": 2007,
+     "name": "Fresh Cheese",
+     "count": 2
+    },
+    {
+     "id": 2018,
+     "name": "Tri-Colored Brown Rice",
+     "count": 2
+    },
+    {
+     "id": 2019,
+     "name": "Ten-Year Miso",
+     "count": 2
+    },
+    {
+     "id": 2040,
+     "name": "Plump Fish Meat",
+     "count": 1
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 2
+    },
+    {
+     "id": 2038,
+     "name": "Monster Roe",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "Abend Bar"
+   ]
+  },
+  {
+   "row": 37,
+   "category": 2,
+   "dish": {
+    "id": 2137,
+    "name": "Maelstrom Soup",
+    "description": "Soup using a groundbreaking combination of miso and cheese."
+   },
+   "peculiar": {
+    "id": 2237,
+    "name": "Existential Soup",
+    "description": "A philosophical broth whose flavor makes one seek higher meaning."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "Support EXP +1800 for all allies",
+   "ingredients": [
+    {
+     "id": 2007,
+     "name": "Fresh Cheese",
+     "count": 2
+    },
+    {
+     "id": 2010,
+     "name": "Black Pepper",
+     "count": 2
+    },
+    {
+     "id": 2019,
+     "name": "Ten-Year Miso",
+     "count": 2
+    },
+    {
+     "id": 2022,
+     "name": "Girderfish",
+     "count": 2
+    },
+    {
+     "id": 2030,
+     "name": "Monster Seed",
+     "count": 1
+    },
+    {
+     "id": 2033,
+     "name": "Monster Eye",
+     "count": 1
+    },
+    {
+     "id": 2035,
+     "name": "Monster Tender",
+     "count": 1
+    },
+    {
+     "id": 2038,
+     "name": "Monster Roe",
+     "count": 2
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 38,
+   "category": 2,
+   "dish": {
+    "id": 2138,
+    "name": "Herbal Squeeze",
+    "description": "A tea packed with nourishing extracts. One sip soothes the body."
+   },
+   "peculiar": {
+    "id": 2238,
+    "name": "Herbal Liquid",
+    "description": "An astringent herbal extract inexplicably infused with orbal energy."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "Max HP +180 for all allies",
+   "ingredients": [
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 2
+    },
+    {
+     "id": 2004,
+     "name": "Royal Leaf",
+     "count": 2
+    },
+    {
+     "id": 2023,
+     "name": "Firefly Mushroom",
+     "count": 3
+    },
+    {
+     "id": 2024,
+     "name": "Bear Claw",
+     "count": 2
+    },
+    {
+     "id": 2030,
+     "name": "Monster Seed",
+     "count": 2
+    },
+    {
+     "id": 2031,
+     "name": "Monster Powder",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "Dalmore Company"
+   ]
+  },
+  {
+   "row": 39,
+   "category": 2,
+   "dish": {
+    "id": 2139,
+    "name": "Spiced Stew",
+    "description": "A rich stew whose peppery spice sparks the appetite."
+   },
+   "peculiar": {
+    "id": 2239,
+    "name": "Spiceless Simmer",
+    "description": "A stew that's long lost its flavor due to careless overcooking."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "STR +9 for all allies",
+   "ingredients": [
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 2
+    },
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 2
+    },
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 2
+    },
+    {
+     "id": 2010,
+     "name": "Black Pepper",
+     "count": 4
+    },
+    {
+     "id": 2016,
+     "name": "Dragon Beans",
+     "count": 2
+    },
+    {
+     "id": 2019,
+     "name": "Ten-Year Miso",
+     "count": 2
+    },
+    {
+     "id": 2020,
+     "name": "Century-Old Liquor",
+     "count": 2
+    },
+    {
+     "id": 2029,
+     "name": "Monster Bone",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "Dalmore Company"
+   ]
+  },
+  {
+   "row": 40,
+   "category": 1,
+   "dish": {
+    "id": 2140,
+    "name": "Refreshing Jelly",
+    "description": "A gelatin with a refreshing aftertaste. Relieves exhaustion."
+   },
+   "peculiar": {
+    "id": 2240,
+    "name": "Adamantine Jelly",
+    "description": "A jelly as hard as steel that can block any attack a single time."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "DEF +9 for all allies",
+   "ingredients": [
+    {
+     "id": 2004,
+     "name": "Royal Leaf",
+     "count": 2
+    },
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 2
+    },
+    {
+     "id": 2013,
+     "name": "Ripe Apple",
+     "count": 2
+    },
+    {
+     "id": 2024,
+     "name": "Bear Claw",
+     "count": 2
+    },
+    {
+     "id": 2025,
+     "name": "Acerbic Tomato",
+     "count": 2
+    },
+    {
+     "id": 2027,
+     "name": "Monster Fang",
+     "count": 2
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "Caterina's Shop",
+    "C&F Sweets"
+   ]
+  },
+  {
+   "row": 41,
+   "category": 2,
+   "dish": {
+    "id": 2141,
+    "name": "Angular Castella",
+    "description": "A sponge cake whose sharp angles give it an enjoyable texture."
+   },
+   "peculiar": {
+    "id": 2241,
+    "name": "Robust Castella",
+    "description": "A not-so-puffy sponge cake, but one no less delicious for it."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ATS +9 for all allies",
+   "ingredients": [
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 2
+    },
+    {
+     "id": 2006,
+     "name": "Fresh Milk",
+     "count": 3
+    },
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 2
+    },
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 2
+    },
+    {
+     "id": 2031,
+     "name": "Monster Powder",
+     "count": 4
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 3
+    }
+   ],
+   "sold_at": [
+    "Caterina's Shop",
+    "C&F Sweets"
+   ]
+  },
+  {
+   "row": 42,
+   "category": 2,
+   "dish": {
+    "id": 2142,
+    "name": "Crimson Monster Stew",
+    "description": "A spicy, bitter, energizing stew made for grown-up palates."
+   },
+   "peculiar": {
+    "id": 2242,
+    "name": "Smelly Stew",
+    "description": "A stew that smells truly wild, like a sweaty, battling monster."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ADF +9 for all allies",
+   "ingredients": [
+    {
+     "id": 2000,
+     "name": "Crisp Onion",
+     "count": 2
+    },
+    {
+     "id": 2001,
+     "name": "Flaky Potato",
+     "count": 2
+    },
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 2
+    },
+    {
+     "id": 2011,
+     "name": "Red Pepper",
+     "count": 2
+    },
+    {
+     "id": 2025,
+     "name": "Acerbic Tomato",
+     "count": 3
+    },
+    {
+     "id": 2032,
+     "name": "Monster Tail",
+     "count": 2
+    },
+    {
+     "id": 2034,
+     "name": "Monster Meat",
+     "count": 3
+    }
+   ],
+   "sold_at": [
+    "Kirsche Bar"
+   ]
+  },
+  {
+   "row": 43,
+   "category": 2,
+   "dish": {
+    "id": 2143,
+    "name": "Toasty Tide Soup",
+    "description": "A soup full of oceanic essence that warms both body and soul."
+   },
+   "peculiar": {
+    "id": 2243,
+    "name": "Bright Bouillabaisse",
+    "description": "A bouillabaisse that shimmers from its infused orbal energy."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "Support EXP +2100 for all allies",
+   "ingredients": [
+    {
+     "id": 2002,
+     "name": "Dirty Carrot",
+     "count": 2
+    },
+    {
+     "id": 2010,
+     "name": "Black Pepper",
+     "count": 2
+    },
+    {
+     "id": 2011,
+     "name": "Red Pepper",
+     "count": 2
+    },
+    {
+     "id": 2040,
+     "name": "Plump Fish Meat",
+     "count": 2
+    },
+    {
+     "id": 2025,
+     "name": "Acerbic Tomato",
+     "count": 2
+    },
+    {
+     "id": 2036,
+     "name": "Monster Fish Meat",
+     "count": 2
+    },
+    {
+     "id": 2038,
+     "name": "Monster Roe",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "Kirsche Bar"
+   ]
+  },
+  {
+   "row": 44,
+   "category": 2,
+   "dish": {
+    "id": 2144,
+    "name": "Mighty Juice",
+    "description": "A mixed juice with an exceptionally smooth texture."
+   },
+   "peculiar": {
+    "id": 2244,
+    "name": "Cryptic Juice",
+    "description": "A tasty drink whose flavor cannot be described in words."
+   },
+   "customized": {
+    "id": 2305,
+    "name": "Exotic Fizz",
+    "description": "A beverage with a unique combination of flavors and acidity."
+   },
+   "customized_by": [
+    "Scherazard"
+   ],
+   "effect": "HP +200 for all allies",
+   "ingredients": [
+    {
+     "id": 2013,
+     "name": "Ripe Apple",
+     "count": 3
+    },
+    {
+     "id": 2015,
+     "name": "Azelia Fruit",
+     "count": 3
+    },
+    {
+     "id": 2020,
+     "name": "Century-Old Liquor",
+     "count": 2
+    },
+    {
+     "id": 2024,
+     "name": "Bear Claw",
+     "count": 3
+    },
+    {
+     "id": 2026,
+     "name": "Monster Horn",
+     "count": 2
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "The Moonlight Path"
+   ]
+  },
+  {
+   "row": 45,
+   "category": 1,
+   "dish": {
+    "id": 2145,
+    "name": "Eastern Fried Fish",
+    "description": "Salted, charbroiled fish, a routine staple of Eastern cuisine."
+   },
+   "peculiar": {
+    "id": 2245,
+    "name": "Individual Fish Fry",
+    "description": "A fried fish done like nobody else in Zemuria, true to its cook."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "STR +10 for all allies",
+   "ingredients": [
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 2
+    },
+    {
+     "id": 2010,
+     "name": "Black Pepper",
+     "count": 2
+    },
+    {
+     "id": 2022,
+     "name": "Girderfish",
+     "count": 3
+    },
+    {
+     "id": 2030,
+     "name": "Monster Seed",
+     "count": 3
+    },
+    {
+     "id": 2036,
+     "name": "Monster Fish Meat",
+     "count": 3
+    }
+   ],
+   "sold_at": [
+    "The Kingfisher Inn",
+    "Maple Leaf Inn"
+   ]
+  },
+  {
+   "row": 46,
+   "category": 2,
+   "dish": {
+    "id": 2146,
+    "name": "Miso Simmered Fish",
+    "description": "An Eastern dish made with fish meat and sweet miso."
+   },
+   "peculiar": {
+    "id": 2246,
+    "name": "Light Miso Simmer",
+    "description": "A dish lacking in miso flavor due to it being incorporated late."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "DEF +10 for all allies",
+   "ingredients": [
+    {
+     "id": 2019,
+     "name": "Ten-Year Miso",
+     "count": 3
+    },
+    {
+     "id": 2022,
+     "name": "Girderfish",
+     "count": 2
+    },
+    {
+     "id": 2040,
+     "name": "Plump Fish Meat",
+     "count": 2
+    },
+    {
+     "id": 2033,
+     "name": "Monster Eye",
+     "count": 2
+    },
+    {
+     "id": 2036,
+     "name": "Monster Fish Meat",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "The Kingfisher Inn"
+   ]
+  },
+  {
+   "row": 47,
+   "category": 2,
+   "dish": {
+    "id": 2147,
+    "name": "Berserker Fish",
+    "description": "Skewered fish grilled directly over an open flame."
+   },
+   "peculiar": {
+    "id": 2247,
+    "name": "Runaway Fish",
+    "description": "A skewered fish grilled directly over a flame, albeit in excess."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ATS +10 for all allies",
+   "ingredients": [
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 2
+    },
+    {
+     "id": 2011,
+     "name": "Red Pepper",
+     "count": 3
+    },
+    {
+     "id": 2022,
+     "name": "Girderfish",
+     "count": 2
+    },
+    {
+     "id": 2040,
+     "name": "Plump Fish Meat",
+     "count": 2
+    },
+    {
+     "id": 2032,
+     "name": "Monster Tail",
+     "count": 2
+    },
+    {
+     "id": 2036,
+     "name": "Monster Fish Meat",
+     "count": 3
+    }
+   ],
+   "sold_at": [
+    "The Kingfisher Inn"
+   ]
+  },
+  {
+   "row": 48,
+   "category": 2,
+   "dish": {
+    "id": 2148,
+    "name": "Attention Grabber",
+    "description": "A hearty, masculine dish in both taste and appearance."
+   },
+   "peculiar": {
+    "id": 2248,
+    "name": "Monster Fury Stir-Fry",
+    "description": "A dish that bears a beast's grudge. Be grateful for its sacrifice."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ADF +10 for all allies",
+   "ingredients": [
+    {
+     "id": 2007,
+     "name": "Fresh Cheese",
+     "count": 3
+    },
+    {
+     "id": 2020,
+     "name": "Century-Old Liquor",
+     "count": 3
+    },
+    {
+     "id": 2033,
+     "name": "Monster Eye",
+     "count": 5
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 2
+    },
+    {
+     "id": 2038,
+     "name": "Monster Roe",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "Haken Gate - Rest Area"
+   ]
+  },
+  {
+   "row": 49,
+   "category": 2,
+   "dish": {
+    "id": 2149,
+    "name": "Dark Stew",
+    "description": "A stew that demands mental preparation in order to consume it."
+   },
+   "peculiar": {
+    "id": 2249,
+    "name": "Stew of Resignation",
+    "description": "It's over. Eat the soup. Accept the consequences."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "Support EXP +2400 for all allies",
+   "ingredients": [
+    {
+     "id": 2001,
+     "name": "Flaky Potato",
+     "count": 2
+    },
+    {
+     "id": 2002,
+     "name": "Dirty Carrot",
+     "count": 2
+    },
+    {
+     "id": 2007,
+     "name": "Fresh Cheese",
+     "count": 3
+    },
+    {
+     "id": 2019,
+     "name": "Ten-Year Miso",
+     "count": 3
+    },
+    {
+     "id": 2023,
+     "name": "Firefly Mushroom",
+     "count": 2
+    },
+    {
+     "id": 2028,
+     "name": "Monster Shell",
+     "count": 2
+    },
+    {
+     "id": 2035,
+     "name": "Monster Tender",
+     "count": 2
+    },
+    {
+     "id": 2038,
+     "name": "Monster Roe",
+     "count": 2
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 50,
+   "category": 2,
+   "dish": {
+    "id": 2150,
+    "name": "Green Cookie",
+    "description": "A cookie that tastes of nature thanks to its dense herb extracts."
+   },
+   "peculiar": {
+    "id": 2250,
+    "name": "Sedative Cookie",
+    "description": "An unusual cookie that bursts when thrown, inducing sleep. "
+   },
+   "customized": {
+    "id": 2313,
+    "name": "Pom Pom Cookie",
+    "description": "A cookie recipe researched and developed by Tita herself."
+   },
+   "customized_by": [
+    "Tita"
+   ],
+   "effect": "HP +220 for all allies",
+   "ingredients": [
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 2
+    },
+    {
+     "id": 2004,
+     "name": "Royal Leaf",
+     "count": 2
+    },
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 2
+    },
+    {
+     "id": 2006,
+     "name": "Fresh Milk",
+     "count": 2
+    },
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 2
+    },
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 2
+    },
+    {
+     "id": 2030,
+     "name": "Monster Seed",
+     "count": 3
+    },
+    {
+     "id": 2031,
+     "name": "Monster Powder",
+     "count": 3
+    }
+   ],
+   "sold_at": [
+    "Dalmore Company"
+   ]
+  },
+  {
+   "row": 51,
+   "category": 2,
+   "dish": {
+    "id": 2151,
+    "name": "Spicy Meatballs",
+    "description": "Spicy hot meatballs that maintain a savory inner core."
+   },
+   "peculiar": {
+    "id": 2251,
+    "name": "Concussive Meatballs",
+    "description": "A batch of meatballs spicy enough to knock the eater out cold."
+   },
+   "customized": {
+    "id": 2311,
+    "name": "Draconic Meatballs",
+    "description": "Aggressively spiced meatballs that test one's grit and guts."
+   },
+   "customized_by": [
+    "Agate"
+   ],
+   "effect": "SPD +2 for all allies",
+   "ingredients": [
+    {
+     "id": 2011,
+     "name": "Red Pepper",
+     "count": 3
+    },
+    {
+     "id": 2016,
+     "name": "Dragon Beans",
+     "count": 3
+    },
+    {
+     "id": 2021,
+     "name": "Marbled Tenderloin",
+     "count": 3
+    },
+    {
+     "id": 2025,
+     "name": "Acerbic Tomato",
+     "count": 2
+    },
+    {
+     "id": 2027,
+     "name": "Monster Fang",
+     "count": 2
+    },
+    {
+     "id": 2035,
+     "name": "Monster Tender",
+     "count": 3
+    }
+   ],
+   "sold_at": [
+    "Dalmore Company"
+   ]
+  },
+  {
+   "row": 52,
+   "category": 1,
+   "dish": {
+    "id": 2152,
+    "name": "Seafood Gelatin",
+    "description": "A gelatin packed with seafood that's also pleasing to look at."
+   },
+   "peculiar": {
+    "id": 2252,
+    "name": "Seafood Sherbet",
+    "description": "A seafood gelatin repurposed into sherbet, of all things."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "STR +11 for all allies",
+   "ingredients": [
+    {
+     "id": 2040,
+     "name": "Plump Fish Meat",
+     "count": 3
+    },
+    {
+     "id": 2028,
+     "name": "Monster Shell",
+     "count": 3
+    },
+    {
+     "id": 2036,
+     "name": "Monster Fish Meat",
+     "count": 2
+    },
+    {
+     "id": 2038,
+     "name": "Monster Roe",
+     "count": 5
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "The Kingfisher Inn",
+    "Arseille - Cafeteria"
+   ]
+  },
+  {
+   "row": 53,
+   "category": 1,
+   "dish": {
+    "id": 2153,
+    "name": "Victor's Steak",
+    "description": "A great source of stamina with enough blood to cure anemia."
+   },
+   "peculiar": {
+    "id": 2253,
+    "name": "No-Frills Steak",
+    "description": "A humble steak grilled simply and purely on the chef's instincts."
+   },
+   "customized": {
+    "id": 2302,
+    "name": "Plump Salisbury Steak",
+    "description": "Joshua's specialty: a beefy platter for budding bracers."
+   },
+   "customized_by": [
+    "Joshua"
+   ],
+   "effect": "DEF +11 for all allies",
+   "ingredients": [
+    {
+     "id": 2000,
+     "name": "Crisp Onion",
+     "count": 3
+    },
+    {
+     "id": 2001,
+     "name": "Flaky Potato",
+     "count": 3
+    },
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 3
+    },
+    {
+     "id": 2010,
+     "name": "Black Pepper",
+     "count": 3
+    },
+    {
+     "id": 2017,
+     "name": "Olive Oil",
+     "count": 4
+    },
+    {
+     "id": 2021,
+     "name": "Marbled Tenderloin",
+     "count": 5
+    },
+    {
+     "id": 2032,
+     "name": "Monster Tail",
+     "count": 4
+    },
+    {
+     "id": 2034,
+     "name": "Monster Meat",
+     "count": 4
+    }
+   ],
+   "sold_at": [
+    "Sunnybell Inn",
+    "Arseille - Cafeteria"
+   ]
+  },
+  {
+   "row": 54,
+   "category": 2,
+   "dish": {
+    "id": 2154,
+    "name": "Platinum Risotto",
+    "description": "Classy risotto that shimmers elegantly from its curated cheeses."
+   },
+   "peculiar": {
+    "id": 2254,
+    "name": "Deferred Risotto",
+    "description": "A plate of rice that seems light at first, but fills the eater up later."
+   },
+   "customized": {
+    "id": 2301,
+    "name": "Homemade Seafood Risotto",
+    "description": "A risotto with flavors that recall a paella enjoyed in days past."
+   },
+   "customized_by": [
+    "Estelle"
+   ],
+   "effect": "ATS +11 for all allies",
+   "ingredients": [
+    {
+     "id": 2000,
+     "name": "Crisp Onion",
+     "count": 3
+    },
+    {
+     "id": 2007,
+     "name": "Fresh Cheese",
+     "count": 5
+    },
+    {
+     "id": 2018,
+     "name": "Tri-Colored Brown Rice",
+     "count": 5
+    },
+    {
+     "id": 2022,
+     "name": "Girderfish",
+     "count": 3
+    },
+    {
+     "id": 2027,
+     "name": "Monster Fang",
+     "count": 2
+    },
+    {
+     "id": 2032,
+     "name": "Monster Tail",
+     "count": 2
+    },
+    {
+     "id": 2035,
+     "name": "Monster Tender",
+     "count": 2
+    },
+    {
+     "id": 2036,
+     "name": "Monster Fish Meat",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "Arseille - Cafeteria"
+   ]
+  },
+  {
+   "row": 55,
+   "category": 1,
+   "dish": {
+    "id": 2155,
+    "name": "Aidios' Paradise",
+    "description": "A drink bursting with fruit. A little taste of Heaven on Zemuria."
+   },
+   "peculiar": {
+    "id": 2255,
+    "name": "Paradise Liquid",
+    "description": "A pretty, colorful liquid inexplicably infused with orbal energy."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ADF +11 for all allies",
+   "ingredients": [
+    {
+     "id": 2013,
+     "name": "Ripe Apple",
+     "count": 3
+    },
+    {
+     "id": 2014,
+     "name": "Passion Orange",
+     "count": 3
+    },
+    {
+     "id": 2020,
+     "name": "Century-Old Liquor",
+     "count": 5
+    },
+    {
+     "id": 2025,
+     "name": "Acerbic Tomato",
+     "count": 3
+    },
+    {
+     "id": 2026,
+     "name": "Monster Horn",
+     "count": 2
+    },
+    {
+     "id": 2030,
+     "name": "Monster Seed",
+     "count": 5
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "The Moonlight Path",
+    "Priam's Drink Shop"
+   ]
+  },
+  {
+   "row": 56,
+   "category": 1,
+   "dish": {
+    "id": 2156,
+    "name": "Ultima Ice Cream",
+    "description": "A trio of harmonious flavors comprising the ultimate ice cream."
+   },
+   "peculiar": {
+    "id": 2256,
+    "name": "Miracle Sorbet",
+    "description": "A trio of mysteriously harmonious flavors in frozen dessert form."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "Support EXP +2700 for all allies",
+   "ingredients": [
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 3
+    },
+    {
+     "id": 2006,
+     "name": "Fresh Milk",
+     "count": 5
+    },
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 3
+    },
+    {
+     "id": 2013,
+     "name": "Ripe Apple",
+     "count": 3
+    },
+    {
+     "id": 2014,
+     "name": "Passion Orange",
+     "count": 3
+    },
+    {
+     "id": 2015,
+     "name": "Azelia Fruit",
+     "count": 3
+    },
+    {
+     "id": 2031,
+     "name": "Monster Powder",
+     "count": 5
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 5
+    }
+   ],
+   "sold_at": [
+    "Sorbet's Ice Cream Shop"
+   ]
+  },
+  {
+   "row": 57,
+   "category": 1,
+   "dish": {
+    "id": 2157,
+    "name": "Giblet Tempura",
+    "description": "Eastern fried food whose monster fillings offer exquisite crunch."
+   },
+   "peculiar": {
+    "id": 2257,
+    "name": "Tender Tempura",
+    "description": "An Eastern fried appetizer made with surprisingly soft innards."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "HP +240 for all allies",
+   "ingredients": [
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 3
+    },
+    {
+     "id": 2017,
+     "name": "Olive Oil",
+     "count": 5
+    },
+    {
+     "id": 2022,
+     "name": "Girderfish",
+     "count": 5
+    },
+    {
+     "id": 2040,
+     "name": "Plump Fish Meat",
+     "count": 5
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 3
+    }
+   ],
+   "sold_at": [
+    "Gurune Gate - Cafeteria",
+    "The Kingfisher Inn"
+   ]
+  },
+  {
+   "row": 58,
+   "category": 1,
+   "dish": {
+    "id": 2158,
+    "name": "Pinkish Delight",
+    "description": "Eastern-style raw fish. The clear flesh is a sight to behold."
+   },
+   "peculiar": {
+    "id": 2258,
+    "name": "Simple Carpaccio",
+    "description": "A plate of raw fish prepared simply, allowing the flavor to shine."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "STR +12 for all allies",
+   "ingredients": [
+    {
+     "id": 2040,
+     "name": "Plump Fish Meat",
+     "count": 5
+    },
+    {
+     "id": 2026,
+     "name": "Monster Horn",
+     "count": 2
+    },
+    {
+     "id": 2036,
+     "name": "Monster Fish Meat",
+     "count": 5
+    },
+    {
+     "id": 2038,
+     "name": "Monster Roe",
+     "count": 4
+    }
+   ],
+   "sold_at": [
+    "The Kingfisher Inn",
+    "Aqua Rossa Bar"
+   ]
+  },
+  {
+   "row": 59,
+   "category": 2,
+   "dish": {
+    "id": 2159,
+    "name": "Boney Meat",
+    "description": "An extremely thick hunk of meat with plenty of chewiness to it."
+   },
+   "peculiar": {
+    "id": 2259,
+    "name": "Dedicated Spare Ribs",
+    "description": "A batch of ribs patiently simmered until even the bones are soft."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "DEF +12 for all allies",
+   "ingredients": [
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 3
+    },
+    {
+     "id": 2010,
+     "name": "Black Pepper",
+     "count": 3
+    },
+    {
+     "id": 2021,
+     "name": "Marbled Tenderloin",
+     "count": 3
+    },
+    {
+     "id": 2026,
+     "name": "Monster Horn",
+     "count": 2
+    },
+    {
+     "id": 2027,
+     "name": "Monster Fang",
+     "count": 2
+    },
+    {
+     "id": 2029,
+     "name": "Monster Bone",
+     "count": 3
+    },
+    {
+     "id": 2032,
+     "name": "Monster Tail",
+     "count": 3
+    },
+    {
+     "id": 2034,
+     "name": "Monster Meat",
+     "count": 2
+    }
+   ],
+   "sold_at": [
+    "Trayton Foods"
+   ]
+  },
+  {
+   "row": 60,
+   "category": 1,
+   "dish": {
+    "id": 2160,
+    "name": "Profound Paste",
+    "description": "A strange, yet intriguing paste with a truly ponderous taste."
+   },
+   "peculiar": {
+    "id": 2260,
+    "name": "Golden Jelly",
+    "description": "A gold-colored jelly that can repel any attack a single time."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ATS +12 for all allies",
+   "ingredients": [
+    {
+     "id": 2010,
+     "name": "Black Pepper",
+     "count": 3
+    },
+    {
+     "id": 2011,
+     "name": "Red Pepper",
+     "count": 3
+    },
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 3
+    },
+    {
+     "id": 2020,
+     "name": "Century-Old Liquor",
+     "count": 5
+    },
+    {
+     "id": 2022,
+     "name": "Girderfish",
+     "count": 3
+    },
+    {
+     "id": 2040,
+     "name": "Plump Fish Meat",
+     "count": 3
+    },
+    {
+     "id": 2033,
+     "name": "Monster Eye",
+     "count": 3
+    },
+    {
+     "id": 2038,
+     "name": "Monster Roe",
+     "count": 5
+    }
+   ],
+   "sold_at": [
+    "Buck's Produce Shop",
+    "Priam's Drink Shop"
+   ]
+  },
+  {
+   "row": 61,
+   "category": 2,
+   "dish": {
+    "id": 2161,
+    "name": "Mighty Essence",
+    "description": "A fruit juice full of so much nutritious pulp, it's almost chewy."
+   },
+   "peculiar": {
+    "id": 2261,
+    "name": "Silver Jelly",
+    "description": "A silver-colored jelly that can repel any magic spell a single time."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ADF +12 for all allies",
+   "ingredients": [
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 5
+    },
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 3
+    },
+    {
+     "id": 2014,
+     "name": "Passion Orange",
+     "count": 3
+    },
+    {
+     "id": 2015,
+     "name": "Azelia Fruit",
+     "count": 3
+    },
+    {
+     "id": 2020,
+     "name": "Century-Old Liquor",
+     "count": 5
+    },
+    {
+     "id": 2023,
+     "name": "Firefly Mushroom",
+     "count": 5
+    },
+    {
+     "id": 2026,
+     "name": "Monster Horn",
+     "count": 3
+    },
+    {
+     "id": 2029,
+     "name": "Monster Bone",
+     "count": 3
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 62,
+   "category": 2,
+   "dish": {
+    "id": 2162,
+    "name": "Ultra-Concentrated Herbal Tea",
+    "description": "A tea with medicinal herb extracts for a bittersweet taste."
+   },
+   "peculiar": {
+    "id": 2262,
+    "name": "Knockout Herbal Tea",
+    "description": "A tea that packs a literal punch, rendering drinkers unconscious."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "Support EXP +3000 for all allies",
+   "ingredients": [
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 5
+    },
+    {
+     "id": 2004,
+     "name": "Royal Leaf",
+     "count": 5
+    },
+    {
+     "id": 2018,
+     "name": "Tri-Colored Brown Rice",
+     "count": 5
+    },
+    {
+     "id": 2023,
+     "name": "Firefly Mushroom",
+     "count": 5
+    },
+    {
+     "id": 2027,
+     "name": "Monster Fang",
+     "count": 3
+    },
+    {
+     "id": 2028,
+     "name": "Monster Shell",
+     "count": 3
+    },
+    {
+     "id": 2030,
+     "name": "Monster Seed",
+     "count": 3
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 63,
+   "category": 2,
+   "dish": {
+    "id": 2163,
+    "name": "Sadist Monster Stew",
+    "description": "A spicy, bitter, energizing stew made for grown-up palates."
+   },
+   "peculiar": {
+    "id": 2263,
+    "name": "Infernal Stew",
+    "description": "A broth as spicy as hellfire, burning tongues and stomachs alike."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "HP +300 for all allies",
+   "ingredients": [
+    {
+     "id": 2000,
+     "name": "Crisp Onion",
+     "count": 3
+    },
+    {
+     "id": 2001,
+     "name": "Flaky Potato",
+     "count": 3
+    },
+    {
+     "id": 2011,
+     "name": "Red Pepper",
+     "count": 5
+    },
+    {
+     "id": 2019,
+     "name": "Ten-Year Miso",
+     "count": 5
+    },
+    {
+     "id": 2021,
+     "name": "Marbled Tenderloin",
+     "count": 5
+    },
+    {
+     "id": 2025,
+     "name": "Acerbic Tomato",
+     "count": 3
+    },
+    {
+     "id": 2028,
+     "name": "Monster Shell",
+     "count": 3
+    },
+    {
+     "id": 2034,
+     "name": "Monster Meat",
+     "count": 5
+    }
+   ],
+   "sold_at": [
+    "Kirsche Bar"
+   ]
+  },
+  {
+   "row": 64,
+   "category": 2,
+   "dish": {
+    "id": 2164,
+    "name": "Aurora Beans",
+    "description": "A dazzling sweet in various colors that boosts all abilities."
+   },
+   "peculiar": {
+    "id": 2264,
+    "name": "Mystic Aurora Drops",
+    "description": "Their eerie glow saps the strength of all who behold it."
+   },
+   "customized": {
+    "id": 2307,
+    "name": "Flamboyant Candy Lei",
+    "description": "A vivid, playful string of sweets only Olivier could devise."
+   },
+   "customized_by": [
+    "Olivier"
+   ],
+   "effect": "STR +15 for all allies",
+   "ingredients": [
+    {
+     "id": 2002,
+     "name": "Dirty Carrot",
+     "count": 4
+    },
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 3
+    },
+    {
+     "id": 2016,
+     "name": "Dragon Beans",
+     "count": 3
+    },
+    {
+     "id": 2023,
+     "name": "Firefly Mushroom",
+     "count": 3
+    },
+    {
+     "id": 2025,
+     "name": "Acerbic Tomato",
+     "count": 3
+    },
+    {
+     "id": 2033,
+     "name": "Monster Eye",
+     "count": 4
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 4
+    }
+   ],
+   "sold_at": [
+    "Dalmore Company"
+   ]
+  },
+  {
+   "row": 65,
+   "category": 2,
+   "dish": {
+    "id": 2165,
+    "name": "Mountain Man Stew",
+    "description": "A humble, mountain mushroom stew prepared in a miso broth."
+   },
+   "peculiar": {
+    "id": 2265,
+    "name": "River Hot Pot",
+    "description": "A hot pot light on seasoning while remaining distinctly savory."
+   },
+   "customized": {
+    "id": 2315,
+    "name": "Taito School Hot Pot",
+    "description": "A super spicy hot pot consumed by Zin in his younger years."
+   },
+   "customized_by": [
+    "Zin"
+   ],
+   "effect": "DEF +15 for all allies",
+   "ingredients": [
+    {
+     "id": 2000,
+     "name": "Crisp Onion",
+     "count": 4
+    },
+    {
+     "id": 2004,
+     "name": "Royal Leaf",
+     "count": 4
+    },
+    {
+     "id": 2019,
+     "name": "Ten-Year Miso",
+     "count": 5
+    },
+    {
+     "id": 2023,
+     "name": "Firefly Mushroom",
+     "count": 5
+    },
+    {
+     "id": 2024,
+     "name": "Bear Claw",
+     "count": 3
+    },
+    {
+     "id": 2028,
+     "name": "Monster Shell",
+     "count": 3
+    },
+    {
+     "id": 2029,
+     "name": "Monster Bone",
+     "count": 2
+    },
+    {
+     "id": 2035,
+     "name": "Monster Tender",
+     "count": 3
+    }
+   ],
+   "sold_at": [
+    "Maple Leaf Inn"
+   ]
+  },
+  {
+   "row": 66,
+   "category": 2,
+   "dish": {
+    "id": 2166,
+    "name": "Protein Hot Pot",
+    "description": "A hot pot chock full of stomach-filling savory meat."
+   },
+   "peculiar": {
+    "id": 2266,
+    "name": "Giant's Stew",
+    "description": "A sizable, powerful meal consisting almost entirely of meat."
+   },
+   "customized": null,
+   "customized_by": [],
+   "effect": "ATS +15 for all allies",
+   "ingredients": [
+    {
+     "id": 2020,
+     "name": "Century-Old Liquor",
+     "count": 5
+    },
+    {
+     "id": 2021,
+     "name": "Marbled Tenderloin",
+     "count": 3
+    },
+    {
+     "id": 2022,
+     "name": "Girderfish",
+     "count": 3
+    },
+    {
+     "id": 2027,
+     "name": "Monster Fang",
+     "count": 3
+    },
+    {
+     "id": 2029,
+     "name": "Monster Bone",
+     "count": 3
+    },
+    {
+     "id": 2034,
+     "name": "Monster Meat",
+     "count": 3
+    },
+    {
+     "id": 2035,
+     "name": "Monster Tender",
+     "count": 3
+    },
+    {
+     "id": 2036,
+     "name": "Monster Fish Meat",
+     "count": 3
+    }
+   ],
+   "sold_at": [
+    "Sanktheim Gate - Cafeteria"
+   ]
+  },
+  {
+   "row": 67,
+   "category": 2,
+   "dish": {
+    "id": 2167,
+    "name": "Bitter Omelet",
+    "description": "A curiously appetizing omelet despite its tartness."
+   },
+   "peculiar": {
+    "id": 2267,
+    "name": "Sour Omelet",
+    "description": "An unintentionally sour omelet, making it curiously appetizing."
+   },
+   "customized": {
+    "id": 2316,
+    "name": "Mom's Omelet & Chicken Rice",
+    "description": "A fluffy omelet, served over chicken rice. Estelle keeps the recipe alive."
+   },
+   "customized_by": [
+    "Estelle"
+   ],
+   "effect": "ADF +15 for all allies",
+   "ingredients": [
+    {
+     "id": 2002,
+     "name": "Dirty Carrot",
+     "count": 4
+    },
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 4
+    },
+    {
+     "id": 2007,
+     "name": "Fresh Cheese",
+     "count": 5
+    },
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 5
+    },
+    {
+     "id": 2016,
+     "name": "Dragon Beans",
+     "count": 5
+    },
+    {
+     "id": 2025,
+     "name": "Acerbic Tomato",
+     "count": 5
+    },
+    {
+     "id": 2030,
+     "name": "Monster Seed",
+     "count": 5
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 5
+    }
+   ],
+   "sold_at": [
+    "Arseille - Cafeteria"
+   ]
+  },
+  {
+   "row": 68,
+   "category": 2,
+   "dish": {
+    "id": 2168,
+    "name": "Resurrection Jelly",
+    "description": "A new kind of jelly that melts as soon as it enters the mouth."
+   },
+   "peculiar": {
+    "id": 2268,
+    "name": "Fortune Jelly",
+    "description": "A mystical jelly that bestows Fortune for unknown reasons."
+   },
+   "customized": {
+    "id": 2303,
+    "name": "Compote Jelly",
+    "description": "A homemade jelly filled with plenty of Estelle's favorite fruits."
+   },
+   "customized_by": [
+    "Joshua"
+   ],
+   "effect": "Support EXP +3500 for all allies",
+   "ingredients": [
+    {
+     "id": 2004,
+     "name": "Royal Leaf",
+     "count": 4
+    },
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 4
+    },
+    {
+     "id": 2013,
+     "name": "Ripe Apple",
+     "count": 5
+    },
+    {
+     "id": 2014,
+     "name": "Passion Orange",
+     "count": 5
+    },
+    {
+     "id": 2015,
+     "name": "Azelia Fruit",
+     "count": 5
+    },
+    {
+     "id": 2024,
+     "name": "Bear Claw",
+     "count": 5
+    },
+    {
+     "id": 2033,
+     "name": "Monster Eye",
+     "count": 5
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 5
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 69,
+   "category": 2,
+   "dish": {
+    "id": 2169,
+    "name": "Ancient Steak",
+    "description": "An aged steak whose savoriness reveals itself with each bite."
+   },
+   "peculiar": {
+    "id": 2269,
+    "name": "Phantasmal Steak",
+    "description": "A steak that feels akin to a mirage, as it melts once eaten."
+   },
+   "customized": {
+    "id": 2309,
+    "name": "Bustling Meatloaf",
+    "description": "A large pan of meatloaf full of memories from the orphanage."
+   },
+   "customized_by": [
+    "Kloe"
+   ],
+   "effect": "SPD +2 for all allies",
+   "ingredients": [
+    {
+     "id": 2001,
+     "name": "Flaky Potato",
+     "count": 4
+    },
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 4
+    },
+    {
+     "id": 2010,
+     "name": "Black Pepper",
+     "count": 4
+    },
+    {
+     "id": 2017,
+     "name": "Olive Oil",
+     "count": 4
+    },
+    {
+     "id": 2031,
+     "name": "Monster Powder",
+     "count": 4
+    },
+    {
+     "id": 2032,
+     "name": "Monster Tail",
+     "count": 4
+    },
+    {
+     "id": 2034,
+     "name": "Monster Meat",
+     "count": 4
+    },
+    {
+     "id": 2035,
+     "name": "Monster Tender",
+     "count": 5
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 70,
+   "category": 3,
+   "dish": {
+    "id": 2300,
+    "name": "Ham & Egg Feast",
+    "description": "Estelle's specialty: a sandwich stuffed with ham and eggs."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Estelle"
+   ],
+   "base_dish": {
+    "id": 2101,
+    "name": "Herb Sandwich"
+   },
+   "effect": "ACC +2 for all allies",
+   "ingredients": [
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 1
+    },
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 1
+    },
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 1
+    },
+    {
+     "id": 2034,
+     "name": "Monster Meat",
+     "count": 1
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 71,
+   "category": 3,
+   "dish": {
+    "id": 2301,
+    "name": "Homemade Seafood Risotto",
+    "description": "A risotto with flavors that recall a paella enjoyed in days past."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Estelle"
+   ],
+   "base_dish": {
+    "id": 2154,
+    "name": "Platinum Risotto"
+   },
+   "effect": "AEV +2 for all allies",
+   "ingredients": [
+    {
+     "id": 2000,
+     "name": "Crisp Onion",
+     "count": 3
+    },
+    {
+     "id": 2018,
+     "name": "Tri-Colored Brown Rice",
+     "count": 5
+    },
+    {
+     "id": 2022,
+     "name": "Girderfish",
+     "count": 3
+    },
+    {
+     "id": 2040,
+     "name": "Plump Fish Meat",
+     "count": 2
+    },
+    {
+     "id": 2027,
+     "name": "Monster Fang",
+     "count": 2
+    },
+    {
+     "id": 2028,
+     "name": "Monster Shell",
+     "count": 2
+    },
+    {
+     "id": 2032,
+     "name": "Monster Tail",
+     "count": 2
+    },
+    {
+     "id": 2036,
+     "name": "Monster Fish Meat",
+     "count": 3
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 72,
+   "category": 3,
+   "dish": {
+    "id": 2316,
+    "name": "Mom's Omelet & Chicken Rice",
+    "description": "A fluffy omelet, served over chicken rice. Estelle keeps the recipe alive."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Estelle"
+   ],
+   "base_dish": {
+    "id": 2167,
+    "name": "Bitter Omelet"
+   },
+   "effect": "HP +450 for all allies",
+   "ingredients": [
+    {
+     "id": 2000,
+     "name": "Crisp Onion",
+     "count": 3
+    },
+    {
+     "id": 2002,
+     "name": "Dirty Carrot",
+     "count": 3
+    },
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 3
+    },
+    {
+     "id": 2017,
+     "name": "Olive Oil",
+     "count": 3
+    },
+    {
+     "id": 2018,
+     "name": "Tri-Colored Brown Rice",
+     "count": 3
+    },
+    {
+     "id": 2025,
+     "name": "Acerbic Tomato",
+     "count": 5
+    },
+    {
+     "id": 2035,
+     "name": "Monster Tender",
+     "count": 5
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 5
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 73,
+   "category": 3,
+   "dish": {
+    "id": 2302,
+    "name": "Plump Salisbury Steak",
+    "description": "Joshua's specialty: a beefy platter for budding bracers."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Joshua"
+   ],
+   "base_dish": {
+    "id": 2153,
+    "name": "Victor's Steak"
+   },
+   "effect": "CRT +2 for all allies",
+   "ingredients": [
+    {
+     "id": 2000,
+     "name": "Crisp Onion",
+     "count": 3
+    },
+    {
+     "id": 2001,
+     "name": "Flaky Potato",
+     "count": 3
+    },
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 3
+    },
+    {
+     "id": 2010,
+     "name": "Black Pepper",
+     "count": 3
+    },
+    {
+     "id": 2017,
+     "name": "Olive Oil",
+     "count": 4
+    },
+    {
+     "id": 2021,
+     "name": "Marbled Tenderloin",
+     "count": 5
+    },
+    {
+     "id": 2032,
+     "name": "Monster Tail",
+     "count": 4
+    },
+    {
+     "id": 2034,
+     "name": "Monster Meat",
+     "count": 4
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 74,
+   "category": 3,
+   "dish": {
+    "id": 2303,
+    "name": "Compote Jelly",
+    "description": "A homemade jelly filled with plenty of Estelle's favorite fruits."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Joshua"
+   ],
+   "base_dish": {
+    "id": 2168,
+    "name": "Resurrection Jelly"
+   },
+   "effect": "SPD +3 for all allies",
+   "ingredients": [
+    {
+     "id": 2004,
+     "name": "Royal Leaf",
+     "count": 4
+    },
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 4
+    },
+    {
+     "id": 2013,
+     "name": "Ripe Apple",
+     "count": 5
+    },
+    {
+     "id": 2014,
+     "name": "Passion Orange",
+     "count": 5
+    },
+    {
+     "id": 2015,
+     "name": "Azelia Fruit",
+     "count": 5
+    },
+    {
+     "id": 2025,
+     "name": "Acerbic Tomato",
+     "count": 5
+    },
+    {
+     "id": 2033,
+     "name": "Monster Eye",
+     "count": 5
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 5
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 75,
+   "category": 3,
+   "dish": {
+    "id": 2304,
+    "name": "Breeze Basil Pasta",
+    "description": "A fragrant pasta that pairs exquisitely with a dry white wine."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Scherazard"
+   ],
+   "base_dish": {
+    "id": 2105,
+    "name": "Sea Breeze Soup"
+   },
+   "effect": "EVA +2 for all allies",
+   "ingredients": [
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 1
+    },
+    {
+     "id": 2004,
+     "name": "Royal Leaf",
+     "count": 1
+    },
+    {
+     "id": 2007,
+     "name": "Fresh Cheese",
+     "count": 1
+    },
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 1
+    },
+    {
+     "id": 2017,
+     "name": "Olive Oil",
+     "count": 1
+    },
+    {
+     "id": 2031,
+     "name": "Monster Powder",
+     "count": 1
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 76,
+   "category": 3,
+   "dish": {
+    "id": 2305,
+    "name": "Exotic Fizz",
+    "description": "A beverage with a unique combination of flavors and acidity."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Scherazard"
+   ],
+   "base_dish": {
+    "id": 2144,
+    "name": "Mighty Juice"
+   },
+   "effect": "CRT +2 for all allies",
+   "ingredients": [
+    {
+     "id": 2014,
+     "name": "Passion Orange",
+     "count": 3
+    },
+    {
+     "id": 2015,
+     "name": "Azelia Fruit",
+     "count": 3
+    },
+    {
+     "id": 2020,
+     "name": "Century-Old Liquor",
+     "count": 2
+    },
+    {
+     "id": 2024,
+     "name": "Bear Claw",
+     "count": 3
+    },
+    {
+     "id": 2026,
+     "name": "Monster Horn",
+     "count": 2
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 2
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 77,
+   "category": 3,
+   "dish": {
+    "id": 2306,
+    "name": "Red Wine Curry",
+    "description": "A certain bard's specialty, enriched with a hint of red wine."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Olivier"
+   ],
+   "base_dish": {
+    "id": 2130,
+    "name": "Curry of Dreams"
+   },
+   "effect": "EVA +2 for all allies",
+   "ingredients": [
+    {
+     "id": 2000,
+     "name": "Crisp Onion",
+     "count": 3
+    },
+    {
+     "id": 2001,
+     "name": "Flaky Potato",
+     "count": 3
+    },
+    {
+     "id": 2002,
+     "name": "Dirty Carrot",
+     "count": 3
+    },
+    {
+     "id": 2018,
+     "name": "Tri-Colored Brown Rice",
+     "count": 3
+    },
+    {
+     "id": 2020,
+     "name": "Century-Old Liquor",
+     "count": 1
+    },
+    {
+     "id": 2025,
+     "name": "Acerbic Tomato",
+     "count": 1
+    },
+    {
+     "id": 2032,
+     "name": "Monster Tail",
+     "count": 1
+    },
+    {
+     "id": 2035,
+     "name": "Monster Tender",
+     "count": 1
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 78,
+   "category": 3,
+   "dish": {
+    "id": 2307,
+    "name": "Flamboyant Candy Lei",
+    "description": "A vivid, playful string of sweets only Olivier could devise."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Olivier"
+   ],
+   "base_dish": {
+    "id": 2164,
+    "name": "Aurora Beans"
+   },
+   "effect": "ACC +2 for all allies",
+   "ingredients": [
+    {
+     "id": 2002,
+     "name": "Dirty Carrot",
+     "count": 4
+    },
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 4
+    },
+    {
+     "id": 2016,
+     "name": "Dragon Beans",
+     "count": 4
+    },
+    {
+     "id": 2023,
+     "name": "Firefly Mushroom",
+     "count": 3
+    },
+    {
+     "id": 2025,
+     "name": "Acerbic Tomato",
+     "count": 3
+    },
+    {
+     "id": 2033,
+     "name": "Monster Eye",
+     "count": 4
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 4
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 79,
+   "category": 3,
+   "dish": {
+    "id": 2308,
+    "name": "White Chiffon Cake",
+    "description": "Kloe's specialty: a cake she learned at the Royal Academy."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Kloe"
+   ],
+   "base_dish": {
+    "id": 2114,
+    "name": "Fruit Kingdom"
+   },
+   "effect": "SPD +3 for all allies",
+   "ingredients": [
+    {
+     "id": 2008,
+     "name": "Maple Sugar",
+     "count": 1
+    },
+    {
+     "id": 2013,
+     "name": "Ripe Apple",
+     "count": 1
+    },
+    {
+     "id": 2014,
+     "name": "Passion Orange",
+     "count": 1
+    },
+    {
+     "id": 2015,
+     "name": "Azelia Fruit",
+     "count": 1
+    },
+    {
+     "id": 2030,
+     "name": "Monster Seed",
+     "count": 1
+    },
+    {
+     "id": 2031,
+     "name": "Monster Powder",
+     "count": 1
+    },
+    {
+     "id": 2039,
+     "name": "Monster Gelatin",
+     "count": 1
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 80,
+   "category": 3,
+   "dish": {
+    "id": 2309,
+    "name": "Bustling Meatloaf",
+    "description": "A large pan of meatloaf full of memories from the orphanage."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Kloe"
+   ],
+   "base_dish": {
+    "id": 2169,
+    "name": "Ancient Steak"
+   },
+   "effect": "AEV +2 for all allies",
+   "ingredients": [
+    {
+     "id": 2001,
+     "name": "Flaky Potato",
+     "count": 4
+    },
+    {
+     "id": 2009,
+     "name": "Coarse Rock Salt",
+     "count": 4
+    },
+    {
+     "id": 2010,
+     "name": "Black Pepper",
+     "count": 4
+    },
+    {
+     "id": 2017,
+     "name": "Olive Oil",
+     "count": 4
+    },
+    {
+     "id": 2031,
+     "name": "Monster Powder",
+     "count": 4
+    },
+    {
+     "id": 2032,
+     "name": "Monster Tail",
+     "count": 5
+    },
+    {
+     "id": 2034,
+     "name": "Monster Meat",
+     "count": 4
+    },
+    {
+     "id": 2035,
+     "name": "Monster Tender",
+     "count": 5
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 81,
+   "category": 3,
+   "dish": {
+    "id": 2310,
+    "name": "Thunderous Potato Soup",
+    "description": "Agate's specialty: simple, stomach-filling combat rations."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Agate"
+   ],
+   "base_dish": {
+    "id": 2109,
+    "name": "Toasty Potato Wedges"
+   },
+   "effect": "CRT +2 for all allies",
+   "ingredients": [
+    {
+     "id": 2001,
+     "name": "Flaky Potato",
+     "count": 2
+    },
+    {
+     "id": 2011,
+     "name": "Red Pepper",
+     "count": 1
+    },
+    {
+     "id": 2023,
+     "name": "Firefly Mushroom",
+     "count": 1
+    },
+    {
+     "id": 2029,
+     "name": "Monster Bone",
+     "count": 1
+    },
+    {
+     "id": 2034,
+     "name": "Monster Meat",
+     "count": 1
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 82,
+   "category": 3,
+   "dish": {
+    "id": 2311,
+    "name": "Draconic Meatballs",
+    "description": "Aggressively spiced meatballs that test one's grit and guts."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Agate"
+   ],
+   "base_dish": {
+    "id": 2151,
+    "name": "Spicy Meatballs"
+   },
+   "effect": "ACC +2 for all allies",
+   "ingredients": [
+    {
+     "id": 2011,
+     "name": "Red Pepper",
+     "count": 5
+    },
+    {
+     "id": 2016,
+     "name": "Dragon Beans",
+     "count": 3
+    },
+    {
+     "id": 2021,
+     "name": "Marbled Tenderloin",
+     "count": 3
+    },
+    {
+     "id": 2025,
+     "name": "Acerbic Tomato",
+     "count": 2
+    },
+    {
+     "id": 2027,
+     "name": "Monster Fang",
+     "count": 2
+    },
+    {
+     "id": 2035,
+     "name": "Monster Tender",
+     "count": 3
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 83,
+   "category": 3,
+   "dish": {
+    "id": 2312,
+    "name": "Omelet Pilaf",
+    "description": "Tita's specialty: a nutritious fusion of a pilaf and omelet rice."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Tita"
+   ],
+   "base_dish": {
+    "id": 2118,
+    "name": "Passionate Egg Roll"
+   },
+   "effect": "AEV +2 for all allies",
+   "ingredients": [
+    {
+     "id": 2002,
+     "name": "Dirty Carrot",
+     "count": 1
+    },
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 2
+    },
+    {
+     "id": 2011,
+     "name": "Red Pepper",
+     "count": 1
+    },
+    {
+     "id": 2018,
+     "name": "Tri-Colored Brown Rice",
+     "count": 1
+    },
+    {
+     "id": 2021,
+     "name": "Marbled Tenderloin",
+     "count": 1
+    },
+    {
+     "id": 2036,
+     "name": "Monster Fish Meat",
+     "count": 1
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 2
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 84,
+   "category": 3,
+   "dish": {
+    "id": 2313,
+    "name": "Pom Pom Cookie",
+    "description": "A cookie recipe researched and developed by Tita herself."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Tita"
+   ],
+   "base_dish": {
+    "id": 2150,
+    "name": "Green Cookie"
+   },
+   "effect": "SPD +3 for all allies",
+   "ingredients": [
+    {
+     "id": 2003,
+     "name": "Fresh Herb",
+     "count": 2
+    },
+    {
+     "id": 2004,
+     "name": "Royal Leaf",
+     "count": 2
+    },
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 2
+    },
+    {
+     "id": 2006,
+     "name": "Fresh Milk",
+     "count": 2
+    },
+    {
+     "id": 2012,
+     "name": "Freshly-Milled Flour",
+     "count": 2
+    },
+    {
+     "id": 2016,
+     "name": "Dragon Beans",
+     "count": 2
+    },
+    {
+     "id": 2030,
+     "name": "Monster Seed",
+     "count": 3
+    },
+    {
+     "id": 2031,
+     "name": "Monster Powder",
+     "count": 3
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 85,
+   "category": 3,
+   "dish": {
+    "id": 2314,
+    "name": "Tiger Dragon Stir-Fry",
+    "description": "An Eastern rice and egg dish, fried to fluffy perfection."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Zin"
+   ],
+   "base_dish": {
+    "id": 2136,
+    "name": "Three-Egg Rice Porridge"
+   },
+   "effect": "SPD +3 for all allies",
+   "ingredients": [
+    {
+     "id": 2005,
+     "name": "Fresh Egg",
+     "count": 2
+    },
+    {
+     "id": 2018,
+     "name": "Tri-Colored Brown Rice",
+     "count": 2
+    },
+    {
+     "id": 2021,
+     "name": "Marbled Tenderloin",
+     "count": 2
+    },
+    {
+     "id": 2040,
+     "name": "Plump Fish Meat",
+     "count": 1
+    },
+    {
+     "id": 2026,
+     "name": "Monster Horn",
+     "count": 1
+    },
+    {
+     "id": 2034,
+     "name": "Monster Meat",
+     "count": 1
+    },
+    {
+     "id": 2037,
+     "name": "Monster Bird Egg",
+     "count": 1
+    },
+    {
+     "id": 2038,
+     "name": "Monster Roe",
+     "count": 1
+    }
+   ],
+   "sold_at": []
+  },
+  {
+   "row": 86,
+   "category": 3,
+   "dish": {
+    "id": 2315,
+    "name": "Taito School Hot Pot",
+    "description": "A super spicy hot pot consumed by Zin in his younger years."
+   },
+   "peculiar": null,
+   "customized": null,
+   "customized_by": [
+    "Zin"
+   ],
+   "base_dish": {
+    "id": 2165,
+    "name": "Mountain Man Stew"
+   },
+   "effect": "EVA +2 for all allies",
+   "ingredients": [
+    {
+     "id": 2004,
+     "name": "Royal Leaf",
+     "count": 4
+    },
+    {
+     "id": 2011,
+     "name": "Red Pepper",
+     "count": 4
+    },
+    {
+     "id": 2019,
+     "name": "Ten-Year Miso",
+     "count": 5
+    },
+    {
+     "id": 2023,
+     "name": "Firefly Mushroom",
+     "count": 3
+    },
+    {
+     "id": 2026,
+     "name": "Monster Horn",
+     "count": 2
+    },
+    {
+     "id": 2029,
+     "name": "Monster Bone",
+     "count": 3
+    },
+    {
+     "id": 2035,
+     "name": "Monster Tender",
+     "count": 3
+    },
+    {
+     "id": 2038,
+     "name": "Monster Roe",
+     "count": 4
+    }
+   ],
+   "sold_at": []
+  }
+ ]
+}

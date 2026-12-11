@@ -116,3 +116,7 @@ details.card summary { cursor: pointer; font-weight: 600; }
 .el-time { color: #6b4fa0; border-color: #6b4fa0; }
 .el-space { color: #b8860b; border-color: #b8860b; }
 .el-mirage { color: #7f8c8d; border-color: #7f8c8d; }
+/* Cooking */
+.ing { margin: 0; padding-left: 1rem; white-space: nowrap; }
+.tags .tag { display: inline-block; margin: 0 .25rem .25rem 0; }
+.dish .small { margin-top: .25rem; }

@@ -168,6 +168,7 @@ export function parseSave(buf) {
     quests, questsImported: parseQuests(dv, OFF.questsImported).length, questsFC: parseQuests(dv, OFF.questsImported),
     scenarioFlags, monstersRecorded, fishTypesCaught,
     fishCaught: Array.from({ length: 4 }, (_, k) => u32(OFF.fishCounts + k * 4)),
+    itemFlags: Uint16Array.from({ length: 5000 }, (_, id) => dv.getUint16(OFF.inventory + id * 4 + 2, true)), // per item: 0x04 recipe learned, 0x10 dish created
     rewardsDone, rewardFlags, scenarioFlagBits: state.slice(OFF.scenarioFlags, OFF.scenarioFlags + 0x1000), artsKnown: arts.size, globalWork,
   };
 }
