@@ -8,6 +8,7 @@ const TABS = [
   { id: 'achievements', title: 'Achievements', load: () => import('./pages/achievements.js') },
   { id: 'quests', title: 'Quests', load: () => import('./pages/quests.js') },
   { id: 'books', title: 'Books', load: () => import('./pages/books.js') },
+  { id: 'arts', title: 'Arts', load: () => import('./pages/arts.js') },
   { id: 'rewards', title: 'Rewards', load: () => import('./pages/rewards.js') },
   { id: 'my-save', title: 'My Save', load: () => import('./pages/my-save.js') },
 ];

@@ -1,0 +1,866 @@
+{
+ "source": "t_skill.tbl SkillParam (orbal arts), t_orbment.tbl ArtsParam, t_itemhelp.tbl AttrTypeHelpData (table_en.pac); counter from t_achievement",
+ "activate_all_work": 65,
+ "elements": [
+  "Earth",
+  "Water",
+  "Fire",
+  "Wind",
+  "Time",
+  "Space",
+  "Mirage"
+ ],
+ "arts": [
+  {
+   "id": 100,
+   "name": "Stone Hammer",
+   "element": "Earth",
+   "ep": 20,
+   "needs": {
+    "Earth": 1
+   },
+   "flag": 8200,
+   "description": "Crush the enemy by dropping a large stone overhead."
+  },
+  {
+   "id": 101,
+   "name": "Earth Lance",
+   "element": "Earth",
+   "ep": 90,
+   "needs": {
+    "Earth": 2
+   },
+   "flag": 8201,
+   "description": "Cause deadly blades of rock to spring up from the earth."
+  },
+  {
+   "id": 102,
+   "name": "Petrify Breath",
+   "element": "Earth",
+   "ep": 150,
+   "needs": {
+    "Earth": 3,
+    "Wind": 2
+   },
+   "flag": 8202,
+   "description": "Expel noxious miasma."
+  },
+  {
+   "id": 103,
+   "name": "Stone Impact",
+   "element": "Earth",
+   "ep": 210,
+   "needs": {
+    "Earth": 4
+   },
+   "flag": 8203,
+   "description": "Crush the enemy by dropping a giant boulder overhead."
+  },
+  {
+   "id": 104,
+   "name": "Titanic Roar",
+   "element": "Earth",
+   "ep": 360,
+   "needs": {
+    "Earth": 6,
+    "Space": 4
+   },
+   "flag": 8204,
+   "description": "A devastating art that causes tremors in a limited area."
+  },
+  {
+   "id": 105,
+   "name": "Earth Guard",
+   "element": "Earth",
+   "ep": 120,
+   "needs": {
+    "Earth": 2,
+    "Mirage": 2
+   },
+   "flag": 8205,
+   "description": "Deploys an earth shield that negates a set amount of damage."
+  },
+  {
+   "id": 106,
+   "name": "Earth Wall",
+   "element": "Earth",
+   "ep": 300,
+   "needs": {
+    "Earth": 4,
+    "Space": 3
+   },
+   "flag": 8206,
+   "description": "Form a wall of earth that fully blocks one attack."
+  },
+  {
+   "id": 107,
+   "name": "Crest",
+   "element": "Earth",
+   "ep": 30,
+   "needs": {
+    "Earth": 1,
+    "Space": 1
+   },
+   "flag": 8207,
+   "description": "Grants the earth's protection and gradually restores HP."
+  },
+  {
+   "id": 108,
+   "name": "Petrify Cloud",
+   "element": "Earth",
+   "ep": 270,
+   "needs": {
+    "Earth": 5,
+    "Wind": 3
+   },
+   "flag": 8208,
+   "description": "Releases a surging, noxious miasma."
+  },
+  {
+   "id": 109,
+   "name": "Atlas Hammer",
+   "element": "Earth",
+   "ep": 420,
+   "needs": {
+    "Earth": 8,
+    "Space": 6
+   },
+   "flag": 8209,
+   "description": "Gather nearby rocks into a large mass and slam it down."
+  },
+  {
+   "id": 110,
+   "name": "Geo Catastrophe",
+   "element": "Earth",
+   "ep": 540,
+   "needs": {
+    "Earth": 9,
+    "Wind": 7,
+    "Mirage": 7
+   },
+   "flag": 8210,
+   "description": "Harness magma to trigger localized tremors."
+  },
+  {
+   "id": 111,
+   "name": "La Crest",
+   "element": "Earth",
+   "ep": 120,
+   "needs": {
+    "Earth": 4,
+    "Space": 4
+   },
+   "flag": 8211,
+   "description": "Grants nearby allies the earth's protection and life force."
+  },
+  {
+   "id": 112,
+   "name": "Gaia Shield",
+   "element": "Earth",
+   "ep": 480,
+   "needs": {
+    "Earth": 9,
+    "Time": 7
+   },
+   "flag": 8212,
+   "description": "Create an earth shield that reflects one physical hit."
+  },
+  {
+   "id": 115,
+   "name": "Aqua Bleed",
+   "element": "Water",
+   "ep": 20,
+   "needs": {
+    "Water": 1
+   },
+   "flag": 8213,
+   "description": "Slam the enemy with a dense torrent of water."
+  },
+  {
+   "id": 116,
+   "name": "Blue Impact",
+   "element": "Water",
+   "ep": 180,
+   "needs": {
+    "Water": 3
+   },
+   "flag": 8214,
+   "description": "Cleave the enemy with an eruption of pressurized water."
+  },
+  {
+   "id": 117,
+   "name": "Diamond Dust",
+   "element": "Water",
+   "ep": 360,
+   "needs": {
+    "Water": 5,
+    "Space": 5
+   },
+   "flag": 8215,
+   "description": "Freeze the enemy solid with frigid winds."
+  },
+  {
+   "id": 118,
+   "name": "Tear",
+   "element": "Water",
+   "ep": 20,
+   "needs": {
+    "Water": 1
+   },
+   "flag": 8216,
+   "description": "Slightly heal one ally's HP with restorative water."
+  },
+  {
+   "id": 119,
+   "name": "Teara",
+   "element": "Water",
+   "ep": 90,
+   "needs": {
+    "Water": 3,
+    "Mirage": 2
+   },
+   "flag": 8217,
+   "description": "Moderately heal one ally's HP with restorative water."
+  },
+  {
+   "id": 120,
+   "name": "Tearal",
+   "element": "Water",
+   "ep": 150,
+   "needs": {
+    "Water": 5,
+    "Mirage": 3
+   },
+   "flag": 8218,
+   "description": "Greatly heal one ally's HP with restorative water."
+  },
+  {
+   "id": 121,
+   "name": "La Tear",
+   "element": "Water",
+   "ep": 90,
+   "needs": {
+    "Water": 2,
+    "Space": 2
+   },
+   "flag": 8219,
+   "description": "Slightly heal HP of allies in range with restorative water."
+  },
+  {
+   "id": 122,
+   "name": "La Teara",
+   "element": "Water",
+   "ep": 180,
+   "needs": {
+    "Water": 4,
+    "Wind": 2,
+    "Space": 2
+   },
+   "flag": 8220,
+   "description": "Moderately heal HP of allies in range with restorative water."
+  },
+  {
+   "id": 123,
+   "name": "Curia",
+   "element": "Water",
+   "ep": 30,
+   "needs": {
+    "Water": 2,
+    "Mirage": 1
+   },
+   "flag": 8221,
+   "description": "Dispel debuffs on one ally using purifying water."
+  },
+  {
+   "id": 124,
+   "name": "La Curia",
+   "element": "Water",
+   "ep": 90,
+   "needs": {
+    "Water": 3,
+    "Mirage": 2
+   },
+   "flag": 8222,
+   "description": "Dispel debuffs on allies in range using purifying water."
+  },
+  {
+   "id": 125,
+   "name": "Blue Ascension",
+   "element": "Water",
+   "ep": 420,
+   "needs": {
+    "Water": 7
+   },
+   "flag": 8223,
+   "description": "Detonate a condensed mass of water in a huge explosion."
+  },
+  {
+   "id": 126,
+   "name": "Cocytus",
+   "element": "Water",
+   "ep": 540,
+   "needs": {
+    "Water": 9,
+    "Time": 7,
+    "Space": 7
+   },
+   "flag": 8224,
+   "description": "Conjure a towering geyser-like pillar of water."
+  },
+  {
+   "id": 127,
+   "name": "La Tearal",
+   "element": "Water",
+   "ep": 360,
+   "needs": {
+    "Water": 6,
+    "Wind": 3,
+    "Space": 3
+   },
+   "flag": 8225,
+   "description": "Greatly heal HP of allies in range with restorative water."
+  },
+  {
+   "id": 128,
+   "name": "Tear-All",
+   "element": "Water",
+   "ep": 240,
+   "needs": {
+    "Water": 7,
+    "Mirage": 5
+   },
+   "flag": 8226,
+   "description": "Fully heal one ally's HP with restorative water."
+  },
+  {
+   "id": 135,
+   "name": "Fire Bolt",
+   "element": "Fire",
+   "ep": 20,
+   "needs": {
+    "Fire": 1
+   },
+   "flag": 8227,
+   "description": "Let loose a roaring fireball."
+  },
+  {
+   "id": 136,
+   "name": "Flare Arrow",
+   "element": "Fire",
+   "ep": 150,
+   "needs": {
+    "Fire": 2
+   },
+   "flag": 8228,
+   "description": "Shower the enemy with scorching flames."
+  },
+  {
+   "id": 137,
+   "name": "Napalm Blow",
+   "element": "Fire",
+   "ep": 210,
+   "needs": {
+    "Fire": 3,
+    "Wind": 2
+   },
+   "flag": 8229,
+   "description": "Cause crimson flames to erupt from below."
+  },
+  {
+   "id": 138,
+   "name": "Fire Bolt EX",
+   "element": "Fire",
+   "ep": 270,
+   "needs": {
+    "Fire": 4
+   },
+   "flag": 8230,
+   "description": "An enhanced Fire Bolt art that shoots multiple fireballs."
+  },
+  {
+   "id": 139,
+   "name": "Spiral Flare",
+   "element": "Fire",
+   "ep": 360,
+   "needs": {
+    "Fire": 5,
+    "Wind": 3
+   },
+   "flag": 8231,
+   "description": "Send scorching flame arrows soaring through the air."
+  },
+  {
+   "id": 140,
+   "name": "Volcanic Rave",
+   "element": "Fire",
+   "ep": 420,
+   "needs": {
+    "Earth": 4,
+    "Fire": 5
+   },
+   "flag": 8232,
+   "description": "Concentrate energy at a single point to cause a massive explosion."
+  },
+  {
+   "id": 141,
+   "name": "Forte",
+   "element": "Fire",
+   "ep": 30,
+   "needs": {
+    "Fire": 1,
+    "Mirage": 1
+   },
+   "flag": 8233,
+   "description": "Grant fire protection and slowly increase CP."
+  },
+  {
+   "id": 142,
+   "name": "Meteo Fall",
+   "element": "Fire",
+   "ep": 480,
+   "needs": {
+    "Fire": 7,
+    "Time": 5
+   },
+   "flag": 8234,
+   "description": "Summon a meteor to strike the earth below."
+  },
+  {
+   "id": 143,
+   "name": "Cyclone Napalm",
+   "element": "Fire",
+   "ep": 540,
+   "needs": {
+    "Fire": 7,
+    "Wind": 5
+   },
+   "flag": 8235,
+   "description": "A whirling crimson inferno that decimates everything in its path."
+  },
+  {
+   "id": 144,
+   "name": "Arc Prominence",
+   "element": "Fire",
+   "ep": 600,
+   "needs": {
+    "Fire": 9,
+    "Mirage": 9
+   },
+   "flag": 8236,
+   "description": "Detonate a condensed ball of flames that scorches the ground."
+  },
+  {
+   "id": 145,
+   "name": "La Forte",
+   "element": "Fire",
+   "ep": 120,
+   "needs": {
+    "Fire": 4,
+    "Mirage": 4
+   },
+   "flag": 8237,
+   "description": "Grants allies within range fiery protection and vitality."
+  },
+  {
+   "id": 150,
+   "name": "Air Strike",
+   "element": "Wind",
+   "ep": 20,
+   "needs": {
+    "Wind": 1
+   },
+   "flag": 8238,
+   "description": "Slice the enemy with compressed air."
+  },
+  {
+   "id": 151,
+   "name": "Aerial",
+   "element": "Wind",
+   "ep": 180,
+   "needs": {
+    "Wind": 3
+   },
+   "flag": 8239,
+   "description": "Call forth a violent tornado filled with stones."
+  },
+  {
+   "id": 152,
+   "name": "Aero Storm",
+   "element": "Wind",
+   "ep": 360,
+   "needs": {
+    "Wind": 4,
+    "Time": 2,
+    "Mirage": 2
+   },
+   "flag": 8240,
+   "description": "Unleash a cyclone that slashes enemies with blades of air."
+  },
+  {
+   "id": 153,
+   "name": "Lightning",
+   "element": "Wind",
+   "ep": 150,
+   "needs": {
+    "Wind": 3,
+    "Space": 2
+   },
+   "flag": 8241,
+   "description": "Discharge a piercing bolt of electricity."
+  },
+  {
+   "id": 154,
+   "name": "Plasma Wave",
+   "element": "Wind",
+   "ep": 420,
+   "needs": {
+    "Fire": 3,
+    "Wind": 5,
+    "Space": 3
+   },
+   "flag": 8242,
+   "description": "Strike with a powerful surge of lightning."
+  },
+  {
+   "id": 155,
+   "name": "Sylphen Guard",
+   "element": "Wind",
+   "ep": 90,
+   "needs": {
+    "Wind": 2,
+    "Mirage": 2
+   },
+   "flag": 8243,
+   "description": "Create a wind barrier to dispel and nullify debuffs."
+  },
+  {
+   "id": 156,
+   "name": "Sylphen Wing",
+   "element": "Wind",
+   "ep": 270,
+   "needs": {
+    "Wind": 4,
+    "Mirage": 4
+   },
+   "flag": 8244,
+   "description": "Grant Foresight with the power of wind."
+  },
+  {
+   "id": 157,
+   "name": "Ragna Blast",
+   "element": "Wind",
+   "ep": 540,
+   "needs": {
+    "Fire": 5,
+    "Wind": 9,
+    "Space": 5
+   },
+   "flag": 8245,
+   "description": "Strike down foes with the thunder of justice."
+  },
+  {
+   "id": 158,
+   "name": "Grand Stream",
+   "element": "Wind",
+   "ep": 480,
+   "needs": {
+    "Wind": 7,
+    "Time": 5,
+    "Mirage": 5
+   },
+   "flag": 8246,
+   "description": "Shred enemies to pieces with a furious gale."
+  },
+  {
+   "id": 159,
+   "name": "Sylpharion",
+   "element": "Wind",
+   "ep": 600,
+   "needs": {
+    "Wind": 9,
+    "Mirage": 9
+   },
+   "flag": 8247,
+   "description": "The wind spirit bird's blessing reflects an arts-based attack once."
+  },
+  {
+   "id": 165,
+   "name": "Soul Blur",
+   "element": "Time",
+   "ep": 60,
+   "needs": {
+    "Time": 1
+   },
+   "flag": 8248,
+   "description": "Unleash a wave that shakes space-time."
+  },
+  {
+   "id": 166,
+   "name": "Shadow Spear",
+   "element": "Time",
+   "ep": 150,
+   "needs": {
+    "Time": 2
+   },
+   "flag": 8249,
+   "description": "A blade of time that shaves away life itself."
+  },
+  {
+   "id": 167,
+   "name": "Hell Gate",
+   "element": "Time",
+   "ep": 180,
+   "needs": {
+    "Fire": 2,
+    "Time": 3,
+    "Space": 2
+   },
+   "flag": 8250,
+   "description": "Suspend vital functions."
+  },
+  {
+   "id": 168,
+   "name": "White Gehenna",
+   "element": "Time",
+   "ep": 360,
+   "needs": {
+    "Time": 5,
+    "Mirage": 5
+   },
+   "flag": 8251,
+   "description": "Distort space-time with dark magic."
+  },
+  {
+   "id": 169,
+   "name": "Clock Up",
+   "element": "Time",
+   "ep": 60,
+   "needs": {
+    "Time": 1,
+    "Space": 1
+   },
+   "flag": 8252,
+   "description": "Accelerate the flow of time."
+  },
+  {
+   "id": 170,
+   "name": "Clock Up EX",
+   "element": "Time",
+   "ep": 480,
+   "needs": {
+    "Time": 5,
+    "Space": 5
+   },
+   "flag": 8253,
+   "description": "Greatly accelerate time, allowing targets to act immediately."
+  },
+  {
+   "id": 171,
+   "name": "Anti-Sept",
+   "element": "Time",
+   "ep": 180,
+   "needs": {
+    "Time": 2,
+    "Mirage": 2
+   },
+   "flag": 8254,
+   "description": "Prevent enemy arts and weaken foes."
+  },
+  {
+   "id": 172,
+   "name": "Anti-Sept All",
+   "element": "Time",
+   "ep": 360,
+   "needs": {
+    "Time": 3,
+    "Mirage": 3
+   },
+   "flag": 8255,
+   "description": "Prevent all enemy arts and weaken foes."
+  },
+  {
+   "id": 173,
+   "name": "Death Scream",
+   "element": "Time",
+   "ep": 480,
+   "needs": {
+    "Time": 7,
+    "Mirage": 7
+   },
+   "flag": 8256,
+   "description": "A deathly shriek that beckons to the underworld."
+  },
+  {
+   "id": 174,
+   "name": "Abyss Fall",
+   "element": "Time",
+   "ep": 660,
+   "needs": {
+    "Time": 9,
+    "Space": 9
+   },
+   "flag": 8257,
+   "description": "Summon an otherworldly messenger to lay waste to the battlefield."
+  },
+  {
+   "id": 175,
+   "name": "Orbal Down",
+   "element": "Time",
+   "ep": 480,
+   "needs": {
+    "Time": 9
+   },
+   "flag": 8258,
+   "description": "Delay the flow of time and cause adverse effects to the enemy."
+  },
+  {
+   "id": 180,
+   "name": "Dark Matter",
+   "element": "Space",
+   "ep": 90,
+   "needs": {
+    "Space": 2
+   },
+   "flag": 8259,
+   "description": "Unleash a high-pressure field that crushes foes."
+  },
+  {
+   "id": 181,
+   "name": "Lost Mobius",
+   "element": "Space",
+   "ep": 480,
+   "needs": {
+    "Time": 7,
+    "Space": 7
+   },
+   "flag": 8260,
+   "description": "Distort space to bend and crush foes."
+  },
+  {
+   "id": 182,
+   "name": "Thelas",
+   "element": "Space",
+   "ep": 60,
+   "needs": {
+    "Water": 2,
+    "Space": 4
+   },
+   "flag": 8261,
+   "description": "Revitalize one ally and restore a small amount of HP."
+  },
+  {
+   "id": 183,
+   "name": "Athelas",
+   "element": "Space",
+   "ep": 240,
+   "needs": {
+    "Water": 4,
+    "Space": 6
+   },
+   "flag": 8262,
+   "description": "Revitalize one ally and restore a large amount of HP."
+  },
+  {
+   "id": 184,
+   "name": "Celestial",
+   "element": "Space",
+   "ep": 720,
+   "needs": {
+    "Water": 9,
+    "Space": 9
+   },
+   "flag": 8263,
+   "description": "Revitalize all allies and fully restore their HP."
+  },
+  {
+   "id": 185,
+   "name": "Dark Matter EX",
+   "element": "Space",
+   "ep": 40,
+   "needs": null,
+   "flag": null,
+   "description": "Unleash an ultra high-pressure field that crushes foes."
+  },
+  {
+   "id": 186,
+   "name": "Genesic Barrier",
+   "element": "Space",
+   "ep": 360,
+   "needs": null,
+   "flag": null,
+   "description": "An impenetrable barrier that reflects all kinds of attacks."
+  },
+  {
+   "id": 195,
+   "name": "Saint",
+   "element": "Mirage",
+   "ep": 120,
+   "needs": {
+    "Water": 1,
+    "Wind": 1,
+    "Space": 1,
+    "Mirage": 2
+   },
+   "flag": 8264,
+   "description": "A cleansing radiance enhances all abilities and grants Fortune."
+  },
+  {
+   "id": 196,
+   "name": "Chaos Brand",
+   "element": "Mirage",
+   "ep": 90,
+   "needs": {
+    "Mirage": 3
+   },
+   "flag": 8265,
+   "description": "Warp the enemy's perception and weaken them."
+  },
+  {
+   "id": 197,
+   "name": "Silver Thorn",
+   "element": "Mirage",
+   "ep": 420,
+   "needs": {
+    "Mirage": 6
+   },
+   "flag": 8266,
+   "description": "Rain down a torrent of madness-laced silver blades."
+  },
+  {
+   "id": 198,
+   "name": "Phantom Pain",
+   "element": "Mirage",
+   "ep": 150,
+   "needs": {
+    "Mirage": 3
+   },
+   "flag": 8267,
+   "description": "Create hallucinations that render the enemy unconscious."
+  },
+  {
+   "id": 199,
+   "name": "Silent Cross",
+   "element": "Mirage",
+   "ep": 480,
+   "needs": {
+    "Mirage": 9
+   },
+   "flag": 8268,
+   "description": "Release a fog that saps willpower and brings misfortune."
+  },
+  {
+   "id": 200,
+   "name": "Zodiac",
+   "element": "Mirage",
+   "ep": 480,
+   "needs": {
+    "Water": 3,
+    "Wind": 3,
+    "Space": 3,
+    "Mirage": 6
+   },
+   "flag": 8269,
+   "description": "Enhance all abilities of allies within range and grant Fortune."
+  }
+ ]
+}
