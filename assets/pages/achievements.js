@@ -56,7 +56,7 @@ export async function render(root) {
   root.append(
     h('h2', {}, 'Achievements'),
     h('p', { class: 'lead' }, `All ${list.length} Steam achievements, in the game's own order and words.`),
-    save && h('p', { class: 'note' }, 'Showing progress from your save. Steam keeps the real unlock state; this is what the save itself records.'),
+    save ? h('p', { class: 'note' }, 'Showing progress from your save. Steam keeps the real unlock state; this is what the save itself records.') : '',
     h('div', { class: 'toolbar' }, search, chips),
     count,
     h('div', { class: 'table-wrap' }, h('table', {},
