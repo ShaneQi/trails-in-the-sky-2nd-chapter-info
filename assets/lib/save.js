@@ -150,11 +150,8 @@ export function parseSave(buf) {
   let rewardsDone = 0;
   for (let i = 0; i < 0x200; i++) if (state[OFF.rewardFlags + i] & 1) rewardsDone++;
 
-  const globalWork = {};
-  for (let i = 0; i < 256; i++) {
-    const v = workValue(u32(OFF.globalWork + i * 4));
-    if (v !== null && v !== 0) globalWork[i] = v;
-  }
+  const globalWork = Array.from({ length: 256 }, (_, i) => workValue(u32(OFF.globalWork + i * 4)) ?? 0);
+  const rewardFlags = state.slice(OFF.rewardFlags, OFF.rewardFlags + 0x200);
 
   const quests = parseQuests(dv, OFF.quests);
   const arts = new Set(characters.flatMap(c => c.arts));
@@ -171,7 +168,7 @@ export function parseSave(buf) {
     quests, questsImported: parseQuests(dv, OFF.questsImported).length,
     scenarioFlags, monstersRecorded, fishTypesCaught,
     fishCaught: Array.from({ length: 4 }, (_, k) => u32(OFF.fishCounts + k * 4)),
-    rewardsDone, artsKnown: arts.size, globalWork,
+    rewardsDone, rewardFlags, artsKnown: arts.size, globalWork,
   };
 }
 

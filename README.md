@@ -8,8 +8,10 @@ No build step: plain HTML, CSS and ES modules, so it runs on GitHub Pages as is
 
 | Tab | Data |
 |---|---|
-| Achievements | `data/achievements.json` (49 entries); per-achievement save progress in `assets/lib/achievement-progress.js` |
-| My Save | the user's own save, parsed in the browser |
+| Achievements | `data/achievements.json` (49, from `t_achievement` PlayRecordData + exe ids); save progress via `data/reward_objectives.json` (222 rows) and `assets/lib/achievement-progress.js` |
+| My Save | the user's own save, parsed in the browser; names from `data/characters.json` (`t_name`) and `data/items.json` (`t_item`) |
+
+Game tables come from `data/game_en/` in the context repo (made by its `tools/gamedata.js` from `table_en.pac`).
 
 ## Save file support
 

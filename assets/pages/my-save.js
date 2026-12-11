@@ -3,13 +3,20 @@ import { getSave, clear } from '../lib/store.js';
 import { formatPlaytime } from '../lib/save.js';
 
 const fmt = n => n.toLocaleString('en-US');
-const KNOWN_CHR = { 0: 'Estelle' };   // chr ids; more names need the game's name table
-const chrName = id => KNOWN_CHR[id] ?? `Character #${id}`;
+let names = null;   // { characters, items } from the game's own tables
+async function loadNames() {
+  if (!names) {
+    const [c, i] = await Promise.all(['data/characters.json', 'data/items.json'].map(u => fetch(u).then(r => r.json())));
+    names = { characters: c.characters, items: i.items };
+  }
+  return names;
+}
+let chrName = id => `Character #${id}`;
 
 const stat = (label, value) => h('div', { class: 'stat' }, h('div', { class: 'stat-label' }, label), h('div', { class: 'stat-value' }, value));
 const section = (title, ...kids) => h('section', { class: 'card' }, h('h3', {}, title), ...kids);
 
-export function render(root) {
+export async function render(root) {
   const rec = getSave();
   root.append(h('h2', {}, 'My Save'));
 
@@ -26,6 +33,9 @@ export function render(root) {
   }
 
   const s = rec.parsed;
+  const n = await loadNames();
+  chrName = id => n.characters[id] ?? `Character #${id}`;
+  const item = id => n.items[id] ?? [`Item #${id}`, ''];
   const thumb = s.thumbnail ? URL.createObjectURL(new Blob([s.thumbnail], { type: 'image/png' })) : null;
   const party = s.parties[s.activeParty] || [];
   const members = s.characters.filter(c => c.level > 0);
@@ -69,7 +79,10 @@ export function render(root) {
         stat('Total items', fmt(itemTotal)),
         stat('Sepith (8 kinds)', s.sepith.map(fmt).join(' · ')),
       ),
-      h('p', { class: 'muted' }, 'Item names need the game\'s item table, which this site doesn\'t have yet.')),
+      h('details', {}, h('summary', {}, `Show all ${s.items.length} items`),
+        h('div', { class: 'table-wrap' }, h('table', { class: 'inv' },
+          h('thead', {}, h('tr', {}, h('th', {}, 'Item'), h('th', {}, 'Kind'), h('th', {}, 'Count'))),
+          h('tbody', {}, s.items.map(it => { const [nm, kind] = item(it.id); return h('tr', {}, h('td', {}, nm), h('td', { class: 'muted' }, kind), h('td', {}, fmt(it.count))); })))))),
     h('p', { class: 'muted small' },
       `Save version ${s.version}, map ${s.map}, checksum ${s.checksumOk ? 'OK' : 'does not match (file may be damaged)'}. `,
       h('button', { type: 'button', class: 'link', onclick: () => clear() }, 'Remove this save from the browser')),
