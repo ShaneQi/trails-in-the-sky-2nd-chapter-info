@@ -8,42 +8,27 @@ const short = name => name.split(':')[0];
 // Game text is hard-wrapped for the in-game window; reflow it, keeping blank-line paragraph breaks.
 const flow = t => t.split(/\n\s*\n/).map(p => p.replace(/\s*\n\s*/g, ' ').trim()).filter(Boolean);
 
-// Status of one quest in the save: reported / in progress / missed / not started.
-function status(q, rec, s, fc) {
+// Status of one quest in the save: reported / in progress / missed / posted / not started.
+function status(q, rec, s) {
   if (rec?.reported) return { kind: 'done', text: 'Reported' };
   if (rec?.started) return { kind: 'progress', text: 'In progress' };
-  if (!fc && q.flagFail && scenarioFlag(s, q.flagFail)) return { kind: 'missed', text: 'Missed' };
-  if (!fc && q.flagAppear && scenarioFlag(s, q.flagAppear)) return { kind: 'info', text: 'Posted, not started' };
+  if (q.flagFail && scenarioFlag(s, q.flagFail)) return { kind: 'missed', text: 'Missed' };
+  if (q.flagAppear && scenarioFlag(s, q.flagAppear)) return { kind: 'info', text: 'Posted, not started' };
   return { kind: 'unknown', text: 'Not started' };
 }
 
 export async function render(root) {
   const save = progressOn() ? getSave().parsed : null;
   const data = await getJSON('data/quests.json');
-  const quests = data.quests.filter(x => x.counts);   // the 12 that never count are hidden
-  const fcLabel = '1st Chapter (carried over)';
-  const groups = [...data.chapters.map((c, i) => ({ label: short(c), test: q => !q.fc && q.chapter === i }))
-      .filter(g => quests.some(g.test)),
-    { label: fcLabel, test: q => q.fc }];
-    const all = [...quests.map(q => ({ ...q, fc: false })), ...data.questsFC.map(q => ({ ...q, fc: true }))];
+  // Only the quests that count toward "Complete and report all quests"; the 12 others are hidden.
+  const quests = data.quests.filter(x => x.counts);
+  const groups = data.chapters.map((c, i) => ({ label: short(c), test: q => q.chapter === i }))
+    .filter(g => quests.some(g.test));
   const byId = Object.fromEntries(data.quests.map(q => [q.id, q]));
-  const rec = save ? {
-    live: Object.fromEntries(save.quests.map(r => [r.id, r])),
-    fc: Object.fromEntries(save.questsFC.map(r => [r.id, r])),
-  } : null;
-  const st = q => save ? status(q, (q.fc ? rec.fc : rec.live)[q.id], save, q.fc) : null;
+  const rec = save ? Object.fromEntries(save.quests.map(r => [r.id, r])) : null;
+  const st = q => save ? status(q, rec[q.id], save) : null;
 
   let group = 'All', type = 'All', state = 'Any', q = '';
-  const FC_KEY = 'sky2.showCarryOver';
-  let showFC = localStorage.getItem(FC_KEY) === '1';
-  const fcToggle = h('input', { type: 'checkbox', role: 'switch', id: 'fc-toggle' });
-  fcToggle.checked = showFC;
-  fcToggle.addEventListener('change', () => {
-    showFC = fcToggle.checked;
-    localStorage.setItem(FC_KEY, showFC ? '1' : '0');
-    if (!showFC && group === fcLabel) group = 'All';
-    draw();
-  });
   const types = { All: () => true, Main: x => x.main, Side: x => !x.main };
   const states = ['Any', 'Reported', 'In progress', 'Not reported'];
 
@@ -60,7 +45,7 @@ export async function render(root) {
 
   function card(x) {
     const s = st(x);
-    const r = save ? (x.fc ? rec.fc : rec.live)[x.id] : null;
+    const r = rec?.[x.id];
     const desc = x.steps.find(p => p.step === 0);
     const log = x.steps.filter(p => p.step > 0);
     const parent = x.parent != null ? byId[x.parent] : null;
@@ -68,10 +53,8 @@ export async function render(root) {
       h('div', { class: 'quest-head' },
         h('div', {},
           h('div', { class: 'name' }, x.name),
-          h('div', { class: 'muted' }, [x.client, x.fc ? '1st Chapter' : short(data.chapters[x.chapter] || ''), x.main ? 'Main' : 'Side']
-            .filter(Boolean).join(' · ')),
-          parent ? h('div', { class: 'muted small-note' }, `Continues “${parent.name}”`) : null,
-          ),
+          h('div', { class: 'muted' }, [x.client, short(data.chapters[x.chapter] || ''), x.main ? 'Main' : 'Side'].filter(Boolean).join(' · ')),
+          parent ? h('div', { class: 'muted small-note' }, `Continues “${parent.name}”`) : null),
         h('div', { class: 'quest-meta' },
           h('span', { class: 'stars', title: `Importance ${x.importance}` }, stars(x.importance)),
           x.bp ? h('span', { class: 'tag' }, `${x.bp} BP`) : null,
@@ -87,39 +70,28 @@ export async function render(root) {
   }
 
   function draw() {
-    for (const b of groupChips.children) {
-      b.setAttribute('aria-pressed', b.textContent === group);
-      b.hidden = b.textContent === fcLabel && !showFC;
-    }
-    fcNote.hidden = !showFC;
+    for (const b of groupChips.children) b.setAttribute('aria-pressed', b.textContent === group);
     for (const b of typeChips.children) b.setAttribute('aria-pressed', b.textContent === type);
     for (const b of stateChips.children) b.setAttribute('aria-pressed', b.textContent === state);
     const g = groups.find(g => g.label === group);
-    const pool = showFC ? all : all.filter(x => !x.fc);
-    const rows = pool.filter(x => (!g || g.test(x)) && types[type](x) &&
+    const rows = quests.filter(x => (!g || g.test(x)) && types[type](x) &&
       (state === 'Any' || (() => { const k = st(x).kind; return state === 'Reported' ? k === 'done' : state === 'In progress' ? k === 'progress' : k !== 'done'; })()) &&
       (!q || `${x.name} ${x.client} ${x.steps.map(p => p.text).join(' ')}`.toLowerCase().includes(q)));
-    count.textContent = `${rows.length} of ${pool.length} quests`;
+    count.textContent = `${rows.length} of ${quests.length} quests`;
     listEl.replaceChildren(...rows.map(card));
   }
 
   let note = '';
-  const fcNote = h('span', {});
   if (save) {
-    const live = quests.filter(x => rec.live[x.id]?.done);
-    const fcDone = data.questsFC.filter(x => rec.fc[x.id]?.reported).length;
+    const live = quests.filter(x => rec[x.id]?.done);
     note = h('p', { class: 'note' },
-      `Your save: ${live.length} of ${quests.length} quests reported (${fmt(live.reduce((a, x) => a + x.bp, 0))} BP from them).`,
-      fcNote);
-    fcNote.textContent = ` ${fcDone} of ${data.questsFC.length} 1st Chapter quests were carried over as reported.`;
+      `Your save: ${live.length} of ${quests.length} quests reported (${fmt(live.reduce((a, x) => a + x.bp, 0))} BP from them).`);
   }
 
   root.append(
     h('h2', {}, 'Quests'),
     h('p', { class: 'lead' }, `The ${quests.length} quests that count toward “Complete and report all quests”. Missing any one makes it unreachable. `,
       `(${data.quests.length - quests.length} more are hidden: continuation parts reported with their main quest, and two Floating City quests the game never marks as reported.)`),
-    h('label', { class: 'switch inline', for: 'fc-toggle' }, fcToggle, h('span', { class: 'track' }),
-      `Show the ${data.questsFC.length} 1st Chapter quests a cleared save carries over`),
     note,
     h('div', { class: 'toolbar' }, search, typeChips, stateChips),
     h('div', { class: 'toolbar' }, groupChips),
