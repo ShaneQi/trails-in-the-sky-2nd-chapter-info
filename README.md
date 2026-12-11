@@ -10,6 +10,7 @@ No build step: plain HTML, CSS and ES modules, so it runs on GitHub Pages as is
 |---|---|
 | Achievements | `data/achievements.json` (49, from `t_achievement` PlayRecordData + exe ids); save progress via `data/reward_objectives.json` (222 rows) and `assets/lib/achievement-progress.js` |
 | Quests | `data/quests.json` (99, `t_quest`, `t_chapter`; the 87 that count are shown); status and ticked journal steps from the save quest blocks |
+| Books | `data/books.json` (`t_item` kind 13; the 26 2nd Chapter books shown); counters from save global work 54–56, ownership from inventory |
 | Rewards | `data/reward_objectives.json` (222, `t_achievement` AchievementTableData); progress from save global work + reward flags |
 | My Save | the user's own save, parsed in the browser; names from `data/characters.json` (`t_name`) and `data/items.json` (`t_item`) |
 

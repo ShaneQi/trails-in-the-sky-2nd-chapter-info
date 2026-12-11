@@ -103,3 +103,4 @@ details.card summary { cursor: pointer; font-weight: 600; }
 .q-done { border-left: 3px solid #2e8b57; }
 .q-progress { border-left: 3px solid var(--accent); }
 .switch.inline { font-weight: 500; margin-top: .6rem; }
+.note .prog { display: inline-flex; margin: 0 0 0 .25rem; }

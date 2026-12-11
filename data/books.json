@@ -1,0 +1,423 @@
+{
+ "source": "t_item.tbl ItemTableData kind 13 (Books), table_en.pac; counters from t_achievement",
+ "counters": {
+  "Liberl News": 54,
+  "Gambler Jack": 55,
+  "all": 56
+ },
+ "books": [
+  {
+   "id": 360,
+   "name": "Liberl News Issue 1",
+   "description": "The Royal Army's Post-Coup Reorganization Detailed!",
+   "series": "Liberl News",
+   "chapter": 2
+  },
+  {
+   "id": 361,
+   "name": "Liberl News Issue 2",
+   "description": "Special Report - Countdown to the Ruan City Election!",
+   "series": "Liberl News",
+   "chapter": 2
+  },
+  {
+   "id": 362,
+   "name": "Liberl News Issue 3",
+   "description": "Pandemonium Before Election Caught on Camera!",
+   "series": "Liberl News",
+   "chapter": 2
+  },
+  {
+   "id": 363,
+   "name": "Liberl News Issue 4",
+   "description": "No Aftershocks? The Reason for the Safety Declaration",
+   "series": "Liberl News",
+   "chapter": 2
+  },
+  {
+   "id": 364,
+   "name": "Liberl News Issue 5",
+   "description": "New Mayor! Which Candidate Will the Citizens Elect?",
+   "series": "Liberl News",
+   "chapter": 2
+  },
+  {
+   "id": 365,
+   "name": "Liberl News Issue 6",
+   "description": "Our Deep Dive Into the Shock Heard Around Grancel!",
+   "series": "Liberl News",
+   "chapter": 2
+  },
+  {
+   "id": 366,
+   "name": "Liberl News Issue 7",
+   "description": "Eyewitness Account of the Ceremony at Erbe Royal Villa!",
+   "series": "Liberl News",
+   "chapter": 2
+  },
+  {
+   "id": 367,
+   "name": "Liberl News - Special Edition",
+   "description": "Legendary Ancient Dragon Attacks Bose!",
+   "series": "Liberl News",
+   "chapter": 2
+  },
+  {
+   "id": 368,
+   "name": "Liberl News Issue 8",
+   "description": "First-hand Report on Operation Dragon Capture!",
+   "series": "Liberl News",
+   "chapter": 2
+  },
+  {
+   "id": 369,
+   "name": "Liberl News Issue 9",
+   "description": "A Royal Army Reborn - Behind the Reformation",
+   "series": "Liberl News",
+   "chapter": 2
+  },
+  {
+   "id": 370,
+   "name": "Liberl News Issue 10",
+   "description": "Breaking News - Anomalies Occurring Across Liberl!",
+   "series": "Liberl News",
+   "chapter": 2
+  },
+  {
+   "id": 371,
+   "name": "Liberl News Issue 11",
+   "description": "Fierce Fighting Narrowly Averts Even Greater Danger!",
+   "series": "Liberl News",
+   "chapter": 2
+  },
+  {
+   "id": 372,
+   "name": "Gambler Jack - Vol. 1",
+   "description": "Volume 1 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Gambler Jack",
+   "chapter": 2
+  },
+  {
+   "id": 373,
+   "name": "Gambler Jack - Vol. 2",
+   "description": "Volume 2 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Gambler Jack",
+   "chapter": 2
+  },
+  {
+   "id": 374,
+   "name": "Gambler Jack - Vol. 3",
+   "description": "Volume 3 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Gambler Jack",
+   "chapter": 2
+  },
+  {
+   "id": 375,
+   "name": "Gambler Jack - Vol. 4",
+   "description": "Volume 4 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Gambler Jack",
+   "chapter": 2
+  },
+  {
+   "id": 376,
+   "name": "Gambler Jack - Vol. 5",
+   "description": "Volume 5 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Gambler Jack",
+   "chapter": 2
+  },
+  {
+   "id": 377,
+   "name": "Gambler Jack - Vol. 6",
+   "description": "Volume 6 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Gambler Jack",
+   "chapter": 2
+  },
+  {
+   "id": 378,
+   "name": "Gambler Jack - Vol. 7",
+   "description": "Volume 7 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Gambler Jack",
+   "chapter": 2
+  },
+  {
+   "id": 379,
+   "name": "Gambler Jack - Vol. 8",
+   "description": "Volume 8 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Gambler Jack",
+   "chapter": 2
+  },
+  {
+   "id": 380,
+   "name": "Gambler Jack - Vol. 9",
+   "description": "Volume 9 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Gambler Jack",
+   "chapter": 2
+  },
+  {
+   "id": 381,
+   "name": "Gambler Jack - Vol. 10",
+   "description": "Volume 10 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Gambler Jack",
+   "chapter": 2
+  },
+  {
+   "id": 382,
+   "name": "Gambler Jack - Vol. 11",
+   "description": "Volume 11 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Gambler Jack",
+   "chapter": 2
+  },
+  {
+   "id": 383,
+   "name": "Gambler Jack - Vol. 12",
+   "description": "Volume 12 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Gambler Jack",
+   "chapter": 2
+  },
+  {
+   "id": 384,
+   "name": "Gambler Jack - Vol. 13",
+   "description": "Volume 13 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Gambler Jack",
+   "chapter": 2
+  },
+  {
+   "id": 385,
+   "name": "Gambler Jack - Vol. 14",
+   "description": "The last volume of a popular novel published in the Kingdom of Liberl.",
+   "series": "Gambler Jack",
+   "chapter": 2
+  },
+  {
+   "id": 320,
+   "name": "Liberl News Issue 1",
+   "description": "Special Report - Royal Capital Prepares for 60th Birthday Festival!",
+   "series": "Liberl News",
+   "chapter": 1
+  },
+  {
+   "id": 321,
+   "name": "Liberl News Issue 2",
+   "description": "Accident or Incident? Complete Coverage of the Missing Airliner!",
+   "series": "Liberl News",
+   "chapter": 1
+  },
+  {
+   "id": 322,
+   "name": "Liberl News Issue 3",
+   "description": "Sky Pirates 'Capua Family' Demand Ransom!",
+   "series": "Liberl News",
+   "chapter": 1
+  },
+  {
+   "id": 323,
+   "name": "Liberl News Issue 4",
+   "description": "Our Reporter Joins the Raid Operation!",
+   "series": "Liberl News",
+   "chapter": 1
+  },
+  {
+   "id": 324,
+   "name": "Liberl News Issue 5",
+   "description": "Exclusive Interview with the Royal Army's Rising Star!",
+   "series": "Liberl News",
+   "chapter": 1
+  },
+  {
+   "id": 325,
+   "name": "Liberl News Issue 6",
+   "description": "A Mayor's Shocking Crime! Our Investigation Uncovers the Motive!",
+   "series": "Liberl News",
+   "chapter": 1
+  },
+  {
+   "id": 326,
+   "name": "Liberl News Issue 7",
+   "description": "Daylight Terror Attack! Where Did the Soldiers in Blue Uniforms Go?",
+   "series": "Liberl News",
+   "chapter": 1
+  },
+  {
+   "id": 327,
+   "name": "Liberl News Issue 8",
+   "description": "Sudden Suspicions Surround Elite Military Unit!",
+   "series": "Liberl News",
+   "chapter": 1
+  },
+  {
+   "id": 328,
+   "name": "Liberl News Issue 9",
+   "description": "Martial Arts Tournament Concludes - Unexpected Team Claims Victory!",
+   "series": "Liberl News",
+   "chapter": 1
+  },
+  {
+   "id": 329,
+   "name": "Liberl News - Special Edition",
+   "description": "Full Coverage! The Complete Story of Her Majesty's Rescue Operation!",
+   "series": "Liberl News",
+   "chapter": 1
+  },
+  {
+   "id": 330,
+   "name": "Hundred Days War - A True Account",
+   "description": "A book uncovering the historical truths of the Hundred Days War.",
+   "series": "Other",
+   "chapter": 1
+  },
+  {
+   "id": 331,
+   "name": "Ruan's Economic History - Vol. 1",
+   "description": "A book from the archives of the Jenis Royal Academy.",
+   "series": "Other",
+   "chapter": 1
+  },
+  {
+   "id": 332,
+   "name": "Ruan's Economic History - Vol. 2",
+   "description": "A book from the archives of the Jenis Royal Academy.",
+   "series": "Other",
+   "chapter": 1
+  },
+  {
+   "id": 333,
+   "name": "Ruan's Economic History - Vol. 3",
+   "description": "A book from the archives of the Jenis Royal Academy.",
+   "series": "Other",
+   "chapter": 1
+  },
+  {
+   "id": 334,
+   "name": "Cat Talk for Dummies",
+   "description": "A book found in the clinic of Zeiss Central Factory.",
+   "series": "Other",
+   "chapter": 1
+  },
+  {
+   "id": 335,
+   "name": "Tomorrow's Cooking",
+   "description": "A book found in the laboratory of Zeiss Central Factory.",
+   "series": "Other",
+   "chapter": 1
+  },
+  {
+   "id": 336,
+   "name": "Crystal Optical Theory",
+   "description": "A book found in the design room of Zeiss Central Factory.",
+   "series": "Other",
+   "chapter": 1
+  },
+  {
+   "id": 337,
+   "name": "The Erbe Woodpecker",
+   "description": "A book found inside a stone lantern near the pond in Elmo Village.",
+   "series": "Other",
+   "chapter": 1
+  },
+  {
+   "id": 338,
+   "name": "Hertz's Adventure - Vol. 2",
+   "description": "A book found near an unusual stone pillar on Tratt Plains Road.",
+   "series": "Other",
+   "chapter": 1
+  },
+  {
+   "id": 339,
+   "name": "31 Cypress Trees",
+   "description": "A book found behind a barrel on the 3rd floor of Sanktheim Gate.",
+   "series": "Other",
+   "chapter": 1
+  },
+  {
+   "id": 340,
+   "name": "Hertz's Adventure - Vol. 1",
+   "description": "Unavailable",
+   "series": "Other",
+   "chapter": 1
+  },
+  {
+   "id": 341,
+   "name": "Luke's Diary",
+   "description": "Unavailable",
+   "series": "Other",
+   "chapter": 1
+  },
+  {
+   "id": 342,
+   "name": "Carnelia - Vol. 1",
+   "description": "Volume 1 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Carnelia",
+   "chapter": 1
+  },
+  {
+   "id": 343,
+   "name": "Carnelia - Vol. 2",
+   "description": "Volume 2 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Carnelia",
+   "chapter": 1
+  },
+  {
+   "id": 344,
+   "name": "Carnelia - Vol. 3",
+   "description": "Volume 3 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Carnelia",
+   "chapter": 1
+  },
+  {
+   "id": 345,
+   "name": "Carnelia - Vol. 4",
+   "description": "Volume 4 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Carnelia",
+   "chapter": 1
+  },
+  {
+   "id": 346,
+   "name": "Carnelia - Vol. 5",
+   "description": "Volume 5 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Carnelia",
+   "chapter": 1
+  },
+  {
+   "id": 347,
+   "name": "Carnelia - Vol. 6",
+   "description": "Volume 6 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Carnelia",
+   "chapter": 1
+  },
+  {
+   "id": 348,
+   "name": "Carnelia - Vol. 7",
+   "description": "Volume 7 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Carnelia",
+   "chapter": 1
+  },
+  {
+   "id": 349,
+   "name": "Carnelia - Vol. 8",
+   "description": "Volume 8 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Carnelia",
+   "chapter": 1
+  },
+  {
+   "id": 350,
+   "name": "Carnelia - Vol. 9",
+   "description": "Volume 9 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Carnelia",
+   "chapter": 1
+  },
+  {
+   "id": 351,
+   "name": "Carnelia - Vol. 10",
+   "description": "Volume 10 of a popular novel published in the Kingdom of Liberl.",
+   "series": "Carnelia",
+   "chapter": 1
+  },
+  {
+   "id": 352,
+   "name": "Carnelia - Vol. 11",
+   "description": "The last volume of a popular novel published in the Kingdom of Liberl.",
+   "series": "Carnelia",
+   "chapter": 1
+  }
+ ]
+}
