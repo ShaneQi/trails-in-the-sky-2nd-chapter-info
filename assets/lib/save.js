@@ -69,7 +69,7 @@ function parseQuests(dv, base) {
     const o = base + id * 0x50;
     const state = dv.getUint8(o + 2), reported = dv.getUint8(o + 3);
     if (!state && !reported) continue;
-    out.push({ id, state, started: !!(state & 0x20), reported: reported === 1 || !!(state & 0x04), stepMask: dv.getUint32(o + 0x4C, true) });
+    out.push({ id, state, started: !!(state & 0x20), reported: reported === 1 || !!(state & 0x04), done: reported === 1, stepMask: dv.getUint32(o + 0x4C, true) });
   }
   return out;
 }

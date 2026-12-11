@@ -66,7 +66,10 @@ export async function render(root) {
           h('div', { class: 'name' }, x.name),
           h('div', { class: 'muted' }, [x.client, x.fc ? '1st Chapter' : short(data.chapters[x.chapter] || ''), x.main ? 'Main' : 'Side']
             .filter(Boolean).join(' · ')),
-          parent ? h('div', { class: 'muted small-note' }, `Continues “${parent.name}”`) : null),
+          parent ? h('div', { class: 'muted small-note' }, `Continues “${parent.name}”`) : null,
+          !x.fc && !x.counts ? h('div', { class: 'muted small-note' }, x.notCountedReason === 'part'
+            ? 'Not counted for “Complete and report all quests”: it is reported along with the quest it continues.'
+            : 'Not counted for “Complete and report all quests”: the game never marks it as reported.') : null),
         h('div', { class: 'quest-meta' },
           h('span', { class: 'stars', title: `Importance ${x.importance}` }, stars(x.importance)),
           x.bp ? h('span', { class: 'tag' }, `${x.bp} BP`) : null,
@@ -102,16 +105,19 @@ export async function render(root) {
   const fcNote = h('span', {});
   if (save) {
     const live = data.quests.filter(x => rec.live[x.id]?.reported);
+    const counted = data.quests.filter(x => x.counts);
+    const countedDone = counted.filter(x => rec.live[x.id]?.done).length;
     const fcDone = data.questsFC.filter(x => rec.fc[x.id]?.reported).length;
     note = h('p', { class: 'note' },
-      `Your save: ${live.length} of ${data.quests.length} quests reported (${fmt(live.reduce((a, x) => a + x.bp, 0))} BP from them).`,
+      `Your save: ${live.length} of ${data.quests.length} quests reported (${fmt(live.reduce((a, x) => a + x.bp, 0))} BP from them); `,
+      `${countedDone} of ${counted.length} count toward “Complete and report all quests”.`,
       fcNote);
     fcNote.textContent = ` ${fcDone} of ${data.questsFC.length} 1st Chapter quests were carried over as reported.`;
   }
 
   root.append(
     h('h2', {}, 'Quests'),
-    h('p', { class: 'lead' }, `All ${data.quests.length} quests in the 2nd Chapter.`),
+    h('p', { class: 'lead' }, `All ${data.quests.length} quests in the 2nd Chapter. ${data.quests.filter(x => x.counts).length} of them count toward the “Complete and report all quests” objective, and missing any one makes it unreachable.`),
     h('label', { class: 'switch inline', for: 'fc-toggle' }, fcToggle, h('span', { class: 'track' }),
       `Show the ${data.questsFC.length} 1st Chapter quests a cleared save carries over`),
     note,
