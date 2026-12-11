@@ -69,7 +69,7 @@ function parseQuests(dv, base) {
     const o = base + id * 0x50;
     const state = dv.getUint8(o + 2), reported = dv.getUint8(o + 3);
     if (!state && !reported) continue;
-    out.push({ id, state, started: !!(state & 0x20), reported: reported === 1 || !!(state & 0x04) });
+    out.push({ id, state, started: !!(state & 0x20), reported: reported === 1 || !!(state & 0x04), stepMask: dv.getUint32(o + 0x4C, true) });
   }
   return out;
 }
@@ -165,7 +165,7 @@ export function parseSave(buf) {
     sepith: Array.from({ length: 8 }, (_, k) => u32(OFF.sepith + k * 4)),
     map: cstr(OFF.map, 32),
     activeParty: u32(OFF.activeParty), parties, characters, items,
-    quests, questsImported: parseQuests(dv, OFF.questsImported).length,
+    quests, questsImported: parseQuests(dv, OFF.questsImported).length, questsFC: parseQuests(dv, OFF.questsImported),
     scenarioFlags, monstersRecorded, fishTypesCaught,
     fishCaught: Array.from({ length: 4 }, (_, k) => u32(OFF.fishCounts + k * 4)),
     rewardsDone, rewardFlags, scenarioFlagBits: state.slice(OFF.scenarioFlags, OFF.scenarioFlags + 0x1000), artsKnown: arts.size, globalWork,

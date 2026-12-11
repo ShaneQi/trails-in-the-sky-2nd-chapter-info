@@ -6,6 +6,7 @@ import { loadStored, setFile, getSave, progressOn, setProgress } from './lib/sto
 
 const TABS = [
   { id: 'achievements', title: 'Achievements', load: () => import('./pages/achievements.js') },
+  { id: 'quests', title: 'Quests', load: () => import('./pages/quests.js') },
   { id: 'rewards', title: 'Rewards', load: () => import('./pages/rewards.js') },
   { id: 'my-save', title: 'My Save', load: () => import('./pages/my-save.js') },
 ];

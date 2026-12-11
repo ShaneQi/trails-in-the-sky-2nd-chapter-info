@@ -84,3 +84,21 @@ button.link { font: inherit; background: none; border: 0; padding: 0; color: var
 details.card summary { cursor: pointer; font-weight: 600; }
 .hl { color: var(--accent); font-weight: 600; }
 .small-note { font-size: .78rem; margin-top: .2rem; }
+
+/* quests */
+.quest { margin-top: .6rem; padding: .8rem 1rem; }
+.quest-head { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.quest-meta { display: flex; gap: .35rem; align-items: flex-start; flex-wrap: wrap; }
+.quest-meta .tag + .tag { margin-left: 0; }
+.stars { color: var(--accent); letter-spacing: .05em; margin-right: .25rem; }
+.quest details { margin-top: .5rem; }
+.quest summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
+.qtext { white-space: pre-line; margin: .5rem 0; }
+.steps { margin: .25rem 0 0; padding-left: 1.2rem; }
+.steps li { white-space: pre-line; margin: .3rem 0; }
+.steps li.step-done::marker { content: '✓  '; color: #2e8b57; }
+.status-done { color: #2e8b57; border-color: #2e8b57; }
+.status-progress { color: var(--accent); border-color: var(--accent); }
+.status-missed { color: #c0392b; border-color: #c0392b; }
+.q-done { border-left: 3px solid #2e8b57; }
+.q-progress { border-left: 3px solid var(--accent); }
