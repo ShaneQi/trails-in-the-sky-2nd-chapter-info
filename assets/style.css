@@ -102,3 +102,4 @@ details.card summary { cursor: pointer; font-weight: 600; }
 .status-missed { color: #c0392b; border-color: #c0392b; }
 .q-done { border-left: 3px solid #2e8b57; }
 .q-progress { border-left: 3px solid var(--accent); }
+.switch.inline { font-weight: 500; margin-top: .6rem; }

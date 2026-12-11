@@ -18,8 +18,9 @@ function status(q, rec, s, fc) {
 export async function render(root) {
   const save = progressOn() ? getSave().parsed : null;
   const data = await getJSON('data/quests.json');
+  const fcLabel = '1st Chapter (carried over)';
   const groups = [...data.chapters.map((c, i) => ({ label: short(c), test: q => !q.fc && q.chapter === i })),
-    { label: '1st Chapter (carried over)', test: q => q.fc }];
+    { label: fcLabel, test: q => q.fc }];
   const all = [...data.quests.map(q => ({ ...q, fc: false })), ...data.questsFC.map(q => ({ ...q, fc: true }))];
   const byId = Object.fromEntries(data.quests.map(q => [q.id, q]));
   const rec = save ? {
@@ -29,6 +30,16 @@ export async function render(root) {
   const st = q => save ? status(q, (q.fc ? rec.fc : rec.live)[q.id], save, q.fc) : null;
 
   let group = 'All', type = 'All', state = 'Any', q = '';
+  const FC_KEY = 'sky2.showCarryOver';
+  let showFC = localStorage.getItem(FC_KEY) === '1';
+  const fcToggle = h('input', { type: 'checkbox', role: 'switch', id: 'fc-toggle' });
+  fcToggle.checked = showFC;
+  fcToggle.addEventListener('change', () => {
+    showFC = fcToggle.checked;
+    localStorage.setItem(FC_KEY, showFC ? '1' : '0');
+    if (!showFC && group === fcLabel) group = 'All';
+    draw();
+  });
   const types = { All: () => true, Main: x => x.main, Side: x => !x.main };
   const states = ['Any', 'Reported', 'In progress', 'Not reported'];
 
@@ -71,29 +82,38 @@ export async function render(root) {
   }
 
   function draw() {
-    for (const b of groupChips.children) b.setAttribute('aria-pressed', b.textContent === group);
+    for (const b of groupChips.children) {
+      b.setAttribute('aria-pressed', b.textContent === group);
+      b.hidden = b.textContent === fcLabel && !showFC;
+    }
+    fcNote.hidden = !showFC;
     for (const b of typeChips.children) b.setAttribute('aria-pressed', b.textContent === type);
     for (const b of stateChips.children) b.setAttribute('aria-pressed', b.textContent === state);
     const g = groups.find(g => g.label === group);
-    const rows = all.filter(x => (!g || g.test(x)) && types[type](x) &&
+    const pool = showFC ? all : all.filter(x => !x.fc);
+    const rows = pool.filter(x => (!g || g.test(x)) && types[type](x) &&
       (state === 'Any' || (() => { const k = st(x).kind; return state === 'Reported' ? k === 'done' : state === 'In progress' ? k === 'progress' : k !== 'done'; })()) &&
       (!q || `${x.name} ${x.client} ${x.steps.map(p => p.text).join(' ')}`.toLowerCase().includes(q)));
-    count.textContent = `${rows.length} of ${all.length} quests`;
+    count.textContent = `${rows.length} of ${pool.length} quests`;
     listEl.replaceChildren(...rows.map(card));
   }
 
   let note = '';
+  const fcNote = h('span', {});
   if (save) {
     const live = data.quests.filter(x => rec.live[x.id]?.reported);
     const fcDone = data.questsFC.filter(x => rec.fc[x.id]?.reported).length;
     note = h('p', { class: 'note' },
-      `Your save: ${live.length} of ${data.quests.length} quests reported (${fmt(live.reduce((a, x) => a + x.bp, 0))} BP from them). `,
-      `${fcDone} of ${data.questsFC.length} 1st Chapter quests were carried over as reported.`);
+      `Your save: ${live.length} of ${data.quests.length} quests reported (${fmt(live.reduce((a, x) => a + x.bp, 0))} BP from them).`,
+      fcNote);
+    fcNote.textContent = ` ${fcDone} of ${data.questsFC.length} 1st Chapter quests were carried over as reported.`;
   }
 
   root.append(
     h('h2', {}, 'Quests'),
-    h('p', { class: 'lead' }, `All ${data.quests.length} quests, plus the ${data.questsFC.length} 1st Chapter quests a cleared save carries over.`),
+    h('p', { class: 'lead' }, `All ${data.quests.length} quests in the 2nd Chapter.`),
+    h('label', { class: 'switch inline', for: 'fc-toggle' }, fcToggle, h('span', { class: 'track' }),
+      `Show the ${data.questsFC.length} 1st Chapter quests a cleared save carries over`),
     note,
     h('div', { class: 'toolbar' }, search, typeChips, stateChips),
     h('div', { class: 'toolbar' }, groupChips),
