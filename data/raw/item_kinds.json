@@ -1,0 +1,152 @@
+[
+ {
+  "id": 0,
+  "u32_04": 0,
+  "name": "None"
+ },
+ {
+  "id": 1,
+  "u32_04": 0,
+  "name": "Recovery"
+ },
+ {
+  "id": 2,
+  "u32_04": 0,
+  "name": "Support"
+ },
+ {
+  "id": 3,
+  "u32_04": 0,
+  "name": "Meals"
+ },
+ {
+  "id": 4,
+  "u32_04": 0,
+  "name": "Snacks"
+ },
+ {
+  "id": 5,
+  "u32_04": 0,
+  "name": "Material"
+ },
+ {
+  "id": 6,
+  "u32_04": 0,
+  "name": "Enhance"
+ },
+ {
+  "id": 7,
+  "u32_04": 0,
+  "name": "Ingredients"
+ },
+ {
+  "id": 8,
+  "u32_04": 0,
+  "name": "Weapons"
+ },
+ {
+  "id": 9,
+  "u32_04": 0,
+  "name": "Armor"
+ },
+ {
+  "id": 10,
+  "u32_04": 0,
+  "name": "Footwear"
+ },
+ {
+  "id": 11,
+  "u32_04": 0,
+  "name": "Accessories"
+ },
+ {
+  "id": 12,
+  "u32_04": 0,
+  "name": "Key Items"
+ },
+ {
+  "id": 13,
+  "u32_04": 0,
+  "name": "Books"
+ },
+ {
+  "id": 14,
+  "u32_04": 0,
+  "name": "Gifts"
+ },
+ {
+  "id": 16,
+  "u32_04": 0,
+  "name": "Costumes"
+ },
+ {
+  "id": 17,
+  "u32_04": 0,
+  "name": "Orbment Covers"
+ },
+ {
+  "id": 20,
+  "u32_04": 0,
+  "name": "Earth Element"
+ },
+ {
+  "id": 21,
+  "u32_04": 0,
+  "name": "Water Element"
+ },
+ {
+  "id": 22,
+  "u32_04": 0,
+  "name": "Fire Element"
+ },
+ {
+  "id": 23,
+  "u32_04": 0,
+  "name": "Wind Element"
+ },
+ {
+  "id": 24,
+  "u32_04": 0,
+  "name": "Time Element"
+ },
+ {
+  "id": 25,
+  "u32_04": 0,
+  "name": "Space Element"
+ },
+ {
+  "id": 26,
+  "u32_04": 0,
+  "name": "Mirage Element"
+ },
+ {
+  "id": 27,
+  "u32_04": 0,
+  "name": "Sepith"
+ },
+ {
+  "id": 28,
+  "u32_04": 0,
+  "name": "Fishing Bait"
+ },
+ {
+  "id": 29,
+  "u32_04": 0,
+  "name": "Fish"
+ },
+ {
+  "id": 30,
+  "u32_04": 0,
+  "name": "Fishing Rod"
+ },
+ {
+  "id": 31,
+  "u32_04": 0,
+  "name": "Enhancement Items"
+ },
+ {
+  "id": 32,
+  "u32_04": 0,
+  "name": "Attack Food"
+ }
+]

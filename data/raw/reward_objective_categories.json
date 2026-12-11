@@ -1,0 +1,32 @@
+[
+ {
+  "id": 0,
+  "u32_04": 0,
+  "name": "None"
+ },
+ {
+  "id": 1,
+  "u32_04": 0,
+  "name": "Alignment"
+ },
+ {
+  "id": 2,
+  "u32_04": 0,
+  "name": "Handbook"
+ },
+ {
+  "id": 3,
+  "u32_04": 0,
+  "name": "Activities"
+ },
+ {
+  "id": 4,
+  "u32_04": 0,
+  "name": "Orbment"
+ },
+ {
+  "id": 5,
+  "u32_04": 0,
+  "name": "Battle"
+ }
+]
