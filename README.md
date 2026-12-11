@@ -42,5 +42,5 @@ and add `{ id, title, load }` to `TABS` in `assets/app.js`.
 
 ## Sources
 
-- Achievement API names and order: `sora_2nd.exe` (build 26290169) registers exactly 49 `TROPHY_*` ids.
-- English names and descriptions: the Steam achievement list.
+**Game data only.** Everything shown comes from the game itself (the exe and its data files); no external
+sites. See `CLAUDE.md`.
