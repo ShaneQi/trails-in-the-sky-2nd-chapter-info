@@ -36,3 +36,45 @@ td.num { color: var(--muted); font-variant-numeric: tabular-nums; width: 2.5rem;
 .apiname { font-size: .72rem; color: var(--muted); }
 .tag { font-size: .78rem; padding: .1rem .5rem; border-radius: 4px; background: var(--bg); border: 1px solid var(--line); white-space: nowrap; }
 .site-footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 2rem 1rem; }
+
+/* save widget */
+.save-widget { position: fixed; right: 1rem; bottom: 1rem; z-index: 10; display: flex; flex-direction: column; gap: .5rem;
+  align-items: stretch; padding: .75rem; background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+  box-shadow: 0 6px 24px rgb(0 0 0 / .15); max-width: 230px; }
+.switch { display: flex; align-items: center; gap: .55rem; font-weight: 600; font-size: .9rem; cursor: pointer; user-select: none; }
+.switch input { position: absolute; opacity: 0; pointer-events: none; }
+.switch .track { width: 36px; height: 20px; border-radius: 999px; background: var(--line); position: relative; transition: background .15s; flex: none; }
+.switch .track::after { content: ''; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: transform .15s; box-shadow: 0 1px 2px rgb(0 0 0 / .3); }
+.switch input:checked + .track { background: var(--accent); }
+.switch input:checked + .track::after { transform: translateX(16px); }
+.switch input:disabled + .track { opacity: .5; }
+.switch:has(input:disabled) { cursor: not-allowed; color: var(--muted); }
+.switch input:focus-visible + .track { outline: 2px solid var(--accent); outline-offset: 2px; }
+.upload-btn { font: inherit; font-size: .85rem; padding: .4rem .7rem; border-radius: 6px; border: 1px solid var(--accent); background: transparent; color: var(--fg); cursor: pointer; }
+.upload-btn:hover { background: var(--accent); color: var(--accent-fg); }
+.save-status { font-size: .78rem; color: #c0392b; }
+.save-status:empty { display: none; }
+.view { padding-bottom: 7rem; }
+
+/* progress on other tabs */
+.note { font-size: .85rem; padding: .5rem .75rem; border-left: 3px solid var(--accent); background: var(--card); margin: .75rem 0 0; }
+.prog { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-top: .35rem; font-size: .8rem; color: var(--muted); }
+.prog .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--line); flex: none; }
+.prog-done { color: #2e8b57; } .prog-done .dot { background: #2e8b57; }
+.prog-progress .dot, .prog-info .dot { background: var(--accent); }
+.prog progress { width: 120px; height: 6px; accent-color: var(--accent); }
+
+/* my save */
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.25rem; margin-top: 1rem; }
+.card h3 { margin: 0 0 .5rem; font-size: 1rem; }
+.card .table-wrap { border: 0; }
+.hero { display: flex; gap: 1.25rem; flex-wrap: wrap; align-items: flex-start; }
+.thumb { width: 320px; max-width: 100%; border-radius: 6px; border: 1px solid var(--line); }
+.chapter { font-size: 1.15rem; font-weight: 700; }
+.stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .75rem; margin-top: .75rem; }
+.stat-label { font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.stat-value { font-weight: 600; font-variant-numeric: tabular-nums; }
+.muted { color: var(--muted); }
+.small { font-size: .8rem; margin-top: 1.5rem; }
+.empty pre { white-space: pre-wrap; word-break: break-all; background: var(--bg); padding: .5rem .75rem; border-radius: 6px; font-size: .85rem; }
+button.link { font: inherit; background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; }

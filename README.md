@@ -8,7 +8,18 @@ No build step: plain HTML, CSS and ES modules, so it runs on GitHub Pages as is
 
 | Tab | Data |
 |---|---|
-| Achievements | `data/achievements.json` (49 entries) |
+| Achievements | `data/achievements.json` (49 entries); per-achievement save progress in `assets/lib/achievement-progress.js` |
+| My Save | the user's own save, parsed in the browser |
+
+## Save file support
+
+A floating panel (bottom right) has a **Save progress** toggle and an **Upload / Re-upload save** button.
+The save (`…\Saved Games\Falcom\Trails in the Sky 2nd Chapter\savedata\saveNNN\savedata`) is parsed
+client-side by `assets/lib/save.js` and kept only in the browser's IndexedDB (`assets/lib/store.js`); it is
+never sent anywhere. Pages read it with `getSave()` / `progressOn()` and re-render on the `save-changed` event,
+so a new tab can show save progress the same way Achievements does.
+
+zstd decompression uses the vendored [fzstd](https://github.com/101arrowz/fzstd) 0.1.1 (MIT, `assets/vendor/`).
 
 ## Layout
 
@@ -16,6 +27,8 @@ No build step: plain HTML, CSS and ES modules, so it runs on GitHub Pages as is
 index.html               page shell (header, tab bar, view)
 assets/app.js            hash router + tab registry (TABS)
 assets/pages/<tab>.js    one module per tab, exports render(el)
+assets/lib/              save parser, save store + toggle, DOM helper
+assets/vendor/           third-party code (fzstd)
 assets/style.css         shared styles (light/dark)
 data/<tab>.json          the data each tab shows
 ```

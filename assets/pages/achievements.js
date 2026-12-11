@@ -1,9 +1,13 @@
-const h = (tag, attrs = {}, ...kids) => {
-  const el = document.createElement(tag);
-  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
-  el.append(...kids.flat());
-  return el;
-};
+import { h } from '../lib/dom.js';
+import { getSave, progressOn } from '../lib/store.js';
+import { achievementProgress } from '../lib/achievement-progress.js';
+
+function progressCell(p) {
+  const bar = p.kind === 'progress'
+    ? h('progress', { value: p.value, max: p.max })
+    : null;
+  return h('div', { class: `prog prog-${p.kind}` }, h('span', { class: 'dot' }), h('span', {}, p.text), bar);
+}
 
 export async function render(root) {
   const res = await fetch('data/achievements.json');
@@ -13,6 +17,7 @@ export async function render(root) {
   const cats = ['All', ...new Set(list.map(a => a.category))];
   let cat = 'All';
   let q = '';
+  const save = progressOn() ? getSave().parsed : null;
 
   const search = h('input', { type: 'search', placeholder: 'Search achievements…', 'aria-label': 'Search achievements' });
   const chips = h('div', { class: 'chips', role: 'group', 'aria-label': 'Category' });
@@ -35,7 +40,7 @@ export async function render(root) {
     tbody.replaceChildren(...rows.map(a => h('tr', {},
       h('td', { class: 'num' }, String(a.no)),
       h('td', {}, h('div', { class: 'name' }, a.name), h('code', { class: 'apiname' }, a.id)),
-      h('td', {}, a.description),
+      h('td', {}, a.description, save && progressCell(achievementProgress(a.id, save))),
       h('td', {}, h('span', { class: `tag tag-${a.category.toLowerCase()}` }, a.category)),
     )));
   }
@@ -43,6 +48,7 @@ export async function render(root) {
   root.append(
     h('h2', {}, 'Achievements'),
     h('p', { class: 'lead' }, `All ${list.length} Steam achievements, in the game's own order.`),
+    save && h('p', { class: 'note' }, 'Showing progress from your save. Steam keeps the real unlock state, so this is only what the save itself can tell.'),
     h('div', { class: 'toolbar' }, search, chips),
     count,
     h('div', { class: 'table-wrap' }, h('table', {},
