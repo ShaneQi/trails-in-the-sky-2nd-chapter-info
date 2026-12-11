@@ -1,13 +1,9 @@
-import { h } from '../lib/dom.js';
+import { h, progressCell } from '../lib/dom.js';
 import { getSave, progressOn } from '../lib/store.js';
 import { achievementProgress } from '../lib/achievement-progress.js';
 
 const GRADE = ['Grade 0', 'Grade 1', 'Grade 2', 'Grade 3'];
 
-function progressCell(p) {
-  const bar = p.max ? h('progress', { value: p.value, max: p.max }) : null;
-  return h('div', { class: `prog prog-${p.kind}` }, h('span', { class: 'dot' }), h('span', {}, p.text), bar);
-}
 
 async function json(url) {
   const r = await fetch(url);

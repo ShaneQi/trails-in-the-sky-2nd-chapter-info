@@ -168,9 +168,11 @@ export function parseSave(buf) {
     quests, questsImported: parseQuests(dv, OFF.questsImported).length,
     scenarioFlags, monstersRecorded, fishTypesCaught,
     fishCaught: Array.from({ length: 4 }, (_, k) => u32(OFF.fishCounts + k * 4)),
-    rewardsDone, rewardFlags, artsKnown: arts.size, globalWork,
+    rewardsDone, rewardFlags, scenarioFlagBits: state.slice(OFF.scenarioFlags, OFF.scenarioFlags + 0x1000), artsKnown: arts.size, globalWork,
   };
 }
+
+export const scenarioFlag = (s, n) => !!(s.scenarioFlagBits[n >> 3] & (1 << (n & 7)));
 
 export function formatPlaytime(sec) {
   const s = Math.floor(sec), h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60;

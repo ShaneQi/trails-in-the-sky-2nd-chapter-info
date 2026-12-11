@@ -82,3 +82,5 @@ button.link { font: inherit; background: none; border: 0; padding: 0; color: var
 .grade-3 { border-color: var(--accent); color: var(--accent); font-weight: 600; }
 .inv td:last-child, .inv th:last-child { text-align: right; }
 details.card summary { cursor: pointer; font-weight: 600; }
+.hl { color: var(--accent); font-weight: 600; }
+.small-note { font-size: .78rem; margin-top: .2rem; }
