@@ -1,0 +1,353 @@
+{
+  "game": "Trails in the Sky the 2nd Chapter (Steam app 4225980)",
+  "count": 49,
+  "sources": [
+    "Steam achievement API names: sora_2nd.exe build 26290169 (49 entries, same order)",
+    "English names and descriptions: Steam achievement list (via Exophase)"
+  ],
+  "achievements": [
+    {
+      "no": 1,
+      "id": "TROPHY_PLATINUM",
+      "name": "Hero of Liberl",
+      "description": "Unlocked all achievements.",
+      "category": "Completion"
+    },
+    {
+      "no": 2,
+      "id": "TROPHY_BRACER_1ST",
+      "name": "Budding Bracer",
+      "description": "Completed the training course at Balstar Channel.",
+      "category": "Story"
+    },
+    {
+      "no": 3,
+      "id": "TROPHY_ACHIEVE_COMP",
+      "name": "The Invincible Duo",
+      "description": "Completed all reward objectives.",
+      "category": "Completion"
+    },
+    {
+      "no": 4,
+      "id": "TROPHY_BRACER_LV_MAX",
+      "name": "A-Rank Bracer",
+      "description": "Reached Senior Bracer A-Rank.",
+      "category": "Completion"
+    },
+    {
+      "no": 5,
+      "id": "TROPHY_QUEST_COMP",
+      "name": "Quest Master",
+      "description": "Completed and reported all quests.",
+      "category": "Completion"
+    },
+    {
+      "no": 6,
+      "id": "TROPHY_MONS_NOTE_COMP",
+      "name": "Battle Master",
+      "description": "Recorded all 410 enemy types in the Combat Handbook.",
+      "category": "Collection"
+    },
+    {
+      "no": 7,
+      "id": "TROPHY_COOK_SUCCESS_COMP",
+      "name": "Three-Star Chef",
+      "description": "Successfully created all dishes.",
+      "category": "Collection"
+    },
+    {
+      "no": 8,
+      "id": "TROPHY_COOK_STRANGE_COMP",
+      "name": "Peculiar Chef",
+      "description": "Successfully created all peculiar dishes.",
+      "category": "Collection"
+    },
+    {
+      "no": 9,
+      "id": "TROPHY_FISH_COMP",
+      "name": "Master Angler",
+      "description": "Caught every type of fish.",
+      "category": "Collection"
+    },
+    {
+      "no": 10,
+      "id": "TROPHY_BOOK_NOTE_COMP",
+      "name": "Book Master",
+      "description": "Filled in all entries on book pages.",
+      "category": "Collection"
+    },
+    {
+      "no": 11,
+      "id": "TROPHY_TBOX_COUNT",
+      "name": "Treasure Hunter",
+      "description": "Opened 566 treasure chests.",
+      "category": "Collection"
+    },
+    {
+      "no": 12,
+      "id": "TROPHY_SUPPORT_LV",
+      "name": "Support Expert",
+      "description": "Raised Estelle's Support Ability to Lv. 9.",
+      "category": "Progression"
+    },
+    {
+      "no": 13,
+      "id": "TROPHY_MONEY",
+      "name": "Millionaire",
+      "description": "Accumulated a total of 1,000,000 mira.",
+      "category": "Progression"
+    },
+    {
+      "no": 14,
+      "id": "TROPHY_WEAPON_CUSTOM_COUNT",
+      "name": "Weapon Enthusiast",
+      "description": "Enhanced weapons 15 times.",
+      "category": "Equipment"
+    },
+    {
+      "no": 15,
+      "id": "TROPHY_ARMOR_CUSTOM_COUNT",
+      "name": "Armor Enthusiast",
+      "description": "Enhanced armor 15 times.",
+      "category": "Equipment"
+    },
+    {
+      "no": 16,
+      "id": "TROPHY_ACCESSORY_CUSTOM_COUNT",
+      "name": "Accessory Artisan",
+      "description": "Enhanced accessories 15 times.",
+      "category": "Equipment"
+    },
+    {
+      "no": 17,
+      "id": "TROPHY_QUARTZ_CUSTOM_COUNT",
+      "name": "Quartz Artisan",
+      "description": "Enhanced quartz 15 times.",
+      "category": "Equipment"
+    },
+    {
+      "no": 18,
+      "id": "TROPHY_QUARTZ_COMP",
+      "name": "Quartz Collector",
+      "description": "Collected all different types of quartz.",
+      "category": "Equipment"
+    },
+    {
+      "no": 19,
+      "id": "TROPHY_ARTS_COMP",
+      "name": "Master of Arts",
+      "description": "Unlocked all arts.",
+      "category": "Equipment"
+    },
+    {
+      "no": 20,
+      "id": "TROPHY_ORBMENT_SLOT_COMP",
+      "name": "Orbment Master",
+      "description": "Enhanced all orbment slots to the max level for all 12 party members.",
+      "category": "Equipment"
+    },
+    {
+      "no": 21,
+      "id": "TROPHY_GET_STRONG_WEAPON",
+      "name": "Ultimate Artificer",
+      "description": "Crafted 3 or more weapons made of Zemurian Ore.",
+      "category": "Equipment"
+    },
+    {
+      "no": 22,
+      "id": "TROPHY_CHASE_COUNT",
+      "name": "Follow-Up Master",
+      "description": "Activated 400 Brave Attack 'Follow-Up' actions.",
+      "category": "Battle"
+    },
+    {
+      "no": 23,
+      "id": "TROPHY_CHAIN_COUNT",
+      "name": "Chain Master",
+      "description": "Activated 200 Brave Attack 'Chain' actions.",
+      "category": "Battle"
+    },
+    {
+      "no": 24,
+      "id": "TROPHY_BURST_COUNT",
+      "name": "Burst Master",
+      "description": "Activated 100 Brave Attack 'Burst' or 'Full Burst' actions.",
+      "category": "Battle"
+    },
+    {
+      "no": 25,
+      "id": "TROPHY_SCRAFT_COUNT",
+      "name": "Ultimate Secret Technique",
+      "description": "Activated S-Crafts a total of 200 times.",
+      "category": "Battle"
+    },
+    {
+      "no": 26,
+      "id": "TROPHY_ARTS_USE_COUNT",
+      "name": "Brilliant Magician",
+      "description": "Activated arts a total of 200 times.",
+      "category": "Battle"
+    },
+    {
+      "no": 27,
+      "id": "TROPHY_ADVANTAGE_ATTACK_COUNT",
+      "name": "Lightning Flash",
+      "description": "Executed 250 preemptive Brave Attacks.",
+      "category": "Battle"
+    },
+    {
+      "no": 28,
+      "id": "TROPHY_ONE_ATTACK_KILL_COUNT",
+      "name": "Eightfold Annihilation",
+      "description": "Defeated 8 enemies simultaneously in a Command Battle.",
+      "category": "Battle"
+    },
+    {
+      "no": 29,
+      "id": "TROPHY_OVERDRIVE_COUNT",
+      "name": "Furious Warrior",
+      "description": "Activated Overdrive 150 times.",
+      "category": "Battle"
+    },
+    {
+      "no": 30,
+      "id": "TROPHY_TAC_BONUS_COUNT",
+      "name": "Supreme Tactician",
+      "description": "Achieved a Tactical Bonus of x3.0 or higher.",
+      "category": "Battle"
+    },
+    {
+      "no": 31,
+      "id": "TROPHY_BRAVE_RUSH_COUNT",
+      "name": "Stronger Together",
+      "description": "Activated 250 Brave Rushes in Quick Battles.",
+      "category": "Battle"
+    },
+    {
+      "no": 32,
+      "id": "TROPHY_FBATTLE_KILL_COUNT",
+      "name": "Swift Warrior",
+      "description": "Defeated over 450 enemies in Quick Battles.",
+      "category": "Battle"
+    },
+    {
+      "no": 33,
+      "id": "TROPHY_SPOM_KILL_COUNT",
+      "name": "S-Pom Slayer",
+      "description": "Defeated 30 or more Shining Poms in Quick Battles or Command Battles.",
+      "category": "Battle"
+    },
+    {
+      "no": 34,
+      "id": "TROPHY_KILL_COUNT_1",
+      "name": "Valiant Fighter",
+      "description": "Defeated 750 or more enemies in Command Battles or Quick Battles.",
+      "category": "Battle"
+    },
+    {
+      "no": 35,
+      "id": "TROPHY_KILL_COUNT_2",
+      "name": "King of the Battlefield",
+      "description": "Defeated 1,500 or more enemies in Command Battles or Quick Battles.",
+      "category": "Battle"
+    },
+    {
+      "no": 36,
+      "id": "TROPHY_NIGHTMARE",
+      "name": "Hell's Crown",
+      "description": "Completed the game on Nightmare difficulty.",
+      "category": "Challenge"
+    },
+    {
+      "no": 37,
+      "id": "TROPHY_KILL_LOWE",
+      "name": "Silver Will, Golden Wings",
+      "description": "Defeated Loewe, the Bladelord.",
+      "category": "Challenge"
+    },
+    {
+      "no": 38,
+      "id": "TROPHY_KILL_WEISMAN_LV175",
+      "name": "The Wicked Liberator",
+      "description": "Defeated Lv. 175 Angel Weissmann (Final Form).",
+      "category": "Challenge"
+    },
+    {
+      "no": 39,
+      "id": "TROPHY_SCENARIO_BEGIN",
+      "name": "The Morning After the Birthday Festival",
+      "description": "Woke up at Grancel Castle.",
+      "category": "Story"
+    },
+    {
+      "no": 40,
+      "id": "TROPHY_SCENARIO_0",
+      "name": "A Young Girl's Decision",
+      "description": "Completed Prologue: A Young Girl's Decision.",
+      "category": "Story"
+    },
+    {
+      "no": 41,
+      "id": "TROPHY_SCENARIO_1",
+      "name": "A Looming Shadow",
+      "description": "Completed Chapter 1: A Looming Shadow.",
+      "category": "Story"
+    },
+    {
+      "no": 42,
+      "id": "TROPHY_SCENARIO_2",
+      "name": "The Raging Land",
+      "description": "Completed Chapter 2: The Raging Land.",
+      "category": "Story"
+    },
+    {
+      "no": 43,
+      "id": "TROPHY_SCENARIO_3",
+      "name": "A Mad Tea Party",
+      "description": "Completed Chapter 3: A Mad Tea Party.",
+      "category": "Story"
+    },
+    {
+      "no": 44,
+      "id": "TROPHY_SCENARIO_4",
+      "name": "Malevolent Mist",
+      "description": "Completed Chapter 4: Malevolent Mist.",
+      "category": "Story"
+    },
+    {
+      "no": 45,
+      "id": "TROPHY_SCENARIO_5",
+      "name": "That Which Must Be Protected",
+      "description": "Completed Chapter 5: That Which Must Be Protected.",
+      "category": "Story"
+    },
+    {
+      "no": 46,
+      "id": "TROPHY_SCENARIO_6",
+      "name": "The Whereabouts of Bonds",
+      "description": "Completed Chapter 6: The Whereabouts of Bonds.",
+      "category": "Story"
+    },
+    {
+      "no": 47,
+      "id": "TROPHY_SCENARIO_7",
+      "name": "Tetracyclic Towers",
+      "description": "Completed Chapter 7: Tetracyclic Towers.",
+      "category": "Story"
+    },
+    {
+      "no": 48,
+      "id": "TROPHY_SCENARIO_8",
+      "name": "Land of Turmoil",
+      "description": "Completed Chapter 8: Land of Turmoil.",
+      "category": "Story"
+    },
+    {
+      "no": 49,
+      "id": "TROPHY_SCENARIO_9",
+      "name": "Trails in the Sky",
+      "description": "Completed Final Chapter: Trails in the Sky.",
+      "category": "Story"
+    }
+  ]
+}
