@@ -1,0 +1,1368 @@
+{
+ "source": "t_minigame_fishing.tbl (FishInfo, FishingSpot, FishingBaitInfo, FishingRodInfo), t_item.tbl, t_place.tbl, system.dat ApplyFishingFlags",
+ "size_unit": "rege",
+ "fish": [
+  {
+   "id": 2050,
+   "record": 0,
+   "name": "Crab",
+   "summary": "A crustacean that lives under rocks near the water.\nCan also be used as fishing bait.",
+   "text": "A crustacean that lives in the shadows of\nrocks by the water's edge. But think twice\nabout selling them — they might be the bait\nyou need to land a big one! Males' shells\nand females' eggs also fetch a decent price.",
+   "size_class": "small",
+   "min": 6,
+   "max": 12,
+   "rank_a": 10,
+   "bait": [
+    "Earthworm",
+    "Marine Worm",
+    "Shrimp"
+   ],
+   "used_as_bait": true,
+   "drops": [
+    "Monster Shell"
+   ],
+   "where": [
+    {
+     "place": "Ruan Region",
+     "when": []
+    },
+    {
+     "place": "Sapphirl Tower",
+     "when": []
+    },
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Grancel Sewers",
+     "when": []
+    },
+    {
+     "place": "Grancel Region",
+     "when": []
+    },
+    {
+     "place": "Rolent Sewers",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Krone Trail - Water Cave",
+     "when": []
+    },
+    {
+     "place": "Malga Trail - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2051,
+   "record": 1,
+   "name": "Gold Angelfish",
+   "summary": "A small fish with dazzling gold scales found in Azelia Bay.",
+   "text": "The striking stripes on this small fish allow it\nto blend in seamlessly with the seaweed in\nAzelia Bay. Prized among aquarium\nenthusiasts, the secret to this dazzling fish's\nappearance is a steady diet of goldia.",
+   "size_class": "small",
+   "min": 9,
+   "max": 15,
+   "rank_a": 13,
+   "bait": [
+    "Marine Worm",
+    "Shrimp"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "Monster Powder"
+   ],
+   "where": [
+    {
+     "place": "Ruan Region",
+     "when": []
+    },
+    {
+     "place": "Sapphirl Tower",
+     "when": []
+    },
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Krone Trail - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2052,
+   "record": 2,
+   "name": "Kasagin",
+   "summary": "A highly resilient, adaptable fish found throughout Liberl.\nCan also be used as fishing bait.",
+   "text": "A small fish that can be found all across\nLiberl due to its hearty nature and high\nadaptability to various water environments.\nIt's also respected among anglers as it can\nbe used as both fresh and saltwater bait.",
+   "size_class": "small",
+   "min": 12,
+   "max": 15,
+   "rank_a": 14,
+   "bait": [
+    "Larva",
+    "Salmon Roe",
+    "Red Fly"
+   ],
+   "used_as_bait": true,
+   "drops": [
+    "Monster Seed"
+   ],
+   "where": [
+    {
+     "place": "Kaldia Tunnel",
+     "when": []
+    },
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Grancel Sewers",
+     "when": []
+    },
+    {
+     "place": "Grancel Region",
+     "when": []
+    },
+    {
+     "place": "Rolent Sewers",
+     "when": []
+    },
+    {
+     "place": "Rolent Region",
+     "when": []
+    },
+    {
+     "place": "Bose Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Soldat Army Road - Water Cave",
+     "when": []
+    },
+    {
+     "place": "Malga Trail - Water Cave",
+     "when": []
+    },
+    {
+     "place": "East Bose Hwy - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2053,
+   "record": 3,
+   "name": "Yamany",
+   "summary": "A small, ebon river fish with a distinctly elliptical body.\nCan also be used as fishing bait.",
+   "text": "This incredibly common river fish is defined\nby the black oval pattern on the sides of its\nbody. Known for preferring clear streams,\nit's frequently used as bait to catch much\nlarger types of freshwater fish.",
+   "size_class": "small",
+   "min": 16,
+   "max": 25,
+   "rank_a": 22,
+   "bait": [
+    "Larva",
+    "Salmon Roe",
+    "Red Fly"
+   ],
+   "used_as_bait": true,
+   "drops": [
+    "Monster Bone"
+   ],
+   "where": [
+    {
+     "place": "Kaldia Tunnel",
+     "when": []
+    },
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Grancel Sewers",
+     "when": []
+    },
+    {
+     "place": "Rolent Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Soldat Army Road - Water Cave",
+     "when": []
+    },
+    {
+     "place": "Kirsche Avenue - Water Cave",
+     "when": []
+    },
+    {
+     "place": "Malga Trail - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2054,
+   "record": 4,
+   "name": "Tiger Rockfish",
+   "summary": "A subspecies of rockfish distinguished by its lush, orange abdomen.",
+   "text": "True to its name, this Rockeater variant\ngets its orange hue from the carnelia it\nconsumes. A rare sight in Liberl, it\ncommands high prices among fish fans.",
+   "size_class": "small",
+   "min": 15,
+   "max": 30,
+   "rank_a": 25,
+   "bait": [
+    "Earthworm",
+    "Larva",
+    "Salmon Roe",
+    "Red Fly"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "Girderfish"
+   ],
+   "where": [
+    {
+     "place": "Kaldia Tunnel",
+     "when": []
+    },
+    {
+     "place": "Grancel Sewers",
+     "when": []
+    },
+    {
+     "place": "Rolent Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Soldat Army Road - Water Cave",
+     "when": []
+    },
+    {
+     "place": "Malga Trail - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2055,
+   "record": 5,
+   "name": "Liberl Carp",
+   "summary": "A ubiquitous freshwater fish. Known to put up a good fight, it's popular amongst anglers.",
+   "text": "Catching this fish requires perfect bait, at\nthe perfect depth, with a perfect bite.\nThe challenge, in turn, hooks many anglers.\nAlso known as a 'pharmacist fish,' thanks to\nthe medicinal materials it ingests.",
+   "size_class": "small",
+   "min": 20,
+   "max": 35,
+   "rank_a": 30,
+   "bait": [
+    "Larva",
+    "Red Fly",
+    "Dumpling"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "Athelas Balm",
+    "Teara Balm",
+    "Tear Balm"
+   ],
+   "where": [
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Grancel Sewers",
+     "when": []
+    },
+    {
+     "place": "Grancel Region",
+     "when": []
+    },
+    {
+     "place": "Rolent Region",
+     "when": []
+    },
+    {
+     "place": "Rolent Sewers",
+     "when": []
+    },
+    {
+     "place": "Bose Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Soldat Army Road - Water Cave",
+     "when": []
+    },
+    {
+     "place": "Kirsche Avenue - Water Cave",
+     "when": []
+    },
+    {
+     "place": "East Bose Hwy - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2056,
+   "record": 6,
+   "name": "Kasago",
+   "summary": "A fish that makes its home inside cracks and crevices.\nCan also be used as fishing bait.",
+   "text": "This fish prefers to squeeze itself into tight\nspaces, like the bases of boulders. Seldom\nseen for sale in markets, but a fun challenge\nfor anglers. It can also be used as bait for\nlarger fish that dwell on ocean floors.",
+   "size_class": "small",
+   "min": 29,
+   "max": 35,
+   "rank_a": 33,
+   "bait": [
+    "Marine Worm",
+    "Shrimp"
+   ],
+   "used_as_bait": true,
+   "drops": [
+    "Monster Fish Meat"
+   ],
+   "where": [
+    {
+     "place": "Ruan Region",
+     "when": []
+    },
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Krone Trail - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2057,
+   "record": 7,
+   "name": "Great Blackfish",
+   "summary": "A fish best known for being a common catch during rock fishing.",
+   "text": "A regular sight for anglers who like surf\nfishing, this fish is characterized by its rich\nolive-brown coloring. Esmelas sepith is\noften found inside when they're cleaned.\nKnown as a Gleaner in some locales.",
+   "size_class": "medium",
+   "min": 35,
+   "max": 65,
+   "rank_a": 55,
+   "bait": [
+    "Marine Worm",
+    "Shrimp",
+    "Kasagin"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "Plump Fish Meat"
+   ],
+   "where": [
+    {
+     "place": "Ruan Region",
+     "when": []
+    },
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Krone Trail - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2058,
+   "record": 8,
+   "name": "Valleria Bass",
+   "summary": "A marsh-dwelling fish with a shockingly diverse diet.",
+   "text": "Its bias for gobbling up all the smaller fish\nin an area has not earned this carnivorous\nlake dweller any love among anglers. Worth\nalmost nothing, slicing open this ravenous\neater often yields some unexpected finds.",
+   "size_class": "medium",
+   "min": 41,
+   "max": 50,
+   "rank_a": 47,
+   "bait": [
+    "Frog",
+    "Kasagin",
+    "Yamany"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "T-Anklet",
+    "Mirage Ring",
+    "Silver Earrings"
+   ],
+   "where": [
+    {
+     "place": "Kaldia Tunnel",
+     "when": []
+    },
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Grancel Region",
+     "when": []
+    },
+    {
+     "place": "Rolent Region",
+     "when": []
+    },
+    {
+     "place": "Bose Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Soldat Army Road - Water Cave",
+     "when": []
+    },
+    {
+     "place": "Kirsche Avenue - Water Cave",
+     "when": []
+    },
+    {
+     "place": "Malga Trail - Water Cave",
+     "when": []
+    },
+    {
+     "place": "East Bose Hwy - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2059,
+   "record": 9,
+   "name": "Rainbow Trout",
+   "summary": "A fish with vibrant rainbow stripes that enjoys eating sepith.",
+   "text": "A fish with dazzling rainbow scales. Related\nto Rockeaters and Yamany, its multicolored\nhue is due to diet-related internal sepith\nbuildup. Looking to get rich quick? Large\nspecimens are worth their weight in mira!",
+   "size_class": "medium",
+   "min": 30,
+   "max": 75,
+   "rank_a": 60,
+   "bait": [
+    "Earthworm",
+    "Larva",
+    "Salmon Roe"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "Elixir of Life",
+    "Girderfish"
+   ],
+   "where": [
+    {
+     "place": "Kaldia Tunnel",
+     "when": []
+    },
+    {
+     "place": "Grancel Region",
+     "when": []
+    },
+    {
+     "place": "Rolent Region",
+     "when": []
+    },
+    {
+     "place": "Bose Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Soldat Army Road - Water Cave",
+     "when": []
+    },
+    {
+     "place": "Kirsche Avenue - Water Cave",
+     "when": []
+    },
+    {
+     "place": "Malga Trail - Water Cave",
+     "when": []
+    },
+    {
+     "place": "East Bose Hwy - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2060,
+   "record": 10,
+   "name": "Sea Bass",
+   "summary": "A fish whose common name changes as it grows, going from Wee Bass to Sea Bass to Boss Bass.\nCan also be used as fishing bait.",
+   "text": "A mid-sized fish that lives in brackish or\nsalty water. Its name changes as it grows.\nFish under 30 rege are called 'Wee Bass,' while\nthose over 60 rege are 'Boss Bass.' Good bait\nfor attracting larger ocean dwellers.",
+   "size_class": "medium",
+   "min": 30,
+   "max": 60,
+   "rank_a": 50,
+   "bait": [
+    "Shrimp",
+    "Kasagin",
+    "Kasago"
+   ],
+   "used_as_bait": true,
+   "drops": [
+    "Plump Fish Meat"
+   ],
+   "where": [
+    {
+     "place": "Ruan Region",
+     "when": []
+    },
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Krone Trail - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2061,
+   "record": 11,
+   "name": "Carp",
+   "summary": "A freshwater fish known for its distinctive beard and long lifespan.\nCan also be used as fishing bait.",
+   "text": "This freshwater fish is best known for its\ndistinguished whiskers. Cursed with a barely\nfunctioning stomach, it must eat constantly\nor risk starvation. So it spends its days\nsucking up mud and spitting it back out.",
+   "size_class": "medium",
+   "min": 25,
+   "max": 55,
+   "rank_a": 45,
+   "bait": [
+    "Earthworm",
+    "Dumpling",
+    "Pond Snail",
+    "Crab"
+   ],
+   "used_as_bait": true,
+   "drops": [
+    "Thelas Balm",
+    "Plump Fish Meat"
+   ],
+   "where": [
+    {
+     "place": "Kaldia Tunnel",
+     "when": []
+    },
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Maple Leaf Inn",
+     "when": []
+    },
+    {
+     "place": "Grancel Sewers",
+     "when": []
+    },
+    {
+     "place": "Grancel Region",
+     "when": []
+    },
+    {
+     "place": "Rolent Region",
+     "when": []
+    },
+    {
+     "place": "Rolent Sewers",
+     "when": []
+    },
+    {
+     "place": "Bose Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Malga Trail - Water Cave",
+     "when": []
+    },
+    {
+     "place": "East Bose Hwy - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2062,
+   "record": 12,
+   "name": "Rockeater",
+   "summary": "A cautious fish that lives in the shadowy undersides of rocks.",
+   "text": "This cautious medium-sized fish tends to\ndwell near rocks. When water levels rise,\nit swallows stones to keep itself stable,\nresulting in it often containing Amberl.",
+   "size_class": "medium",
+   "min": 35,
+   "max": 65,
+   "rank_a": 55,
+   "bait": [
+    "Earthworm",
+    "Larva",
+    "Salmon Roe",
+    "Pond Snail",
+    "Frog",
+    "Crab",
+    "Kasagin",
+    "Yamany"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "Monster Bone"
+   ],
+   "where": [
+    {
+     "place": "Kaldia Tunnel",
+     "when": []
+    },
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Grancel Sewers",
+     "when": []
+    },
+    {
+     "place": "Grancel Region",
+     "when": []
+    },
+    {
+     "place": "Rolent Region",
+     "when": []
+    },
+    {
+     "place": "Bose Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2063,
+   "record": 13,
+   "name": "Trout",
+   "summary": "A landlocked salmon type distinguished by its lean, steel blue flesh.\nCan also be used as fishing bait.",
+   "text": "This landlocked variety of salmon is\ncharacterized by its sleek body and steel-\nblue scales. It calls the waterways around\nValleria Lake home. Slice open males to find\nstocks of nohval, or females for argem.",
+   "size_class": "medium",
+   "min": 50,
+   "max": 65,
+   "rank_a": 60,
+   "bait": [
+    "Earthworm",
+    "Salmon Roe",
+    "Red Fly",
+    "Shrimp"
+   ],
+   "used_as_bait": true,
+   "drops": [
+    "EP Charge III",
+    "EP Charge II",
+    "EP Charge I"
+   ],
+   "where": [
+    {
+     "place": "Ruan Region",
+     "when": []
+    },
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Grancel Region",
+     "when": []
+    },
+    {
+     "place": "Rolent Region",
+     "when": []
+    },
+    {
+     "place": "Bose Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Soldat Army Road - Water Cave",
+     "when": []
+    },
+    {
+     "place": "Kirsche Avenue - Water Cave",
+     "when": []
+    },
+    {
+     "place": "Malga Trail - Water Cave",
+     "when": []
+    },
+    {
+     "place": "East Bose Hwy - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2064,
+   "record": 14,
+   "name": "Salmon",
+   "summary": "A fish that swims upstream to spawn.\nCan also be used as fishing bait.",
+   "text": "The quintessential migratory fish. Once it\noutgrows its birthplace, it heads to the\nocean to mature. During the mating season,\nit makes the trek back to Valleria Lake,\nswimming upstream in the Roubine River.",
+   "size_class": "medium",
+   "min": 55,
+   "max": 70,
+   "rank_a": 65,
+   "bait": [
+    "Larva",
+    "Salmon Roe",
+    "Kasagin"
+   ],
+   "used_as_bait": true,
+   "drops": [
+    "Salmon Roe",
+    "Monster Roe"
+   ],
+   "where": [
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Grancel Region",
+     "when": []
+    },
+    {
+     "place": "Bose Region",
+     "when": []
+    },
+    {
+     "place": "Ruan Region",
+     "when": [
+      "Chapter 8 onward"
+     ]
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Soldat Army Road - Water Cave",
+     "when": []
+    },
+    {
+     "place": "Kirsche Avenue - Water Cave",
+     "when": []
+    },
+    {
+     "place": "East Bose Hwy - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2065,
+   "record": 15,
+   "name": "Claudine",
+   "summary": "A large fish that famously undergoes sequential hermaphroditism.",
+   "text": "A gorgeous fish with jet black scales.\nToughened by raging waves, nohval is\nfrequently found in their bodies. Born as\nhermaphrodites, the sex of these fish varies\ndepending on their life cycle stage.",
+   "size_class": "medium",
+   "min": 75,
+   "max": 90,
+   "rank_a": 85,
+   "bait": [
+    "Marine Worm",
+    "Crab",
+    "Kasagin",
+    "Kasago"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "Elixir of Spirit",
+    "Plump Fish Meat"
+   ],
+   "where": [
+    {
+     "place": "Ruan Region",
+     "when": []
+    },
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Krone Trail - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2066,
+   "record": 16,
+   "name": "Eel",
+   "summary": "An Eastern delicacy prized for its stamina-boosting properties.\nCan also be used as fishing bait.",
+   "text": "While it may look eerie, this fish is lauded\nin the East for its invigorating properties.\nRather unusually, it migrates downstream\nfrom Valleria Lake to the mouth of the\nRoubine River to spawn.",
+   "size_class": "medium",
+   "min": 85,
+   "max": 100,
+   "rank_a": 95,
+   "bait": [
+    "Earthworm"
+   ],
+   "used_as_bait": true,
+   "drops": [
+    "Elixir of Life",
+    "Monster Gelatin"
+   ],
+   "where": [
+    {
+     "place": "Ruan Region",
+     "when": []
+    },
+    {
+     "place": "Maple Leaf Inn",
+     "when": []
+    },
+    {
+     "place": "Grancel Sewers",
+     "when": []
+    },
+    {
+     "place": "Grancel Region",
+     "when": []
+    },
+    {
+     "place": "Bose Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Krone Trail - Water Cave",
+     "when": []
+    },
+    {
+     "place": "Kirsche Avenue - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2067,
+   "record": 17,
+   "name": "Octopus",
+   "summary": "A monstrous mollusk that breeds in a section of Azelia Bay.",
+   "text": "An incredibly intelligent variety of mollusk\nfound in parts of Azelia Bay. While its\nappearance nets it next to nothing at\nregular markets, certain enthusiasts will pay\ntop mira for them.",
+   "size_class": "large",
+   "min": 100,
+   "max": 115,
+   "rank_a": 110,
+   "bait": [
+    "Shrimp",
+    "Crab",
+    "Kasago"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "Elixir of Defense",
+    "Monster Eye"
+   ],
+   "where": [
+    {
+     "place": "Ruan Region",
+     "when": []
+    },
+    {
+     "place": "Sapphirl Tower",
+     "when": []
+    },
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Krone Trail - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2068,
+   "record": 18,
+   "name": "Snakehead",
+   "summary": "A ferocious fish most typically found in stagnant waters.",
+   "text": "This large, ferocious fish prefers to live in\nstagnant water. Able to breathe air for short\nperiods of time, it will occasionally slither up\nonto the shore. The name comes from its\nsnake-like figure.",
+   "size_class": "large",
+   "min": 90,
+   "max": 120,
+   "rank_a": 110,
+   "bait": [
+    "Frog",
+    "Kasagin",
+    "Yamany",
+    "Carp",
+    "Trout",
+    "Salmon",
+    "Eel"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "T-Anklet+",
+    "Monster Fang"
+   ],
+   "where": [
+    {
+     "place": "Kaldia Tunnel",
+     "when": []
+    },
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Grancel Region",
+     "when": []
+    },
+    {
+     "place": "Rolent Region",
+     "when": []
+    },
+    {
+     "place": "Bose Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "Kirsche Avenue - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2069,
+   "record": 19,
+   "name": "Mahi-Mahi",
+   "summary": "A monstrously large fish with a length in excess of 1 arge.",
+   "text": "This 100 rege (or larger) behemoth of a fish\nhas a form reminiscent of a mythical beast.\nWhen hooked, it thrashes wildly about,\nslowly turning from blue to gold in its\nagitation, which is truly a sight to behold.",
+   "size_class": "large",
+   "min": 110,
+   "max": 140,
+   "rank_a": 130,
+   "bait": [
+    "Kasagin",
+    "Sea Bass",
+    "Salmon"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "Monster Fish Meat"
+   ],
+   "where": [
+    {
+     "place": "Zeiss Region",
+     "when": []
+    },
+    {
+     "place": "Ruan Region",
+     "when": [
+      "Chapter 8 onward"
+     ]
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2070,
+   "record": 20,
+   "name": "Pearlglass",
+   "summary": "A large freshwater fish with a silvery body. It has a calm temperament.",
+   "text": "An enormous silver fish. Docile and meek,\nit likes to eat aquatic plants. Boasting the\nlargest proportions among freshwater fish,\ncertain individuals can exceed 1.5 arge in\nlength.",
+   "size_class": "large",
+   "min": 125,
+   "max": 155,
+   "rank_a": 145,
+   "bait": [
+    "Earthworm",
+    "Dumpling",
+    "Pond Snail"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "Tearal Balm",
+    "Plump Fish Meat"
+   ],
+   "where": [
+    {
+     "place": "Grancel Region",
+     "when": []
+    },
+    {
+     "place": "Rolent Region",
+     "when": []
+    },
+    {
+     "place": "Bose Region",
+     "when": []
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2071,
+   "record": 21,
+   "name": "Garvelze",
+   "summary": "'Lake bottom hooligans,' as some call them, that live in mud.",
+   "text": "A large fish found on the muddy bottoms of\nstagnant water basins. It feeds on fish up\nto 1 arge, hence its nickname, 'Lakebed\nDread.' Jewelry found in them has given\nrise to rumors that they even eat people.",
+   "size_class": "large",
+   "min": 120,
+   "max": 150,
+   "rank_a": 140,
+   "bait": [
+    "Carp",
+    "Trout",
+    "Salmon",
+    "Eel"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "Grail Ring",
+    "Crescent Charm",
+    "Proxy Puppet S"
+   ],
+   "where": [
+    {
+     "place": "Rolent Sewers",
+     "when": []
+    },
+    {
+     "place": "Bose Region",
+     "when": []
+    },
+    {
+     "place": "Kaldia Tunnel",
+     "when": [
+      "Chapter 8 onward"
+     ]
+    },
+    {
+     "place": "Grancel Region",
+     "when": [
+      "Chapter 8 onward"
+     ]
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    },
+    {
+     "place": "East Bose Hwy - Water Cave",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2072,
+   "record": 22,
+   "name": "Granakor",
+   "summary": "A gigantic crab with a leg span exceeding 1.5 arge.",
+   "text": "When it extends its limbs to the fullest,\nthe diameter of this massive crab exceeds\n1.5 arge. Though capable of living in most\nkinds of water, its dislike of bright places\nensures that it remains a rare sight.",
+   "size_class": "large",
+   "min": 145,
+   "max": 160,
+   "rank_a": 155,
+   "bait": [
+    "Crab"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "Elixir of Strength",
+    "Monster Shell"
+   ],
+   "where": [
+    {
+     "place": "Sapphirl Tower",
+     "when": [
+      "Chapter 8 onward"
+     ]
+    },
+    {
+     "place": "Kaldia Tunnel",
+     "when": [
+      "Chapter 8 onward"
+     ]
+    },
+    {
+     "place": "Grancel Sewers",
+     "when": [
+      "Chapter 8 onward"
+     ]
+    },
+    {
+     "place": "Rolent Sewers",
+     "when": [
+      "Chapter 8 onward"
+     ]
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2073,
+   "record": 23,
+   "name": "Gigangora",
+   "summary": "An ugly, humongous fish that inhabits the bottom of Azelia Bay.",
+   "text": "An enormous fish that lurks at the bottom\nof Azelia Bay. Content to spend its days at\ndepths of over 500 arge, though it does\nascend to the surface occasionally.",
+   "size_class": "large",
+   "min": 110,
+   "max": 170,
+   "rank_a": 150,
+   "bait": [
+    "Kasago",
+    "Sea Bass",
+    "Salmon"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "Crescent Charm+",
+    "Monster Eye"
+   ],
+   "where": [
+    {
+     "place": "Ruan Region",
+     "when": [
+      "Chapter 8 onward"
+     ]
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2074,
+   "record": 24,
+   "name": "Blue Marlin",
+   "summary": "A fish known as the 'azure noble' for its sapphire flesh.",
+   "text": "Known as the 'Azure Noble,' this fish is the\nholy grail for anglers. With brilliant scales\nthat mirror the color of the ocean itself,\nthe sight of it cutting through the waves\nis the embodiment of pure freedom.",
+   "size_class": "large",
+   "min": 180,
+   "max": 195,
+   "rank_a": 190,
+   "bait": [
+    "Sea Bass",
+    "Salmon"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "Elixir of Magic",
+    "Monster Horn"
+   ],
+   "where": [
+    {
+     "place": "Ruan Region",
+     "when": [
+      "Chapter 8 onward"
+     ]
+    },
+    {
+     "place": "Liber Ark",
+     "when": []
+    }
+   ]
+  },
+  {
+   "id": 2075,
+   "record": 25,
+   "name": "Dynatrad",
+   "summary": "The Guardian of Valleria Lake that has humbled many a fisherman.",
+   "text": "The massive Guardian of Valleria Lake\ndoes not suffer trespassers in its domain.\nBelieved to be a mutated Trout, it prefers to\nprey on other members of its own species,\nand only continues to grow.",
+   "size_class": "large",
+   "min": 221,
+   "max": 221,
+   "rank_a": 221,
+   "bait": [
+    "Trout",
+    "Salmon"
+   ],
+   "used_as_bait": false,
+   "drops": [
+    "Zeram Capsule"
+   ],
+   "where": [
+    {
+     "place": "Bose Region",
+     "when": [
+      "Chapter 8, limited time"
+     ]
+    }
+   ]
+  }
+ ],
+ "rods": [
+  {
+   "name": "Progress Rod",
+   "description": "An ordinary tackle that works in various environments.\nIts versatility makes it the Fisherman's Guild standard rod.",
+   "baits": [
+    "Earthworm",
+    "Marine Worm",
+    "Kasagin",
+    "Yamany"
+   ]
+  },
+  {
+   "name": "Marine Star",
+   "description": "A standard tackle for saltwater fishing.\nIdeal for beginners serious about ocean fishing.",
+   "baits": [
+    "Marine Worm",
+    "Shrimp",
+    "Crab",
+    "Kasago"
+   ]
+  },
+  {
+   "name": "Pisces Heart",
+   "description": "A slim tackle designed to weigh as little as possible.\nThe ultimate gear for catching small and mid-size fish.",
+   "baits": [
+    "Larva",
+    "Salmon Roe",
+    "Red Fly",
+    "Marine Worm"
+   ]
+  },
+  {
+   "name": "Bamboo Fishing Rod",
+   "description": "A humble bamboo rod with the line tied at the end.\nSurprisingly capable of big catches in the right hands.",
+   "baits": [
+    "Dumpling",
+    "Salmon Roe",
+    "Pond Snail",
+    "Frog",
+    "Shrimp",
+    "Crab"
+   ]
+  },
+  {
+   "name": "Metal Trident Rod",
+   "description": "A highly rigid tackle made solely to catch large fish.\nNo fish in Zemuria is too big with this rod at hand.",
+   "baits": [
+    "Earthworm",
+    "Crab",
+    "Sea Bass",
+    "Carp",
+    "Trout",
+    "Salmon"
+   ]
+  },
+  {
+   "name": "Lakelord II",
+   "description": "A next-generation tackle for catching Valleria Lake's big shots.\nEven the most monstrous beasts stand no chance against it.",
+   "baits": [
+    "Frog",
+    "Yamany",
+    "Carp",
+    "Trout",
+    "Eel"
+   ]
+  },
+  {
+   "name": "Aqua Master",
+   "description": "A miraculous tackle that is rumored to be from ancient Zemurian history.\nA true fisherman would trade their worldly possessions for it.",
+   "baits": [
+    "Earthworm",
+    "Larva",
+    "Dumpling",
+    "Salmon Roe",
+    "Pond Snail",
+    "Frog",
+    "Red Fly",
+    "Marine Worm",
+    "Shrimp",
+    "Crab",
+    "Kasagin",
+    "Yamany",
+    "Kasago",
+    "Sea Bass",
+    "Carp",
+    "Trout",
+    "Salmon",
+    "Eel"
+   ]
+  }
+ ]
+}

@@ -14,6 +14,7 @@ No build step: plain HTML, CSS and ES modules, so it runs on GitHub Pages as is
 | Arts | `data/arts.json` (72, `t_skill` SkillParam arts + `t_orbment` ArtsParam elemental values; 70 count toward "Activate all arts"); save progress from scenario flags 0x2008+row and global work 65, usable-now from character arts lists |
 | Cooking | `data/cooking.json` (87 Recipe Book dishes from `t_notemenu` NoteCook*, shops from `t_shop`); learned / created from save inventory flag bits 0x04 / 0x10, totals from global work 52 / 53 |
 | Items | `data/item_catalog.json` (1382 `t_item` rows; stats, effect text from `t_itemhelp`, price; via the context repo's `tools/items.js`); owned counts from inventory + equipment + set quartz |
+| Fish | `data/fish.json` (26, `t_minigame_fishing` FishInfo/FishingSpot/bait/rod tables, `t_place` names; built by the context repo's `tools/fish_site.js`); caught count, best length and Rank A from the save's fish records |
 | Rewards | `data/reward_objectives.json` (222, `t_achievement` AchievementTableData); progress from save global work + reward flags |
 | My Save | the user's own save, parsed in the browser; names from `data/characters.json` (`t_name`) and `data/items.json` (`t_item`) |
 
