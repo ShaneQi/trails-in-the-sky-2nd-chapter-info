@@ -13,7 +13,7 @@ a { color: inherit; }
 .site-title { margin: 0 0 .75rem; font-size: 1.35rem; }
 .site-title a { text-decoration: none; }
 .site-title span { color: var(--muted); font-weight: 500; }
-.tabs { display: flex; gap: .25rem; overflow-x: auto; }
+.tabs { display: flex; flex-wrap: wrap; gap: .25rem; }
 .tabs a { padding: .55rem .9rem; text-decoration: none; color: var(--muted); border-bottom: 3px solid transparent; white-space: nowrap; }
 .tabs a[aria-current] { color: var(--fg); border-color: var(--accent); font-weight: 600; }
 .view { max-width: 1100px; margin: 0 auto; padding: 1.5rem; }
