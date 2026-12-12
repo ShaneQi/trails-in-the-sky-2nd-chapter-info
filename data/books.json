@@ -1,5 +1,5 @@
 {
- "source": "t_item.tbl ItemTableData kind 13 (Books), table_en.pac; counters from t_achievement",
+ "source": "t_item.tbl (kind 13) and t_books.tbl (BooksTitle/BooksText) from table_en.pac; where-to-get from t_shop.tbl and event scripts; counters from t_achievement",
  "counters": {
   "Liberl News": 54,
   "Gambler Jack": 55,
@@ -11,413 +11,1056 @@
    "name": "Liberl News Issue 1",
    "description": "The Royal Army's Post-Coup Reorganization Detailed!",
    "series": "Liberl News",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": null,
+   "pages": [
+    "[Special Feature] Royal Army Restructuring\n\n◆ 60 Days Since Failed Coup ◆\n\nDespite its recent inception, the Intelligence Division\nhad been making a strong impression as the newest\nbranch of the Royal Army, until the ill-fated coup two\nmonths ago. In a move to address their failure to\nprevent the insurrection, the Army is currently\nundergoing sweeping structural changes.\nThis issue will pull back the curtain on these\nreforms and assess how the Royal Army plans to win\nback the citizens' fractured trust. ",
+    "\n◆ Organizational Headaches ◆\n\nGeneral Morgan's structural reforms to the Royal Army\ncontinue at a brisk pace. However, reforms are\ntime-consuming and even the experienced veteran\nis hitting some snags. Our army correspondent reports\nthat the Intelligence Division had a greater influence\nthan realized on each branch's chain of command.\n\nThis makes completely eradicating all trace of the\nIntelligence Division's influence a major challenge,\nand indicates just how deeply into the system their",
+    "elite units managed to penetrate.\n\n◆ The Road to Restoration ◆\n\nThe path the Royal Army must take to repair its\nbroken systems is a long but vital one. The Intelligence\nDivision's failed coup brought to light a number of\nserious issues with the army's structure. While\nsecrecy is of the utmost importance when dealing with\nmatters of national security, army policies of\nconfidentiality worked in favor of the coup.\n\nA variety of methods are currently being explored, such\nas actively collaborating with the Bracer Guild, to",
+    "break down the current rigid systems. However, the \nongoing question remains of how to improve\ncommunication between the Royal Army's various\ndivisions without leaking classified information.\n\nThat question will take months — if not years —\nof thorough reforms to answer.\n\n[Politics] Queen Proposes Trilateral Pact\n\nAccording to an official statement from the Ministry of\nForeign Affairs, the Erebonian Empire, the Calvard\nRepublic, and the Liberl Kingdom have agreed to sign a\nnon-aggression pact. All parties involved are currently",
+    "making the necessary arrangements to finalize the\nagreement as quickly as possible.\n\nWhile the pact was first proposed by Queen Alicia, after\nit was ratified by the Royal Assembly, the Ministry of\nForeign Affairs conducted the formal negotiations.\n\nAs Liberl marks the tenth anniversary of the end of the\nHundred Days War, this promise of a brighter future\nis a welcome one for the nation.\n\n◆ Reforms and Resignations ◆\n\nIn a few short days, the Royal Army's upper echelons",
+    "may look a little different. \"It's time to clear the way\nand let the younger generation take the lead,\" said\nGeneral Morgan at a recent meeting, hinting that he\nhimself would step down once the changeover was\ncomplete.\n\nThe General's most likely successor is reported to be\nnone other than his right-hand man, Colonel Cassius\nBright. Only time will tell if the army will soon have a\nmuch younger leader."
+   ],
+   "where": [
+    "Shop: Dalmore Company"
+   ]
   },
   {
    "id": 361,
    "name": "Liberl News Issue 2",
    "description": "Special Report - Countdown to the Ruan City Election!",
    "series": "Liberl News",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": null,
+   "pages": [
+    "[Special Feature] Ruan's Mayoral Race!\n\n◆ Mayoral Candidates Highlight Regional Issues ◆\n\nRuan has been without an official leader since the\narrest of former mayor Dalmore. While the\nelection was previously delayed due to the coup, the\nvoting dates and candidates have now been announced.\n\nThe two mayoral hopefuls (in alphabetical order) are\nNorman, a local entrepreneur, and Portos, the\nharbormaster. Both candidates have solid support\nbases, making for a hotly contested election as\nthese two industry heavyweights go head-to-head.",
+    "\nNorman Staunchly Promotes Tourism\n\nAs the owner of Hotel Blanche and a pioneering\nfigure in Ruan's tourism industry, Norman has\nfocused his campaign on revitalizing regional tourism,\nstating that \"The service sector will always be\nour city's backbone.\" His many supporters suggest\nthis sentiment is widely shared.\n\nPortos Frames Port as Key Economic Issue\n\nAs acting harbormaster, Portos has advocated for",
+    "industry improvements since the previous Dalmore\nadministration, and his campaign focuses on\nmaintaining and bolstering Ruan's port.\nHis platform of revitalizing the regional economy\nhas found much popularity among port workers,\nwho form his campaign base. \n\n◆ Voters' Voices ◆\n\nThe city appears divided evenly down the middle, with\nthe tourism-heavy north district staunchly supporting\nNorman, and the harbor district firmly backing\nPortos' bid for the position, making for a clearly\nidentifiable split in this race.",
+    "\n◆ Polling Predictions ◆\n\nWith such strong bases, both candidates will need to\nwin over their opponent's constituents. While Norman\nis generally favored to win, the numbers are still close\nenough to make the election anyone's game, ensuring\nboth camps will push hard to win over supporters.\n\n[Society] More Monsters, More Problems\n\nReports released by the Royal Army have confirmed\nboth an increase in violent monster activity and the\nemergence of new species. While the cause remains　",
+    "unknown, various hypotheses have arisen, including\nincreased septium vein activity, misaligned planets,\nand solar irregularities.\nHowever, no conclusive evidence exists.\n\nThe Royal Army is continuing their investigation, but\nthe phenomenon is unlikely to be resolved soon. Any\ncitizens who need to travel between towns or cities\nshould take every precaution to remain safe.\n\n[Society] Cassius Bright Promoted to General\n\nThe Royal Army has promoted Cassius Bright to the\nrank of general, thereby replacing General Morgan",
+    "as chief of military operations. General Bright's\nleadership of the Royal Army will face much scrutiny\nas he assumes command.\n\n[Politics] Non-Aggression Pact to Be Signed in Liberl\n\nLiberl has been officially chosen to host the signing\nceremony for the non-aggression pact.\nThe initial proposal suggested using a neutral location,\nbut this was vetoed due to security concerns.\nIn light of the persisting tensions between Erebonia\nand Calvard, Liberl's selection comes as a sensible\ncompromise.",
+    "\n[Technology] New Tactical Orbment Unveiled\n\nThe Royal Army is not the only organization embracing\nchange. The Epstein Foundation has recently unveiled\na brand-new type of tactical orbment (see image)\nthat is taking the nation by storm.\n\nWhile incompatible with conventional forms of quartz,\nthis orbment's potential for newer, more powerful\narts is fast making it a must-have for bracers. It also\nboasts an extra slot, for a total of seven.\n\nWith orbal factories across the country already",
+    "upgrading their equipment, this new technology is set\nto become the latest standard."
+   ],
+   "where": [
+    "Shop: Dalmore Company"
+   ]
   },
   {
    "id": 362,
    "name": "Liberl News Issue 3",
    "description": "Pandemonium Before Election Caught on Camera!",
    "series": "Liberl News",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": null,
+   "pages": [
+    "[Special Feature] From Ballots to Brawls?!\n\n◆ Ruan's Mayoral Race Heats Up ◆\nAs election day nears, tensions are running high in\nthe city. An argument between campaign workers\ncame to a head in a standoff, although fortunately\nviolence was avoided. While debate is welcome, a lack\nof respect for the other side reduces the process to\na shouting match. Now is the time for both parties to\nreflect on their actions, not add more fuel to the fire.",
+    "◆ Election Standoff Worsens Situation  ◆\n\nThe latest incident has caused an even greater rift to\nform between the two mayoral factions. Although a\nlevel of disagreement is inevitable in an election,\nRuan has moved into more extreme territory. Both\nparties are being asked to practice tolerance and\nself-reflection, and avoid slandering the\nopposition or inciting unrest.\n\n◆ Music Soothes Savage Mob ◆\n\nJust as the seething supporters' bubbling rage\nthreatened to boil over, the situation was brought to a",
+    "simmer by the dulcet tones of an errant lute. Reports\nmention a musician strumming from a boat, and\nthough details remain unclear, this supports the old\nadage that music is indeed the language of love.\n\n[Society] Do Ghosts Walk Among Us?\n\nMultiple eyewitnesses have reported seeing a white\nshadow dancing in the evening sky as Ruan's heated\nelection continues. The phantom appeared only at night,\nand had a distinctly human silhouette, which\nunderstandably caused unrest among citizens.\n\nThe local Bracer Guild branch launched an investigation,",
+    "ultimately determining that it was \"a tasteless, but\nharmless, prank.\" While the culprit vanished into the\nnight, the items used in their crimes have been safely\nrecovered, and further incidents are not expected.\n\n[Society] Erbe Royal Villa to Witness Historical Signing\n\nThe Ministry of Foreign Affairs has announced that the\nformal signing of the non-aggression pact is due to take\nplace at the Erbe Royal Villa. With the location\ndecided, arrangements are being made to have all three\nparties in place for a ceremony at the end of the month.\nThe Royal Army is hastening to plan security measures,",
+    "and preparations for the long-awaited pact are finally\nin full swing.\n\n[Breaking News] Zeiss Rocked by Earthquake\n\nYesterday afternoon, Wolf Fort and its surrounding\nregions suddenly felt the earth shift beneath their feet.\nThe quake lasted for roughly ten seconds, and no\ninjuries or damages were reported."
+   ],
+   "where": [
+    "Shop: Dalmore Company"
+   ]
   },
   {
    "id": 363,
    "name": "Liberl News Issue 4",
    "description": "No Aftershocks? The Reason for the Safety Declaration",
    "series": "Liberl News",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": null,
+   "pages": [
+    "[Special Feature] Factory Chief Murdock Declares\nRegion Earthquake-Free\n\n◆ Zeiss Earthquakes Cease ◆\nThe continued earthquakes that had been shaking the\nZeiss region appear to finally be over. After the\nprevious issue reported on the initial tremor that hit\nWolf Fort, subsequent earthquakes happened in Zeiss,\nSanktheim Gate, and Leiston Fortress. Each quake built\nin power, shaking citizens to their cores.\n\n◆ Sudden Safety Statement ◆\n\nHowever, Central Factory Chief Murdock issued an",
+    "official statement not long after Leiston Fortress was\nstruck, stating that the issue had passed. While the\nabrupt announcement caused some confusion, there\nhasn't been another earthquake since. When questioned\nwhy he was able to make such a decisive declaration,\nFactory Chief Murdock explained that \"particular\nfactors were the cause of the tremors, which we were\nable to pinpoint.\"\n\nThe culprit was a septium vein (naturally forming bands\nof orbal energy) deep underground. After analyzing the\ndata, the Central Factory was able to accurately predict\nfuture activity — or lack thereof. Although the current\nthreat has passed, Factory Chief Murdock reminded all",
+    "in his statement that \"it's better to expect the\nunexpected.\" This event will serve as a chance for\nthe nation to reassess its disaster preparedness.\n\n[Technology] All Systems Are Go for New Engine!\n\nThe Central Factory has announced that they have\ncompleted construction on their new orbal engine.\nDesigned specifically for the Arseille, it boasts both\nincreased output and allows for field maintenance. Once\noutfitted, the Arseille will be able to reach a cruising\nspeed of 3,200 selge per hour, making it around four\ntimes faster than the average airliner. This also makes",
+    "the Arseille the single fastest craft ever.\n\n[Politics] New Engine Brokers Peace\n\nModels of the next-generation engine mentioned on the\nprevious page are also planned to be gifted to Erebonia\nand Calvard as part of the upcoming signing ceremony.\nThis offer of goodwill was proposed prior to the\nagreement to enact the non-aggression pact, and in\nfact greatly helped seal the deal.\n\nWhile the new engine model is already being hailed for\nits advancements in airship technology, it can now add\n'ambassador of Liberl' to its growing list of",
+    "achievements.\n\n[Society] Elmo Hot Springs Reach Boiling Point\n\nEven quiet resort villages like Elmo, located in\nsouthern Zeiss, were not immune to the earthquakes'\neffects. Residents and visitors alike were astonished to\nfind that the water had gone from balmy to boiling.\n\nWhile the temperature returned to normal after a few\nhours, the cause remains unknown. It is thought\nto have been an underground anomaly related to the\nearthquakes. According to the members of the Bracer\nGuild tasked with investigating the situation,",
+    "this was a one-time event and there are no concerns\nabout future recurrence. Regardless, as the\nearthquakes are the most likely reason for this\nstartling phenomena, a joint survey will be conducted\nwith the Central Factory's assistance."
+   ],
+   "where": [
+    "Shop: Dalmore Company"
+   ]
   },
   {
    "id": 364,
    "name": "Liberl News Issue 5",
    "description": "New Mayor! Which Candidate Will the Citizens Elect?",
    "series": "Liberl News",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": null,
+   "pages": [
+    "[Special Feature] Norman Elected Mayor of Ruan!\n\n◆ Norman Takes Office ◆\n\nRuan has elected Norman as its new mayor.\nBy early morning, voters had already formed lines at\npolling locations in Ruan and Manoria, and fears of\ndisorder proved unfounded as polling proceeded\nsmoothly until stations closed that evening.\n\nThe votes, including early voting ballots from\ngarrisoned soldiers, were counted the same night, with\n60% going in Norman's favor, thereby bringing\nthe turbulent election to a close.",
+    "◆ Mayor Norman Advocates for Harbor Industry ◆\n\nMayor Norman, elected to the position largely thanks\nto his appeals to boost Ruan's economy through\ntourism, conceded recently that while tourism remains\nvital, \"it's thanks to the port that we have tourists at all.\"\nThere is much speculation on how the businessman\nwill manage Ruan, and his approach to the port may\nprove to be a valuable indicator of future actions.\n\n◆ Defeated Portos Offers Full Support ◆\n\nThough he lost the race, Portos was quick to offer his　",
+    "support on behalf of the harbor district, which he will\ncontinue to manage. In light of the scuffles that\noccurred during the tense election, this gesture should\nhelp sweep away some of the hard feelings.\nWith such a knowledgeable person\noffering his port-related expertise to the mayor,\nRuan's new leadership is poised to put fresh wind in\nthe city's sails.\n\n[Society] Capital Sees Tourism Boom\n\nThe signing ceremony is right around the corner. Just\nnext week, foreign dignitaries and other prominent\nguests will arrive in the capital to celebrate the",
+    "monumental occasion. As a result, Grancel has seen an\nunseasonable surge in tourists, with hotels in the\nsought-after North Block booked solid and hospitality\nindustry sentiment high, as these visitor numbers have\nnot been seen since last year's Birthday Festival. The\nLiberl Orbalship Corporation has also experienced\nsurging ticket sales, with people traveling from all\nover for a chance to experience history being made.\nThe festive mood is sure to continuing heightening\nas the momentous day of the signing approaches.\n\n[Society] Royal Army Establishes HQ at Erbe\n\nErbe Royal Villa, which will be hosting the signing",
+    "ceremony, will also be welcoming an extra contingent\nof soldiers. Commanding officer Lt. Colonel Cid\narrived at the temporary command post yesterday.\nThe specially selected troops will be responsible for\npatrols, monster subjugation, and escort duties\nfrom now until the ceremony concludes.\n\n[International Affairs] Pact Highlights Crossbell\nProblem\n\nThe autonomous state of Crossbell lies locked between\nthe Erebonian Empire and the Calvard Republic. Its\nneighbors have clashed multiple times over the past\ndecades, vying for control of the septium-rich region.　",
+    "While Crossbell has managed to maintain a neutral,\nself-governing system since the last armed conflict,\nrecent developments in orbal technology have\nincreased the demand for septium, thus renewing\ntensions between the three regions.\n\nOne reason for Queen Alicia's rush to finalize the\nnon-aggression pact is the aforementioned Crossbell\nProblem. While some doubt the pact's ability to\nguarantee regional security, the Empire and Republic's\nwillingness to engage civilly can be viewed overall as a\npromising development for western Zemuria.\n\nSimply signing a treaty does not guarantee peace.　",
+    "However, it can serve as a foundation for continued\ndialogue that leads to mutual trust — which in turn\ntruly can pave the way for peace.\n\n[Society] Liberl News Receives Threats\n\nThis publication's editing department was recently\nsent threatening letters, demanding the cessation of any\nand all articles regarding the non-aggression pact. The\nissue was reported to both the Royal Army and the\nBracer Guild. While investigations are ongoing, there\nhave been no incidents that can be tied to the\naggressive missives."
+   ],
+   "where": [
+    "Shop: Dalmore Company"
+   ]
   },
   {
    "id": 365,
    "name": "Liberl News Issue 6",
    "description": "Our Deep Dive Into the Shock Heard Around Grancel!",
    "series": "Liberl News",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": null,
+   "pages": [
+    "[Special Feature] Intelligence Division Attacks Capital!\n\n◆ Ex-Captain Captured, Hostage Unharmed ◆\n\nGrancel was rattled anew when the remnants of the\nformer Intelligence Division struck the capital last night.\nTheir assault began at the port, and they then\nbegan to advance on the palace, having taken\nDuke Dunan hostage.\n\nThe situation was contained by the bracers and Royal\nGuard who rushed to scene, saving the duke and\narresting former Captain Kanone Amalthea (27) and\nher co-conspirators. This latest capture means that",
+    "all those central to the previous coup have been taken\ninto custody. While the shadow of the failed coup has\nlingered for months, all the loose ends have now finally\nbeen tied up.\n\n◆ Concealment & Comebacks ◆\n\nThrough its investigation, the Bracer Guild determined\nthat former Captain Amalthea fled to Bose after the\ncoup, taking up residence in Ravennue Mine. There, she\nbided her time, plotting and waiting for the right\nopportunity to strike. This chance came with the end\nof Duke Dunan's house arrest.",
+    "◆ Scrupulous Plan Even Included Tank ◆\n\nThe former Captain's most recent uprising included an\norbal tank that had previously been constructed in\nsecrecy by the Intelligence Division. The plan was to\nuse its immense firepower to overwhelm the capital's\nforces.\n\nA brand-new engine intended for the Arseille, which\nwas being stored at the port, was misappropriated by\nex-Captain Amalthea to power the tank, once again\ndemonstrating why Kanone Amalthea is so often\ncalled a \"sly fox.\" While her shrewd plot was foiled by\nthe joint efforts of the Bracer Guild and Royal Guard,",
+    "one misstep could have resulted in a tragic end.\nEspecially given that this wily vixen had her sights set\non a particular white falcon.\n\n◆ Massive Shadow Related to Major Event? ◆\n\nThere were also reports of a gigantic figure soaring\nover the port during last night's events, but any\nconnection to the uprising remains unconfirmed. As\nthat investigation is still ongoing, involved parties\nhave declined to comment.",
+    "[Politics] Signing Ceremony to Be Held Tomorrow\n\nTomorrow will mark a new chapter in Liberl's storied\nhistory. Guests from all over have been flocking to the\ncapital to participate in the signing ceremony for the\nnon-aggression pact, and security at the Erbe Royal\nVilla could not be tighter. It has been nothing but blue\nskies for the past few days, and the fair weather is\nexpected to hold for the main event as well. Everything\nis ready to go, and Aidios willing, will run as smoothly\nas everyone hopes.",
+    "\n[Society] Threatening Letters Likely Annoying Prank\n\nAs previously reported, a number of organizations\nwith ties to the pact-signing ceremony were sent\nthreatening letters, demanding that they cease\ntheir activities. While the Intelligence Division was\noriginally suspected to be the culprit, the subsequent\nlack of incidents suggests that the true mastermind\nwas simply doing it to get a rise out of people.\nConsequently, the Royal Army will be scaling back its\ninvestigation, but any citizens with information\nare encouraged to speak up.",
+    "[Society] Capua Sky Pirates Steal Own Ship!\n\nThe infamous Capua Sky Pirates have once again\nreared their heads. The group of bandits\nbrazenly infiltrated their former base in\nNebel Valley (now the site of Royal Army aerial\ntraining drills), and pilfered their very own Bobcat.\n\nWhile the sky pirates had previously been captured and\nimprisoned for hijacking the Linde, the chaos of the\ncoup gave them the opportunity to make their escape.\n\nTheir whereabouts are currently unknown, and their\narrest warrant has been reissued. If you have any",
+    "information, please notify the Border Division."
+   ],
+   "where": [
+    "Shop: Dalmore Company"
+   ]
   },
   {
    "id": 366,
    "name": "Liberl News Issue 7",
    "description": "Eyewitness Account of the Ceremony at Erbe Royal Villa!",
    "series": "Liberl News",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": null,
+   "pages": [
+    "[Special Edition] Non-Aggression Pact Made Official\n\n◆ The Day of the Signing ◆\n\nThe long-awaited pact to renounce war, proposed by\nQueen Alicia, is official as of today. The Queen and the\nacting ambassadors for Erebonia and Calvard with\nplenipotentiary power signed the document, as\nwitnessed by Archbishop Currant.\n\nTen long years after the Hundred Days War, the call for\nharmony that Queen Alicia has so consistently\nadvocated for is finally being answered.",
+    "◆ Guests from Each Country in Attendance ◆\n\nAlthough Emperor Eugent III and President Rocksmith\nwere not present, the throne room was filled with\nimportant guests from all three nations. The press\ngallery in the corner was equally abuzz, with both\ndomestic and foreign correspondents welcoming the\nformally attired guests with a flurry of camera flashes.\n\n◆ New Engine Forges Deeper Ties ◆\n\nAt the very end of the ceremony, the representatives\nwere each given a sample of the new airship engine that\nwas recently developed. Queen Alicia presented them",
+    "herself, saying that she believed \"technology should\nbe shared, not hoarded.\" The event concluded on that\npositive note, with the hope that the improved engine\nwould be put toward peaceful ventures.\n\n◆ The Three Countries' Future ◆\n\nThough the ink on the treaty has dried, there are still\npeople who doubt how effective the contract will\nactually be. As the skeptics are quick to point out,\nthere are countless ways to circumvent its terms, and\njust as many possible excuses to break it outright.\n\nIndeed, as the Liberl News has already stated, the",
+    "treaty's true strength lies in its potential to open\ndoors. Instead of relying on the tenuous agreement to\nensure stability, what it can do is serve as a starting\npoint for the continued dialogue that will lead to true\ntrust. While one step of the process is behind us, the\nroad to peace and harmony remains long.\n\n[Society] Thick Fog Descends on Rolent\n\nThe day before yesterday, citizens of Rolent woke up to\nunusually dense fog which persisted until the afternoon\non the following day. All airliners were grounded, with\nthe fog throwing a considerable wrench into the\nresidents' usual activities. There is no previous　",
+    "record of any similar phenomena, and even the locals\ncan't help but raise their eyebrows at the sudden prank\nthat nature has decided to pull on them."
+   ],
+   "where": [
+    "Shop: Dalmore Company"
+   ]
   },
   {
    "id": 367,
    "name": "Liberl News - Special Edition",
    "description": "Legendary Ancient Dragon Attacks Bose!",
    "series": "Liberl News",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": null,
+   "pages": [
+    "[Breaking News] Ancient Dragon Makes Appearance!\n\n◆ Legendary Beast Spotted Above Bose! ◆\n\nIf you don't believe the headline, then take a\ngood, long look at the picture! Taken just after noon\nyesterday, it clearly depicts the mythical being that\nmanifested in Bose.\n\nThe dragon came soaring in from the east, alighting on\nthe Bose Market's roof. Spanning 40 arge, the massive\nbeast made short work of the ceiling, which came\ncrashing down onto unsuspecting shoppers, injuring\nseveral people.",
+    "The dragon next moved to the northwest, launching\nan assault on Ravennue Village.\nAfter its fiery breath turned the orchards to ash, it\ntook off again, vanishing into the clouds.\n\nThe Royal Army immediately closed local airspace,\nand units from nearby border garrisons are now\nsweeping the area for any sign of the giant reptile.\n\n◆ Residents Scramble as Market Damaged ◆\n\nBose Market's domed rooftop has been crushed by\nthe claws of a dragon. While bracers quickly began",
+    "rescue operations, a large number of people were\ninjured in the event. Some victims remain unconscious,\nand the situation remains critical.\n\nEntry into the market is currently prohibited, with no\ntimeline for reopening. The sudden, tragic destruction\nof a local symbol has left citizens in a state of shock.\n\n◆ Ravennue Orchard Ravaged by Fire ◆\n\nLocated to the north of Bose, the quiet village of\nRavennue was also not spared from the dragon's wrath.\nKnown far and wide for its fruit, the village's orchards\nwere tragically set ablaze, stunning inhabitants and",
+    "throwing their livelihoods into question.\n\n◆ Queen Alicia Declares State of Emergency ◆\n\nIn light of the damage dealt to numerous communities,\nQueen Alicia declared that much-needed aid would be\nrushed to the afflicted areas. In addition, Her Majesty\ncalled on the Royal Army to increase defensive\nmeasures in the Bose region, wherever possible.\n\nThe Royal Army stated that planning for an offensive\noperation has already begun. The dragon's whereabouts",
+    "remain unknown, and it is impossible to say whether\nit will strike again. However, knowing that concrete\naction is being taken may bring some measure of\nrelief to concerned citizens.\n\n◆ Life Does Not Imitate Legend ◆\n\nAll the old folk tales describe dragons as being wise\nand gentle creatures, but the beast that had appeared\nbefore our very eyes seems to be anything but. Could\nthis be some other sort of mythical being?\n\nAccording to a specialist on ancient plants and animals,\nall of its physical features match those of a dragon.",
+    "Its behavior, however — the wanton destruction of\nhuman settlements — greatly contradicts the previous\nrecords, raising the question of what the source of\nthese discrepancies could possibly be.\n\nDragons predate the Great Collapse and have\nmanaged to survive for over 1,200 years, according to\nthe specialist, so it's entirely possible that\nenvironmental changes caused this one to lash out.\nBut the fact is that no one knows, and to the\nconsternation of researchers, it may remain a riddle\nif the Royal Army takes the dragon down."
+   ],
+   "where": [
+    "Shop: Dalmore Company"
+   ]
   },
   {
    "id": 368,
    "name": "Liberl News Issue 8",
    "description": "First-hand Report on Operation Dragon Capture!",
    "series": "Liberl News",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": null,
+   "pages": [
+    "[Special Edition] Dragon Menace Resolved\n\n◆ Dragon Leaves Liberl Airspace ◆\n\nThe Royal Army confirmed that the ancient dragon\nthat appeared suddenly in Bose and caused\nmassive damage across the region has departed\nLiberl after yesterday's capture operation.\n\nThe Border Division has been performing continual\nairship patrols since the operation, but there\nhave been no new dragon sightings.\n\nA Liberl News reporter was on the scene, covering the",
+    "entire operation from the frontlines.\n\n◆ Operation: Dragon Capture ◆\n\nImmediately after the ancient dragon's appearance, \nthe Royal Army moved to seize the beast and mitigate \nany further damage. To honor Queen Alicia's desire to\nrespect dragons' designation as holy creatures, the\noperation was crafted around tactics meant for capture,\nnot extermination.\n\nThe plan was to use multiple airships to herd the \ndragon to Valleria Lake, where it would be shot with\ntranquilizing rounds. In addition to the regular air",
+    "fleet, the newly upgraded Arseille was also deployed.\n\nPresent on the Arseille was our very own reporter and a\ngroup of bracers, there to bear witness to the largest\nmilitary operation since the Hundred Days War.\n\n◆ Failed First Capture Attempt ◆\n\nAs the troops hovered on standby, a report came in just\npast noon that the dragon had been spotted in the skies\nabove Malga Mine. General Morgan gave the order to\nlaunch the capture operation. The Royal Army's lauded\nair fleet leapt into action, skillfully coordinating\ntheir attacks and driving the dragon over Valleria Lake",
+    "as planned. There, it was struck by a barrage of\ntranquilizers and promptly fell unconscious into the\nlake. Cheers rang out through the warship at the\noperation's apparent success.\n\n...However, the subdued creature suddenly sprang\nback up before it could be towed away, vanishing\ninto the clouds. The Arseille led the charge, speeding\nafter the fleeing dragon, but its astounding\nspeed outpaced the entire fleet.\n\nThe crew lost sight of it over Nebel Valley, where\norbal readings also became unreliable. The Royal",
+    "Army's best efforts had been for naught, and a heavy\nsilence fell over the airship, punctuated only by\nthe rumbling drone of the engine.\n\n◆ Prompt Shift to Ground Operation ◆\n\nWhen the seemingly ironclad original plan fell apart,\narmy leadership swiftly stepped in with a new course\nof action. The bracers aboard the Arseille were asked\nto descend into Nebel Valley and locate the dragon\non foot, a task the Bracer Guild was happy to accept.\n\nAnd so, Plan B was put into operation only a few short　",
+    "hours after the initial failure. The bold move was soon\nrewarded, as the dragon was once again spotted in the\nsky, perhaps spurred aloft by the bracers' arrival.\n\n◆ Air Fleet Confirms Dragon Departure ◆\n\nThe Royal Army's regular air fleet also witnessed the\ndragon leaving Liberl airspace in a seemingly leisurely\nmanner, marking the end of Liberl's ordeal with this\nfearsome creature.\n\n◆ Will the Ancient Beast Return? ◆\n\nOf course, the question on everyone's minds is whether",
+    "the dragon has left for good. When asked, the Royal\nArmy replied that they \"could not make any definitive\nstatements at this time.\" For the time being, extra\npatrols have been instated along the borders of\nLiberlian airspace, along with preparations for other\ncontingencies.\n\n[Society] Anonymous Donor Gifts Ten Million Mira\n\nDonations to rebuild Bose and Ravennue Village after\nthe disaster have been pouring in from all across\nLiberl, but one particularly generous gift stands\nout among the rest. An anonymous donor has shocked\norganizers with a bundle of goldia valued at roughly ten",
+    "million mira. Combined with funds from the national\ntreasury, this exceedingly generous contribution is\nexpected to be put toward the repair effort.\n\n[Society] Bose Market Reopens\n\nThanks to the accelerated renovation work, Bose\nMarket has reopened a mere week after the dragon\nattack. Mayor Maybelle spearheaded the project, which\nwas wholeheartedly supported by local merchants\nand tradesfolk.\n\n\"I haven't seen the community this unified since the\nHundred Days War,\" remarked a senior citizen. Clearly,",
+    "the 'City of Traders' hasn't lost any of its spirit!"
+   ],
+   "where": [
+    "Shop: Dalmore Company"
+   ]
   },
   {
    "id": 369,
    "name": "Liberl News Issue 9",
    "description": "A Royal Army Reborn - Behind the Reformation",
    "series": "Liberl News",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": null,
+   "pages": [
+    "[Special Edition] Changes in Liberl's Military\n\n◆ A New Chapter for the Army ◆\n\nAs previously reported, part of the Royal Army's \nrecent dragon capture mission included having a \ncontingency of bracers present as observers. This is \nalready a significant departure from the past,\nwhen collaboration with the Bracer Guild would\nhave been hard to imagine.\n\nWhat other changes might the Royal Army be\nundergoing? Here, we explore the background and\noutcomes of these reforms, with a focus on",
+    "General Bright and the initiatives he is heading.\n\n◆ Cornerstone of Change ◆\n\nGeneral Bright has stated that there is a specific ideal\nthat has guided the restructuring from the outset.\nMuch like the independent mobile unit that he led during\nthe Hundred Days War, General Bright would like to see\nmore small-scale units that can operate with minimal\noversight.\n\nPart of what made his task force so efficient was its\nability to use recently developed military airships to\nslip behind enemy lines and disrupt their operations.",
+    "The rest is history; by splintering Erebonian units that\nhad entered the country, he tipped the scales in\nLiberl's favor. It therefore comes as no surprise that\nBright wishes to apply his hard-won lessons to\nencourage smaller, coordinated units and thereby\nmaximize the army's strength — his ultimate goal.\n\n◆ Rapidly Spreading Ideals ◆\n\nIn fact, the General's principles are starting to take\nhold across all of the army's branches. A good example\nof this is the capture operation mentioned at the start\nof this issue, which involved the Border Division,\nair fleet, and Royal Guard.",
+    "\nAlthough these three branches hardly ever interact\nunder normal circumstances, the situation demanded\nflexibility, and they rose to the occasion. Moreover,\nonce the initial strategy failed, the acting commander\nused his own judgment to pivot and request the\nassistance of the bracers who were also present.\n\nWhile the previous iteration of the Royal Army was\nheavily concerned with appearances, such rigidity\nmay already be a thing of the past.",
+    "\n[Breaking News] Soldiers in Red Spotted in Multiple\nLocations\n\nRecently, sightings of soldiers with unknown\naffiliations have been reported across Liberl. Since the\naforementioned troops were seen sporting a vivid shade\nof crimson armor, witnesses have taken to calling them\nthe \"crimson soldiers.\" There have also been \nunconfirmed reports of them operating airships.\n\nThe Royal Army is advising all citizens to remain\nvigilant, and to refrain from circulating rumors or\nengaging in speculation.　",
+    "[Breaking News] Royal Army on High Alert\n\nIn light of the reports of armed forces of unknown\naffiliation, the Royal Army has put all of its troops on\nhigh alert. As this means that remote bases are now\npreparing for potential action, civilians are advised to\navoid any non-essential travel via the main roads. While\nArmy Operations plans to continue monitoring ongoing\ndevelopments, troops garrisoned at Leiston Fortress\nwill be dispatched to the five major cities as a\nprecaution. Although the situation is complicated, and\ninformation still somewhat sparse, we urge our readers\nto remain calm."
+   ],
+   "where": [
+    "Shop (unnamed in the game data)"
+   ]
   },
   {
    "id": 370,
    "name": "Liberl News Issue 10",
    "description": "Breaking News - Anomalies Occurring Across Liberl!",
    "series": "Liberl News",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": null,
+   "pages": [
+    "◆ A Message to Our Readers ◆\n\nAs you all know, orbments throughout the capital\n(possibly the entire country, though this is yet to be\nconfirmed) have ceased working entirely. This bizarre\nphenomenon is severely affecting the manufacturing \nand distribution industries, and yes — even our own \npublication. While it is our policy to make our\npublication available across all of Liberl, the current\ncircumstances have restricted the distribution of\nthis issue to only the capital.\n\nWe would also like to apologize in advance for any \ngeneralized wording in this issue, as fact-checking",
+    "has been significantly hindered. We at Liberl News will\ndo our best to dutifully report on current events,\nbut your understanding during these trying times is\nmuch appreciated. (Editor-in-Chief)\n\n[Breaking News] Terror as Disaster Strikes Liberl!\n\n◆ Swarms of Monsters Seen Near Cities ◆\n\nAccording to reports from the Royal Army, groups of\nunidentified monsters were spotted yesterday\nmorning outside all the five major cities. There was\nfierce fighting between dispatched units and the\nbeasts, but things were under control by afternoon.",
+    "Thankfully, no injuries or damages were reported in any\nof the affected areas.\n\n◆ Crimson Soldiers Launch Attacks on Checkpoints ◆\n\nIn addition to the increased monster activity, the\ncrimson soldiers previously reported by local witnesses\nhave launched an attack on various checkpoints,\nengaging in combat with troops who were already on\nhigh alert. To the best of our knowledge, no checkpoint\nhas fallen. While there has since been news that the\ncrimson soldiers have evacuated via airship, the Royal\nArmy has yet to confirm any such details (including\nany casualties suffered on their side).",
+    "◆ Who Are the Crimson Soldiers? ◆\n\nIt has become increasingly clear that these troops are\nboth highly skilled and well-equipped. While the general\nassumption is that they belong to the jaeger corps that\nare still active outside of Liberl, those squads are not\ngenerally in possession of airships. Only a limited\nnumber of companies are capable of producing airships\n(let alone such high-performance ones), and it is\ndoubtful that any of them maintain ties to jaeger corps.\nThe crimson soldiers' base of operations also remains a\nmystery, but one that the Bracer Guild is currently\nworking to uncover. Hopefully, some of those answers\nwill come sooner rather than later.",
+    "[Breaking News] Mysterious Floating Structure Spotted\nAbove Valleria Lake!\n\nEarly yesterday morning, a golden flash of light\nheralded the appearance of a floating object over\nValleria Lake. At the same time, all of the orbments\nin the area around the capital abruptly stopped working,\nsending residents into a panic. While it is believed that\nthe appearance of the object is linked to the current\norbal outage, this theory remains unconfirmed.\n",
+    "[Breaking News] Orbments Still Unusable, Alternate\nSolutions Required\n\nAs the orbal outage continues, the local government is\nurging citizens to turn to alternatives, such as lamps\nor candles for light, and wood-burning or solid fuel stoves\nfor heat. As the orbment crisis is not mechanical in\nnature, there is currently no available fix. The best we\ncan do right now is assume the situation may persist for\nsome time, and make the necessary arrangements to\nmaintain acceptable standards of living.",
+    "\n[Breaking News] More Strange Happenings at Towers?!\n\nWhile defensive units were engaged in combat with the\nswarms of monsters that had appeared across Liberl,\nblack orbs were seen enveloping the tops of each of the\nfour ancient Tetracyclic Towers. Previously, a strange\nlight was also seen at the ruins right after the\nBirthday Festival, drawing the attention of several\nresearchers."
+   ],
+   "where": [
+    "Shop: Arseille - Cafeteria",
+    "Shop: Dept. Store - General Goods",
+    "Shop: Landing Port Waiting Room"
+   ]
   },
   {
    "id": 371,
    "name": "Liberl News Issue 11",
    "description": "Fierce Fighting Narrowly Averts Even Greater Danger!",
    "series": "Liberl News",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": null,
+   "pages": [
+    "[Breaking News] Invasion in Broad Daylight!\n\n◆ Crimson Soldiers Strike Capital! ◆\n\nA large group of crimson soldiers descended on the\ncapital yesterday at noon, right at the height of the\nchaos caused by the orbal outage. They broke through \nthe Royal Army's defenses, raiding urban areas and\neven advancing on the castle. Their troops appeared\nto be entirely unaffected by the orbal outage, even\narriving by airship, while the Royal Army remained\nunable to bear basic firearms. Given the circumstances,\nthe castle's fall seemed inevitable.\n",
+    "◆ Former Intelligence Division Helps Save Day ◆\n\nRight when things were at their bleakest, reinforcements\narrived — in the form of black-clad members of the\nex-Intelligence Division. Incarcerated for their plot to\noverthrow Queen Alicia, they were being escorted to\nthe capital by members of the Royal Army. However,\ninstead of taking advantage of the chaos to escape,\nthey risked their lives to rescue their homeland.\n\nExperts in hand-to-hand combat, their aid gave the\nbeleaguered army a much-needed chance to catch \nits breath before relaunching a counteroffensive. The\nbracers on the scene also fought their hardest, and the",
+    "fierce assault was gradually pushed back. In the end,\nvictory went to the capital as the crimson aggressors\nwere pushed out of the city and a true crisis was\nnarrowly averted.\n\n◆ Armed Insurgents Backed by Crime Syndicate ◆\n\nUp until now, the crimson soldiers have been cloaked\nin mystery, but that veil is slowly being lifted.\nInvestigations by the Royal Army and Bracer Guild\nhave revealed that the group is backed by an\ninternational criminal organization known as the\nSociety. Judging by the quality of the weapons\nwield by the troops, the Society has extremely",
+    "advanced technological capabilities.\nHowever, their motives remain unknown. The search\nfor the truth continues, and the Royal Army plans to\nwork together with the Bracer Guild and related foreign\nagencies to get to the bottom of things.\n\n[Breaking News] Princess Klaudia Becomes Official\nSuccessor\n\nOne particularly bright piece of news has broken \nthrough the gloom hanging over the capital. \nPrincess Klaudia, granddaughter of Queen Alicia, was \nrecently granted the title of Crown Princess in an \nimpromptu ceremony.\n",
+    "Attendance was minimal at the informal event, but\nthis means that Princess Klaudia is now the official\nheir to the throne, an undeniably weighty\nresponsibility for the 16-year-old.\nLiberl must now rally together and overcome the\ncurrent crisis for the sake of a better future.\n\n[Breaking News] Zero Field Generator Blocks Outage?\n\nThere may be an end in sight for the orbal outage\ncurrently affecting all of Liberl. Professor Russell at\nthe Central Factory has developed what he believes to\nbe the first step in addressing the crisis. His 'Zero",
+    "Field Generator' emits energy waves that negate the\neffects of the phenomenon causing the outage,\nrestoring orbments' functionality within a few rege.\n\nWhile the manufacturing procedure is too complex for\nmass production at present, the technology is currently\nbeing applied by the Royal Army and Bracer Guild in\ntheir orbal communication systems. It is only a matter\nof time before this revolutionary invention provides a\nbreakthrough to resolving the current situation."
+   ],
+   "where": [
+    "Shop: Arseille - Cafeteria"
+   ]
   },
   {
    "id": 372,
    "name": "Gambler Jack - Vol. 1",
    "description": "Volume 1 of a popular novel published in the Kingdom of Liberl.",
    "series": "Gambler Jack",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": "1st Hand: The Girl",
+   "pages": [
+    "In the Calvard Republic, there was a place modeled after\nthe Far Eastern hometowns of the immigrants who built\nit: the Eastern Quarter. The area was every bit as\nhot and bustling as the place it was modeled after,\nwith hardly ever a lull.\n\nRickety orbal buses drove down the main road, rolling\npast stalls thick with the scent of Eastern spices. The\nlively voices of hawkers filled the air, beckoning\ntravelers to stop and peruse their wares.\n\nPeople from all walks of life gathered at this cultural\ncrossroad, forming a true intersection where East met\nWest.",
+    "Nestled in the northern part of the town was a bar that\nhad seen far better days. In its prime, it produced\nEastern-style liquors. But now, barely functioning doors\nsat on slanted thresholds, flanked by flaking white\nplaster walls. Unsurprisingly, the run-down venue\nattracted a similarly scruffy set of clientele. Outlaws\nand ruffians flocked to the fading establishment,\nseeking solace in its dingy shadows.\n\n\"Hehehe... Read 'em and weep, boys. If you've even got\nany tears left to shed.\"\n\nA husky chuckle echoed through the dusty bar, coming",
+    "from a man of average build who seemed to be in his\nprime, his early thirties. His name was Jack.\n\nJack tugged at the drooping collar of his button-down\nshirt. The once perky fabric now hung like limp\nseaweed, but it was still the best piece he owned.\n\nConversely, every accessory he wore was instantly\nrecognizable as being immensely valuable. The pieces\nsat oddly on his person, as though they didn't quite\nsuit — much like the glimmer of his blue eyes. Still,\nthe ragged ruffians that surrounded Jack made him look\nlike run-down royalty.",
+    "Not that he was there to parade his mismatched finery.\nNo, Jack drank, gambled with the outlaws, got into the\nodd fist fight, then drank some more.\n\nThat day, just like every other day preceding it, Jack\nhad plunked himself down at one of the bar's tables,\nrefilling his glass from sunup to well beyond sundown.\nThe next day, he presumed, would be more of the same.\n\n...Until the comfortable din was suddenly shattered by\nthe loud, drawn-out creak of the front door.\n\nA new customer, thought Jack. He glanced up from his\ndrink to see an unfamiliar young woman standing in the",
+    "slightly slanted frame."
+   ],
+   "where": [
+    "Shop: O'Neil Duty-Free Shop"
+   ]
   },
   {
    "id": 373,
    "name": "Gambler Jack - Vol. 2",
    "description": "Volume 2 of a popular novel published in the Kingdom of Liberl.",
    "series": "Gambler Jack",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": "2nd Hand: The Invitation",
+   "pages": [
+    "The young woman stepped into the tavern, closing the\ndoor behind her. Despite her decisiveness, Jack thought\nthat surely someone with such an innocent mien had\nstumbled into the wrong place. By his estimate, she\ncouldn't have been more than eighteen — and he would\nhave put his money down for fifteen or sixteen.\n\nThe dark brown shade of her eyes and hair suggested\nshe was of Eastern descent, but her sharply defined\nfacial features kept him from being too certain. As she\ntook a few more measured strides, Jack picked apart\nher outfit and expression. She moved daintily enough,\nbut her skirt could not have been more plain.",
+    "He judged that she was the sort to prefer function over\nfashion, which might explain why the Eastern-style\nnecklace that graced her neck looked so dull.\n\nThen again, Jack supposed that having a little\nmore...volume to pad it out, so to speak, would give it\nsome extra character. Well, that sort of growth would\ncome in due time.\n\nThe mixture of Eastern and Western traits, along with\nher pragmatic sense of style made her seem like the\nEastern Quarter made flesh.\n\nOf course, her presence didn't go unnoticed by any of",
+    "the other patrons, and she was quickly approached by a\ngood-for-nothing punk.\n\n\"Hey there, missy. Are ya lookin' for a good time?\n'Cause I'd be happy to show ya one,\" said the greasy\nbrat, clasping his grubby hand on her dainty wrist.\n\n...Quick as a flash, she freed herself from his grasp.\nReaching into her skirt, the young woman pulled out a\nblack lump of iron that glinted in what little light the\nbar could muster. She thrust the object straight into\nthe punk's face, causing him to stumble and land flat on\nhis rear end.",
+    "To be fair, Verne Company orbal revolvers had that\neffect on most people.\n\nThe small gun's large caliber would be more than\nenough to blow the hapless punk's head clean off.\nThe girl carried it, Jack presumed, for self-defense.\n\n\"It's the latest model,\" she stated, with the blithe\ntone of someone entirely too used to this sort of\nsituation. \"Want to give it a shot?\"\n\nThe muzzle of the orbal gun didn't budge a rege\nthrough her deadpan delivery, nor had the hooligan so\nmuch as twitched.",
+    "The entire bar held its breath, as every single patron\nkept their gaze trained on the girl.\n\n\"*Hic* C'mon now, li'l lady. I think you've made your\npoint.\"\n\nThe husky drawl cut through the tension with just\nenough charm to be disarming. Jack, still seated and\nthoroughly reeking of booze, had been the one to call\nout, breaking the stalemate.\n\n\"I bet that fellow's feeling pretty remorseful, too.\"\n",
+    "Jack turned his attention to the previously frozen punk,\nwho nodded vehemently in agreement. The hand holding\nthe gun slowly dropped to the young woman's left side,\nher expression just as cool as it had been when she'd\ntaken aim.\n\n\"I came here to play poker,\" was all that she offered in\ncurt reply.\n\n\"...Well, you don't have to look any further. I'll go a\nfew rounds with you,\" said Jack.\n\nThe only ones who got a rise out of the offer were the\nuncouth thugs, who waggled their eyebrows as they",
+    "flashed each other nasty grins."
+   ],
+   "where": [
+    "Shop: Exchange Counter",
+    "Casino prize exchange (200 medals)"
+   ]
   },
   {
    "id": 374,
    "name": "Gambler Jack - Vol. 3",
    "description": "Volume 3 of a popular novel published in the Kingdom of Liberl.",
    "series": "Gambler Jack",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": "3rd Hand: Showdown at High Noon",
+   "pages": [
+    "Jack waved the young woman over to his table at the\nback of the bar. Reserved specifically for the gamblers,\nit was the only piece that sported a clean coat of\nvarnish. Jack was sitting with his back to the wall. The\ngirl took her seat across from him without a word.\n\nAn unnatural stillness settled over the bar, as\neveryone's attention turned to the taciturn pair. After\nthat short altercation, Jack reasoned, this was\ninevitable.\n\nSince the lady had already made her preference quite\nclear, he set a deck of cards at the center of the\ntable.",
+    "\nThe rules were decided using a quick volley of jargon,\nwhich left only the stakes to set, which Jack\nunilaterally capped at 100 mira — not enough even to\nwet their whistles.\n\n\"Kids shouldn't be playing fast and loose with their\npocket money in the first place,\" he said.\n\nThe punk who had been threatened offered to serve as\ntheir dealer, and doled out the cards for their first\nmatch. They exchanged cards once, then Jack opted to\ncall — a challenge that the unflappable young woman\naccepted.",
+    "\nJack laid down a set of pairs, while his opponent only\nhad one match. It was Jack's win.\n\n\"Heh! Tough luck, little lady,\" he said as he picked up\nhis full glass, draining it of the amber liquid in one\ngo.\n\nThe second round started, with each player only trading\nout a few cards once. Jack let out a loud yawn,\npresumably to signal another easy victory. This time, it\nwas the young woman's turn to call, with Jack in ready\nagreement.\n",
+    "Both parties each had two pairs, but... This time, the\nyoung woman had the stronger cards, making her the\nwinner. Jack froze, his glass hovering above the table\nfrom his idle fiddling.\n\n\"...What?!\" he exclaimed, glancing over at the dubious\ndealer, who refused to meet his eye.\n\n\"Something wrong?\" asked the young woman, without\nso much as a blink. Her poker face was so smooth, she\nmay well have been wearing a mask.\n\n\"Er, no. Nothing at all,\" muttered Jack. He thought to\nhimself, \"Trying to pull a fast one on me, eh? Well, this",
+    "just got interesting.\"\n\nJack's expression shifted, as he gave a slight cough,\nsetting his glass back down on the table. Once it was\nfirmly settled, he coughed again.\n\nThe punk took the signal, picking up the scattered\ncards, and the associated subtext: no funny business\nnext time.\n\nThe third round started in the same way as the first\ntwo. Jack called, and the young woman followed suit.\nHe fanned out his hand on the table — a full house.\n",
+    "\"Haha!\" he crowed, as snickers rose from the onlookers.\n\"How d'you like them apples?\"\n\nJack's opponent coolly revealed her hand. The tidy set\nof four sevens beat Jack's own, earning her yet another\nwin and silencing the jeers."
+   ],
+   "where": [
+    "Shop: Bell Station",
+    "Given by an NPC"
+   ]
   },
   {
    "id": 375,
    "name": "Gambler Jack - Vol. 4",
    "description": "Volume 4 of a popular novel published in the Kingdom of Liberl.",
    "series": "Gambler Jack",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": "4th Hand: The Daughter",
+   "pages": [
+    "The young woman seemed to have the upper hand. The\nsilence in the bar was so still, the distant hustle and\nbustle of the streets rippled through instead.\n\n\"Heh... Heh heh...\" Curbing his laughter, Jack directed\na question at his unflappable opponent. \"Where'd you\npick up that trick, li'l lady?\"\n\nShe declined to answer, picking up the fallen cards and\nshuffling them with practiced skill, dealing out new\nhands in quick succession.\n\n\"Go on,\" she said.\n",
+    "Jack turned his cards over to reveal a set of four\njacks, while the young woman produced four kings.\n\n\"Wh— But, that's...!\" stammered Jack, as he stared\ndisbelievingly at the array. His mind was racing,\npulling a long-forgotten quote to the forefront.\n\n\"A jack can never beat a king.\"\n\n\"King.\" That was once the name of Calvard's most\ncelebrated gambler, though his legacy had faded with\nhis death. The way the young woman shuffled the cards\nmirrored King's technique exactly. Jack recognized it\ninstantly, having been on the receiving end of his",
+    "teasing on multiple occasions.\n\n\"...Who the heck are you?\" he gasped. Finally, a\nquestion his opponent saw fit to answer.\n\n\"You might not know me,\" she said. \"But I know\neverything there is to know about you.\"\n\n\"Hello, Victory Jack. I'm Halle. You killed my father.”\n\n\"...You're King's daughter?!\"\n\nJack had never met her in person, but her doting dad\nhad told as many stories about his darling angel as",
+    "there were hours in a day.\n\n\"Well, now it all makes sense. I suppose you're here to\nget your revenge...\"\n\nThe air in the bar crackled with nervous tension.\n\n\"Go on, have at it,\" said Jack with a shrug. Not a soul\ncould have predicted this turn of events, or his\ntoo-casual acceptance.\n\n\"My heart's right here,\" Jack continued, tapping a\nfinger to his chest. \"You can't miss.\"\n",
+    "The young woman — Halle — wordlessly drew her orbal\ngun, directing the muzzle straight at that vital organ."
+   ],
+   "where": [
+    "Shop: Dept. Store - General Goods",
+    "Given by an NPC"
+   ]
   },
   {
    "id": 376,
    "name": "Gambler Jack - Vol. 5",
    "description": "Volume 5 of a popular novel published in the Kingdom of Liberl.",
    "series": "Gambler Jack",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": "5th Hand: The Challenge",
+   "pages": [
+    "Halle's finger hovered over the trigger. None of the\nonlookers had the courage to try and stop her, but that\ndidn't keep them from kicking up a fuss.\n\n\"Shuddup, you louts!\" snapped Jack. A stillness settled\nover the bar anew as he stared the young woman\ndown, his jaw clenched.\n\n\"...I want revenge, but...\" she paused. \"Not like this.\"\n\nWith that, Halle suddenly lowered her orbal gun. Jack\nstared, his bravado wiped away by the unexpected\nchange of heart.\n",
+    "\"...I spent the past three years honing my skills,\" she\ncontinued. \"All to prepare for this moment.\"\n\nHalle flung a plain business card at Jack. It had a\nmessage on it — a challenge.\n\n\"Since you love poker so much... I put together a\nfitting stage for our showdown. We'll settle things\nthere.\" Halle perched her hands on her hips. \"All the\nfrustration my father felt, the misery he suffered\nthrough... I'll make you experience it ten times over.\"\n\nHaving said her piece, Halle turned and strode out of\nthe bar just as determinedly as she'd entered it. Jack",
+    "sat in stunned silence, his mind not quite grasping the\nmeaning behind her words.\n\nEventually, he bent down to pick up the card that had\nfallen to the floor. It read: \"Docks. Tomorrow. 10PM.\"\n\n\"Of all the places to...\" Jack grimaced. The docks never\nmeant anything good. He clenched his hand, almost\ncrushing the card he held, when his eyes caught a tiny\nsignature written on the other side.\n\n\"Enrique.\"\n\nA name that Jack knew all too well. He sighed.",
+    "\"...What the hell's going on?\""
+   ],
+   "where": [
+    "Shop: Dept. Store - General Goods",
+    "Given by an NPC"
+   ]
   },
   {
    "id": 377,
    "name": "Gambler Jack - Vol. 6",
    "description": "Volume 6 of a popular novel published in the Kingdom of Liberl.",
    "series": "Gambler Jack",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": "6th Hand: The King",
+   "pages": [
+    "The next evening, Jack made his way down to the dock,\njust as Halle's card had instructed. Rather\nuncharacteristically, he was completely sober.\n\nHe felt a sharp gaze on the back of his neck. He was\nbeing followed, but didn't need to check to know who it\nwas. One of Enrique's lackeys.\n\n\"Don't you worry,\" Jack said loudly to the darkness. \"I'm\nnot planning on making a run for it, or anything.\" The\nshadows declined to comment.\n\n\"...Well, you're no fun,\" Jack scoffed.\n",
+    "He turned his attention back to the lonely alleyway that\nstretched out in front of him. The moon was dark, his\npath illuminated only by the soft glow of the\nstreetlights that lined the road.\n\nAs he walked, his mind wandered back to his last big\nmatch against King...\n\nIt was King's legendary skills that had earned him that\nname. He was both Jack's mentor and his greatest rival.\n\nSeven years earlier, Jack and King had faced off in the\npoker match of the century, and Jack had come out on\ntop. Their rivalry was exploited by those fighting for",
+    "power in Calvard's seedy underbelly, and King's loss\nhad cost him his life. While he might not have pulled\nthe trigger, Jack had effectively loaded the gun. His\ninvolvement in King's death was undeniable.\n\nAfter roughly an hour's walk from the bar, the port\nstarted to come into view, the shadow of a large boat\nquietly bobbing on the dark waves.\n\n...The exact same ship that Jack and King had boarded\nback on that fateful day.\n\nThe black hull was barely visible in the darkness. Jack\nhad to strain his eyes to make it out. As he approached",
+    "the gangway, a smaller figure stepped out of the\nshadows — Halle.\n\n\"Welcome, Victory Jack,\" she said. \"I never thought\nyou'd come here of your own accord. It's nice to know\nthat you're not a complete coward.\"\n\nJack, who always had a quick retort ready, was almost\neerily silent. The evening had changed him.\n\nWith a glance at Halle, Jack boarded the ship in a few\nbold strides. The dim light from the porthole washed\nover his face, glinting off his blue eyes.\n",
+    "The soft lapping of the waves was pierced by the sound\nof a shrill steam whistle, as the shadowy boat pulled\naway from the pier."
+   ],
+   "where": [
+    "Shop: Rinon's General Goods",
+    "Given by an NPC"
+   ]
   },
   {
    "id": 378,
    "name": "Gambler Jack - Vol. 7",
    "description": "Volume 7 of a popular novel published in the Kingdom of Liberl.",
    "series": "Gambler Jack",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": "7th Hand: Banquet of Darkness",
+   "pages": [
+    "The ship cut silently through the waves, gliding across\nthe darkness. On one side of the hull was the endless\nsilence of the outside world. But, on the inside...a\nglimmering scene, bubbling with noise.\n\nFurnishings from all over the globe decorated the\ninterior, while a group of talented musicians played a\nvibrant tune. The full scope of human desires was lit by\nthe glow of an opulent, imported chandelier.\n\nAt the center of the boat was an equally elegant hall,\nwhere guests chatted idly as the dinner service wound\ndown.\n",
+    "While everyone present had the air of a gentleman, they\nwere all masters of manipulation who controlled\nCalvard's underworld. This was a party where murder\nwas discussed between drinks, as food and gambling\nfilled out the rest of the entertainment. Nor had the\nguests themselves changed much in those seven years.\n\nThe seat of honor was placed at the very back of the\nhall, as though to keep the occupant out of sight. A\ngaggle of men had gathered around it, just like before.\nThey were the bodyguards of the elderly man sat in the\nchair — the banquet's benefactor, Elder Shamrock.\n\nThe long, white beard that trailed down to his navel was",
+    "a point of pride and symbol of his authority. Though he\nhad stepped down from his leadership role years ago,\nhe still advised countless organizations. Even now,\nhis power had not waned. Truly, he was a monster of\nthe underworld.\n\nOnce a year — and only once — Elder Shamrock hosted\nthis party on the water, giving the region's influential\nfigures a place to exchange information in style.\n\nAmong the assembled guests, there was a pair whose\naura was anything but friendly: Enrique and Wong.\n\nEnrique had arranged the match between Jack and King",
+    "seven years earlier, and now the one between Jack and\nHalle. Originally an orbment and arms merchant, he first\nset up shop in the Eastern Quarter and quickly grew\nhis business to include drug smuggling and other equally\nunsavory pursuits. His influence quickly expanded,\ncementing his position as an up-and-coming crime lord.\n\nWong, on the other hand, had been born and raised in\nthe Eastern Quarter, and had long since turned the area\ninto his citadel, rallying all the local thugs, punks,\nand gangsters under his banner.\n\nNeedless to say, the entire Eastern Quarter had been\nlocked in a battle between the newcomers and old",
+    "guard ever since. Neither side was willing to make\nconcessions, answering blood with blood.\n\nThen, Enrique offered a solution: to settle everything\nwith one high-stakes wager. Two of the best gamblers\nwould play as their proxies, winner takes all. Cheating\nwould be permitted — provided that no one got caught.\n\nThat way, they might both be spared some of the\nneedless bloodshed their feud had caused.\n\nWong had been against the proposal, at first. Even\nthough he would also benefit from a truce (of sorts), he\nwas a man set in his ways, who abided by the old　",
+    "traditions. Leaping at such a novel solution wasn't his\nstyle.\n\nSo, Enrique took the plan to Elder Shamrock, who\nwholeheartedly approved. Since the older gentleman\nwas one of Wong's personal advisors, Wong could\nhardly ignore such a ringing endorsement.\n\nAnd now, history was about to repeat itself."
+   ],
+   "where": [
+    "Shop: Grocery Minuet",
+    "Given by an NPC"
+   ]
   },
   {
    "id": 379,
    "name": "Gambler Jack - Vol. 8",
    "description": "Volume 8 of a popular novel published in the Kingdom of Liberl.",
    "series": "Gambler Jack",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": "8th Hand: Halle",
+   "pages": [
+    "The clock's hands settled on eleven. Jack and Halle's\npoker game was set to begin at midnight. Halle waited\npatiently in Enrique's room. \"Your father died of\nillness seven years ago.\" That was what her mother had\nalways told her. But three years earlier, Halle had\nlearned the truth. Her father had actually died because\nof one certain match. Having spent most of her\nchildhood with her mother, she had few memories of\nhim. And because of that, the ones she did have were\nall the more precious.\n\nWhat she remembered most vividly were the gambling\nhalls. He had not taken her there often, but whenever\nhe did, she watched enraptured as he handled the cards",
+    "with the elegant ease of a magician, silencing even the\nmost well-dressed men at the table. To her, he had been\neverything she admired. Her last memory of him was at\nhis bedside, when he had held her hand and told her to\nbe brave and not to worry. Maybe that's why she could\nnever accept what her mother had said about his death.\n\nThe man she remembered had been full of life. It made\nno sense that he would suddenly fall ill and die so soon\nafterward. One day, when her mother sent her shopping\nto the city, struck by a whim, she wandered into a\nback-alley gambling den. The moment she overheard a\ngroup of thugs talking, she understood the truth about\nher father's death. Among those who frequented the",
+    "den, the match from seven years ago was the stuff of\nlegends. And when she finally learned the truth, she\nfelt only one emotion.\n\nThe desire for revenge against Jack. Vowing to hone\nher skills until they matched her father's, she began\nfrequenting gambling dens in pursuit of that goal.\nEnrique heard about her through the grapevine and\ndecided to approach her. Seven years earlier, he had\nwagered on Jack's victory, and in doing so, defeated\nWong. Now he saw new potential in Halle, King's\ndaughter, as the one person who might be able to\ndefeat Jack. And so, he proposed recreating the match.\nFor Halle, it was exactly what she had been hoping for.",
+    "Having cut contact with her mother, she placed herself\nunder Enrique's wing. Abandoning all else, she devoted\nherself to relentlessly honing her rare, innate talent.\nIn just three short years, she managed to reach the\nsame level as her father. As she sat on the sofa waiting\nfor the match to begin, she lowered her gaze and let out\na sigh, as if the past three years had just flashed\nthrough her mind. \"No need to push yourself,\" said\nEnrique gently.\n",
+    "\"...It's fine. Nothing I can't handle.\" For a brief,\nfleeting moment, a shadow passed across her face, but\nit vanished as quickly as it came, leaving behind her\nusual unreadable expression.",
+    "\"Right now, all I'm looking forward to is seeing Jack's\nmiserable face as he loses...\"\n\nEnrique chuckled to himself, convinced of\nHalle's coming victory, a smirk making his ugly face\nlook even more twisted."
+   ],
+   "where": [
+    "Shop: Dalmore Company",
+    "Given by an NPC"
+   ]
   },
   {
    "id": 380,
    "name": "Gambler Jack - Vol. 9",
    "description": "Volume 9 of a popular novel published in the Kingdom of Liberl.",
    "series": "Gambler Jack",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": "9th Hand: Memories of the Past",
+   "pages": [
+    "While Halle waited in Enrique's room, Jack sat at the\nbar in the main hall. From there, he had a clear view of\nthe stage where the match would take place. The drink\nhe had ordered sat untouched as he simply stared at\nthe table. The same room. The same faces. The longer\nhe stared, the more vividly the events of seven years\nago came back to him. It felt as though it had all\nhappened only yesterday. \"Care for a drink? My treat.\"\nA voice called out from behind him. Without turning,\nJack silently shook his head.",
+    "He didn't need to look back to know who it was\n— Wong. Seven years ago, Wong had bet on King. And it\nwas Wong himself who had delivered King's fatal\npunishment. \"I'm looking forward to seeing the skills\nof the jack who surpassed the king,\" said Wong, before\nturning and walking away. \"The jack who surpassed the\nking, huh...” Jack's lip curled into a faint smirk.",
+    "The minute hand lurched forward once more. 11:50.\nJust ten minutes until the match. The hall began to fill\nwith spectators. Everyone was eager for tonight's\nshowdown, and many had placed bets on the winner.\nCompared with Enrique and Wong's stakes, however,\nthose amounts were hardly worth calling a gamble.\nHalle entered the hall alongside Enrique. She walked\nstraight to her seat and sat down silently, her eyes\nfixed forward.",
+    "Halle remained entirely unfazed by the crowd. Once she\nwas seated, Jack slowly rose from his chair. Unlike\nHalle, he was famous in the gambling circles, and the\ncrowd called out to him enthusiastically. For a moment,\nhe was reminded of himself seven years earlier — swept\nup in cheers like these. He sat down opposite Halle at\nthe card table in the center of the hall. Though they\nwere facing each other, their eyes never once met.",
+    "Time passed in silence. A brief moment after the two\nplayers had taken their seats, a man dressed in black\nstepped up beside the table. Just as seven years ago, he\nhad only one role — to deal the cards. He was a dealer\nappointed by Elder Shamrock. The man flipped a switch\nbeneath the table, and with a low rumble, it sank\nslightly, allowing the audience a better view of the\nstage. Wong and his men stood behind Jack while\nEnrique and his group were at the opposite side.\nAll eyes were fixed on the players' hands.",
+    "Needless to say, watching over it all from behind\neveryone was Elder Shamrock. Unable to contain his\nexcitement for the long-awaited showdown, Enrique\nshouted, his voice ringing out through the hall, \"Listen\nup! Tonight's match is for revenge!\""
+   ],
+   "where": [
+    "Shop: Dalmore Company",
+    "Given by an NPC"
+   ]
   },
   {
    "id": 381,
    "name": "Gambler Jack - Vol. 10",
    "description": "Volume 10 of a popular novel published in the Kingdom of Liberl.",
    "series": "Gambler Jack",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": "10th Hand: The Match Begins",
+   "pages": [
+    "The two players faced each other across the small card\ntable, their chips stacked high. When either player's\npile ran dry, the match would be over. The clock struck\nmidnight, and Jack and Halle's high-stakes match began\nin silence. The game seesawed back and forth. When\nJack won one round, Halle took the next. When Halle\nwon, Jack answered in kind. Neither side gave an inch.",
+    "Wong and his men couldn't hide their surprise. Those \nwho had bet on Jack began yelling from the sidelines.\nThroughout the match, Halle constantly fired comments\nat Jack. Throwing off your opponent's rhythm through\nconversation was a common tactic, but Halle's\npersistence felt unnatural, almost obsessive. Even so,\nJack never once responded. And then, thirty minutes\ninto the match, Jack suddenly broke his silence.",
+    "\"There was once a man...\" His voice was barely audible,\nbut he continued in hushed tones. \"A man who admired\nsomeone very much. He wanted so badly to become\nlike him. He sought to surpass him, and in doing so, he\ngrew closer to him.\" The players revealed their cards.\nJack with one pair, Halle with two. Chips moved from\nJack's stack to Halle's.\n\n\"Heh, what's wrong, Jack? This part of your strategy?\"",
+    "Ignoring Halle's occasional snide comment, Jack\ncontinued. \"The man copied the techniques of the one\nhe admired, and honed his own skills. In time, he grew\nso good, people nicknamed him 'Victory.' One day,\nsomeone took notice of that reputation. They sought\nto pit the two greatest gamblers against each other.\nThe spectacle that followed would be like no other.\"",
+    "Enrique's ears pricked up. There was something in\nJack's story that had caught his attention.\n\n\"The man accepted the offer without a second thought. \nHe was overjoyed at the once-in-a-lifetime chance to\nplay against the person he so admired... At that time, he\nwas blind to all else. He never once thought about what\nlosing would mean.\"",
+    "\"...\" Without realizing it, Halle began listening\nintently. So did everyone else.\n\nThe entire hall had fallen silent, hanging on every word\nof Jack's hushed voice. The players revealed their cards\nonce more. Jack had no pair. Halle, a full house. More\nchips moved from Jack's stack to Halle's."
+   ],
+   "where": [
+    "Shop: Dalmore Company",
+    "Given by an NPC"
+   ]
   },
   {
    "id": 382,
    "name": "Gambler Jack - Vol. 11",
    "description": "Volume 11 of a popular novel published in the Kingdom of Liberl.",
    "series": "Gambler Jack",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": "11th Hand: The Finale",
+   "pages": [
+    "\"Jack, all you've done is talk. You're not trying very\nhard to win, are you? Well, I've had enough. Let's end\nthis game.\" Halle's words shattered the silence of the\ncrowd, sending a ripple of excitement through the hall.\n\nConfident in her hand, Halle slid all her chips forward.\nIn terms of chip count, she already held a commanding\nlead. Jack did not have enough to call.\n\n",
+    "\"I see you don't have enough chips. In that case, how\nabout you stake your life to cover the difference?\"\nHalle drew her orbal gun from beneath her skirt and\nplaced it beside the table, along with a single bullet.\nThinking there was no way even Jack would accept \nsuch an absurd proposal, everyone gasped at his reply.\n\n\"...Fine. Makes no difference. I'm a goner if I lose\nanyway.\"",
+    "\"I take that offer.\" Jack's response sent the crowd into\na frenzy.\n\nEnrique was visibly delighted, while Wong remained\nsilent, watching closely. Neither player exchanged\ncards, and both of them placed their cards face down.\n\n\"So, what happened to the man in the end?\" Halle,\nconfident in her victory, urged Jack to finish up his\nstory.\n\n\"The man,\" Jack said slowly, \"never once prevailed\nagainst the one he admired.\"",
+    "At that moment, Halle's unshakable composure \nshattered. The mask she had worn broke completely. \nWhat surfaced in its place was raw fury — \nan expression even Enrique had never witnessed before.\n\n\"What the hell are you talking about?! You won, didn't\nyou?! On this very stage! And...and...you made a \nmockery of my father!\" Tears welled in Halle's eyes.",
+    "\n\"You've got it wrong! Your old man didn't lose. He\nwasn't shamed, and neither did he regret the outcome.\nYour father — King — chose to lose...to protect what\nmattered most to him! He'd never lost his pride!\"\n\nHearing Jack's words, Enrique panicked. He ordered his\nmen forward to silence Jack, but Wong prevented them\nfrom approaching.\n\nHolding Enrique back, Wong demanded that Jack \nexplain himself. A ripple of unease spread through \nthe crowd.\n",
+    "At a signal from Elder Shamrock, the black-clad dealer\nrevealed both players' hands at once. Jack had four\nkings. And Halle...four jacks.\n\nJack had pulled off a complete comeback. And yet the\nhall, though packed with spectators, remained deathly\nsilent.",
+    "\"See?\" Jack muttered, staring at his cards. \"A jack can\nnever beat a king.\"　"
+   ],
+   "where": [
+    "Given by an NPC"
+   ]
   },
   {
    "id": 383,
    "name": "Gambler Jack - Vol. 12",
    "description": "Volume 12 of a popular novel published in the Kingdom of Liberl.",
    "series": "Gambler Jack",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": "12th Hand: The Truth",
+   "pages": [
+    "The match ended with Jack's dramatic comeback \nvictory. Forgetting Jack's strange confession, Wong \nwas visibly relieved by the outcome. Enrique, on the \nother hand, had collapsed on the floor, clutching his \nhead. Halle simply stared blankly at the cards before \nher, unable to believe what she was seeing.\n\n\"Impossible... How...could this happen...? The four\nkings... That hand was supposed to be mine!\"\n\nAt those words, Enrique erupted into furious protest.\nJack had clearly cheated. The match was invalid. No,\nJack should be disqualified!\n",
+    "\"Enough of your whining, Don Enrique. If Jack did cheat,\ncare to explain how he pulled it off?\" Wong's voice was\nfirm and unwavering as he put the question to him. \n“Cheating isn't a problem — as long as it isn't exposed.\"\n\nThat was one of the rules of the match. The incensed\nEnrique had to swallow his words.\n",
+    "Even so, Enrique started to desperately scrabble to pick\napart Jack's every move, searching for proof of\ncheating.\n\n\"...Give up,\" Jack said to him promptly. \"It was a trick\nKing used seven years ago. If I couldn't figure it out\nback then, there's no way you can, Enrique.\" Jack's\ngaze shifted to Halle.\n\n\"King used that technique to make sure I won, and to\nprotect you, Halle... A move truly worthy of a king.\"",
+    "Jack lowered his head and continued, \"For a long time, I\ncouldn't understand why King, despite having such a\npowerful move up his sleeve, deliberately threw our\nmatch. I hated him for it... For seven long years, I\ndrowned myself in booze in an attempt to forget.\"",
+    "\"But yesterday, when you sent me that invitation, it\nfinally dawned on me. The moment I saw Enrique's\nname...everything just clicked. Seven years ago, around\nthe time of that match... I remember hearing that King's\ndaughter, Halle, was bedridden with a mysterious\nillness.\"",
+    "\"What about it?!\" Halle snapped back at him. \"What has\nthat got to do with anything?!\"\n\nJack continued on, undeterred. \"Seven years ago, there\nwas a little rumor floating around about Enrique.\nSomething about him having obtained a special poison\nthrough certain connections... At least, that's what\npeople said...\" A ripple of unease spread through the\ncrowd, curiosity mounting. Enrique stood in silence,\nbiting his lip.",
+    "\"Halle's unexplained illness... The rumors about\nEnrique... And finally, King choosing to lose on\npurpose... Everything points to one simple truth.\"\n\nAt that very moment, Wong suddenly stood up, glaring \nat Enrique, his voice trembling with rage. \n\"You bastard! You poisoned this girl seven years ago...!\nAnd then...you blackmailed King, didn't you?!\""
+   ],
+   "where": [
+    "Given by an NPC"
+   ]
   },
   {
    "id": 384,
    "name": "Gambler Jack - Vol. 13",
    "description": "Volume 13 of a popular novel published in the Kingdom of Liberl.",
    "series": "Gambler Jack",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": "13th Hand: Logic",
+   "pages": [
+    "\"You bastard! You poisoned this girl seven years ago...!\nAnd then...you blackmailed King, didn't you?!\"\n\nWong's accusation struck Halle like a crushing blow.\nGasps of shock could be heard rippling through the\ncrowd. Enrique frantically tried to defend himself. He\nattempted to steady his voice, but he lacked the\ncomposure to conceal his panic. Under the suspicious\nstares of those around him, his excuses began to sound\nalmost laughable. Little by little, the crowd started to\nbelieve Jack.\n\nOf course, there was no concrete proof that Enrique\nhad actually poisoned Halle seven years earlier. But he",
+    "had no sound argument to refute the accusation.\n\nJack's story, on the other hand, made perfect sense. In\nthe underworld, betrayal was a constant risk.\nIronically, because of that, its members placed a great\nvalue on logic — the ethical consistency behind one's\nactions. By that code, evidence meant nothing. \nEnrique's punishment was already all but certain. \nComing to that realization at last, he fell silent.",
+    "Halle stood frozen. Too many emotions had washed \nover her at once, leaving her unable to move.\n\n\"My father...didn't lose...\" The truth brought her\ncomfort, but at the same time, it filled her with a deep\nand aching sense of loss. Her father had chosen to die\nfor her sake. It was too great a sacrifice — too painful\na truth to bear. The fire of revenge that had driven her\nwas extinguished. It had smoldered, given off a thin\nwisp of smoke, crumbling into ashes.",
+    "\"Dad...you did that...for me...!\" Her feelings spilled\nin broken words, until something inside her finally gave\nway. Halle collapsed to the floor and began to sob\nuncontrollably.\n\nWong glanced at her, then turned to Jack. Clapping him\non the shoulder, he murmured quietly, \"Tonight turned\nout to be quite the show. If it's within my power, I'll\ngrant you whatever you wish.\"",
+    "Jack answered without hesitation. \n\"Then give me Halle.\"\n\nWong faltered. No matter how pitiful her situation,\nHalle was still in Enrique's clutches. Even if Enrique\nwere punished for what happened seven years ago,\nfreeing her wouldn't be simple.\n\n\"Grant Jack his wish. What possible objection could\nthere be?\" The voice came from behind them. The entire\nhall froze.",
+    "Everyone turned at once, their eyes falling on the\nbearded elder, Shamrock.\n\n\"Let him take the girl. You have no issue with that, do\nyou, Enrique?\" Enrique gave a weak nod. At long last,\nthe hall erupted into cheers of celebration.　"
+   ],
+   "where": [
+    "Given by an NPC"
+   ]
   },
   {
    "id": 385,
    "name": "Gambler Jack - Vol. 14",
    "description": "The last volume of a popular novel published in the Kingdom of Liberl.",
    "series": "Gambler Jack",
-   "chapter": 2
+   "chapter": 2,
+   "subtitle": "The Final Hand: Each One's Desire",
+   "pages": [
+    "At dawn, Jack and Halle returned to the harbor. They\nwatched as the massive ship where their contest had\ntaken place vanished into the morning mist like a fading\nillusion.\n\n\"What are you planning to do with me?\"\n\n\"Do with you? Nothing. You're free now. No one's going\nto use your life as leverage anymore. Do whatever you\nwant.\"\n\n\"...Hey, Jack. Tell me. Why...why did you go this far\nfor me?\"\n",
+    "\"King gave his life to protect you. And in doing so, he\nsaved mine, too. This life I've got now...was given to\nme by him. So, it's only right that I use it for what he\nwould've wanted.\"\n\n\"What my dad wanted...?\"\n\n\"Seven years ago... I think King regretted having set\nfoot into the underworld, because he'd put you in\ndanger, too.\"\n\n\"What King had wished for was for you, of all people, to\nnever get dragged into the underworld.\"\n",
+    "\"...\"\n\n\"Now that you understand, don't ever set foot in this\nworld again.\" With those words, Jack turned and walked\naway, leaving Halle behind.\n",
+    "In the Calvard Republic was a city built by immigrants\nfrom the East to resemble the homeland they had left\nbehind.\n\nAt the northern edge of that city stood a rundown bar.\nOne week had passed since the fated match. Jack was\nthere, as always, indulging in a midday drink. Although\nhe had finally settled things with his past, on the\nsurface, nothing had changed. Or perhaps something \nhad. He was drinking less now.\n\nGone were the days of drowning himself in \nalcohol. Now, he was content to enjoy a quiet drink.",
+    "The bar door swung open, and a new customer stepped\ninside.\n\n\"...Halle?\" Jack called out, startled. \"Hey, what do you\nthink you're doing here?! This is no place for you!\"\n\nHalle didn't even flinch. Instead, she broke into a wide\ngrin. \"Hey, Jack. Let's play a round. And let's make it\na good one.\"",
+    "\"...But, no stakes this time.\"\n\nEND"
+   ],
+   "where": [
+    "Given by an NPC"
+   ]
   },
   {
    "id": 320,
    "name": "Liberl News Issue 1",
    "description": "Special Report - Royal Capital Prepares for 60th Birthday Festival!",
    "series": "Liberl News",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "[Special Feature] The Queen's Birthday Festival\n\n◆ Celebrating a Milestone Birthday ◆\nThis year marks an incredible milestone for Her\nMajesty, Queen Alicia, as she celebrates her 60th\nbirthday! With under half a year left until the highly\nanticipated Birthday Festival, the excitement is\npalpable, promising to be a celebration like no other—\none that will outshine all previous years! \n\nThis year is particularly poignant, as it also\ncommemorates a decade since the Hundred Days War, a\ndevastating conflict that swept across our beloved\nkingdom. As we gather in joyful celebration, we must",
+    "　also reflect on the lessons learned and consider how\nwe can ensure such heartache is never repeated. The\nBirthday Festival is not just a time for festivities;\nit is a unique chance for our citizens to unite under\nHer Majesty's reign, to reflect on our past, and to dream\nof our bright future.\nLet the countdown to this great celebration begin!\n\n◆ Grancel Prepares: Merchants Compete for Spotlight ◆\nAs the Birthday Festival approaches, Grancel's main\nstreet is already buzzing with excitement and colorful\ndecorations. Meanwhile, merchants in the Capital are in\na race against time, laboring away on new products to\nattract potential customers.",
+    "　\"Every year is a competition,\" says Sorbet, owner of a\npopular ice cream shop in the East Block. Her creative\nnew menu remains a guarded secret, set to be unveiled\nthe day of the festival. \"With more shops opening every\nyear, it's great to see the festival getting livelier,\"\nshe adds, smiling cheerfully. Yet behind that jovial\nsmile, it's clear she's keeping a vigilant, watchful eye\non the workings of rival shops...\n\n[Society] Series of Robberies Reported Across Bose\nIn a troubling turn of events, a series of robberies has\noccurred over the past several days, concentrated in\nthe city of Bose.",
+    "The military has not released an official statement,\n\nbut eyewitness accounts suggest that the crimes have\nbeen orchestrated by a group, prompting heightened\nvigilance from the Royal Army's Border Division\nstationed at Haken Gate.\nBose residents express growing uneasiness and hope\nfor the swift arrest of those responsible.\n\n[Resort] A Charming Retreat for a Relaxing Getaway\nDiscover the allure of 'The Kingfisher Inn' at Valleria\nShore, a quaint destination that has become a favorite\namong trendsetting young women from the Capital.\nWith its picturesque views and tranquil atmosphere, it is\nthe perfect spot for a leisurely holiday spent fishing",
+    "and relaxing.\n\nRates start from a mere 1000 mira for two guests,\nbut early reservations are encouraged. Don't miss this\nopportunity to unwind in a charming lakeside getaway!"
+   ],
+   "where": []
   },
   {
    "id": 321,
    "name": "Liberl News Issue 2",
    "description": "Accident or Incident? Complete Coverage of the Missing Airliner!",
    "series": "Liberl News",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "[Breaking News] Airliner 'Linde' Vanishes!\n\n◆  Whereabouts Unknown – The Search Continues ◆\nThe airliner 'Linde', which was en route to Rolent,\nmysteriously disappeared from the radar over East Bose\nairspace yesterday afternoon. Despite extensive search\nefforts by the Royal Army, the aircraft's location\nremains unknown as of this morning. The ongoing\nsearch for the airliner has become a top priority.\n\n◆ All Airliner Flights Suspended ◆ \nTo facilitate the ongoing search operation, the Royal\nArmy has declared East Bose a no-fly zone, resulting in\nthe suspension of all airliner flights in the region.",
+    "　Travelers are advised to stay updated on flight\ninformation as the situation evolves.\n\n◆ 17 People Aboard – Families Anxious for News ◆\nThe Liberl Orbalship Company has confirmed that there\nwere 17 passengers and crew members aboard the\nairliner at the time of its disappearance. Families of\nthose on board are growing increasingly anxious\nfor updates regarding their loved ones.\n\n◆ Expert Opinion: Accident or Incident? ◆\nIn light of the situation, we sought the insights of\nFactory Chief Murdock of the Central Factory. He noted,\n\"Orbal engine technology is reliable, and it is highly",
+    "　unlikely that a malfunction would directly lead to a\ncrash. I believe the probability of an accident is low.\"\n\n◆ Conflicting Information Fuels Speculation ◆\nNumerous theories have emerged surrounding the\ndisappearance of the 'Linde.' Speculations have ranged\nfrom conspiracies involving factions within the Imperial\nArmy to shadowy mercenaries known as Jaegers\nfrom various nations. Other theories include potential\nkidnappings for ransom and even rumors of dragon\nattacks. However, all claims remain unverified.\nThe Royal Army's strict control over information has\ncontributed to public anxiety and calls for clear and\ntransparent communication from authorities.",
+    "[Society] Septium Stolen! Robbery in Rolent\nA valuable septium crystal stored at the Mayor of\nRolent's residence was stolen by an unidentified\nperpetrator. Thanks to the swift action of the Bracer\nGuild, the stolen crystal was successfully recovered,\nbut the culprit managed to evade capture during the\npursuit. Fortunately, neither the mayor nor his family\nwere harmed in the incident.\n\n\"It's unfortunate that the culprit escaped, but our\nbracers did everything they could,\" commented a\nrepresentative from the local guild branch.　",
+    "[Culture] Exploring Historical Ruins: Jade Tower\n\nApproximately 100 selge along a mountain path from\nthe city of Rolent lies the enchanting Esmelas Tower, a\nshimmering blue-green structure amid the peaceful\nlandscape. One of the Tetracyclic Towers dispersed\nthroughout the kingdom, this historic monument is\nbelieved to have been built around the time of the\nkingdom's founding. Its original purpose, however,\nremains a mystery.\n\nScholars and researchers anticipate\nfurther studies utilizing recent orbal technology to\nuncover more about this captivating ancient ruin.　"
+   ],
+   "where": []
   },
   {
    "id": 322,
    "name": "Liberl News Issue 3",
    "description": "Sky Pirates 'Capua Family' Demand Ransom!",
    "series": "Liberl News",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "[Breaking News] Update on the Missing 'Linde'!\n\n◆ Ransom Demand Received! ◆\nSources within the Royal Army have confirmed that the\nLiberl Orbalship Company, along with the Liberl royal\nfamily, have both received a ransom note from the\nhijackers.\n\nThe note, received yesterday, identifies the\nperpetrators as the notorious Capua Family. They have\nmade a staggering demand for tens of millions of mira\nin exchange for the lives of the passengers on board.",
+    "◆ Who Are the Sky Pirates? ◆\nThe Capua Family, an elusive group of sky pirates,\ncontinues to wreak havoc in the skies between the\nErebonian Empire and the Bose region. Although details\nremain murky regarding their operations, estimates\nindicate that this small yet formidable organization is\ncomposed of around 20 members. \n\n◆ Future Investigation Hinges on Cooperation ◆\nAs the situation intensifies, investigations are now\npivoting toward the urgent rescue of hostages.\nOfficials warn that the situation will become even\nmore difficult, necessitating a unified front between\nthe Royal Army and Bracer Guild. A representative of",
+    "the guild voiced skepticism regarding the potential for\n\ncollaboration, remarking, \"Relations aren't terrible,\nbut they're certainly not as good as they could be...\" \n\nIn a call for unity, Mayor Maybelle of Bose expressed\nher concern: \"This is no time for jurisdictional\n\ndisputes. Both sides need to act like adults,\" she\nstated.\n\nThe young mayor, only 21 years of age, carries\na weighty responsibility as the community looks to her\nfor strong leadership.",
+    "[Technology] State-of-the-Art Airship 'Arseille' Finally\nTakes Flight!\nThe highly anticipated high-speed cruiser 'Arseille',\nbuilt at the Zeiss Central Factory and measuring an\nimpressive 42 arge in length, has completed its\noutfitting and has been officially delivered to the\nRoyal Guard. A test flight is scheduled to occur\nshortly; however, due to delays in the development of\nits main orbal engine, initial testing will be limited\nto basic performance evaluations.",
+    "[Culture] Book Review: 'The Hundred Days War: A True\nAccount'\nThis year marks a decade since the end of the Hundred\nDays War, an event that remains fresh in the memories\nof many citizens. As we reflect on this turbulent\nchapter, the newly released book, 'The Hundred Days\nWar: A True Account', emerges as a vital resource for\nobjective historical data while illuminating hidden\ntruths surrounding the conflict.\n\nFor those navigating the memories of this significant\nperiod, it is a timely and poignant work.",
+    "[Resort] Special Getaway: Discover the Maple Leaf Inn\nTucked away in the picturesque Elmo Village, located in\nsouthern Zeiss near the Calvard border, the Maple Leaf\nInn stands out as a premier hot spring retreat. With its\nserene Eastern-infused ambiance and an abundance of\nnatural hot springs, the inn attracts guests from far\nand wide. The Eastern cuisine, known for its beauty-\nenhancing benefits, is exquisite. The main attraction is\nthe open-air bath. While you may feel shy at first, the\nunique sense of freedom in bathing beneath the starry\nnight sky is addictive!\n\nBe sure to secure your towel and embrace the ambiance\nof this hidden gem!"
+   ],
+   "where": []
   },
   {
    "id": 323,
    "name": "Liberl News Issue 4",
    "description": "Our Reporter Joins the Raid Operation!",
    "series": "Liberl News",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "[SPECIAL FEATURE] SKY PIRATES ARRESTED!\n'Linde' Incident Resolved!\n\n◆ All Hostages Safely Rescued ◆\nThe Royal Army's Intelligence Division has successfully\napprehended the notorious Capua sky pirates hiding in\nthe mountainous Bose region. All hostages held captive\nat the hideout have been rescued unharmed.\n\n◆ 'Linde' Found in Abandoned Ravennue Mine ◆\nThe airship 'Linde', which vanished weeks ago, was\ndiscovered abandoned in a desolate mine north of\nRavennue Village. Although the ship showed no signs\nof the kidnapped passengers, this crucial finding",
+    "　accelerated the investigation, leading to the pirates'\nrecent capture and the hostages' safe return.\n\n◆ Newly Established Intelligence Division Proves Its\nWorth ◆\nLed by the young and ambitious Colonel Richard, the\ninformation gathering and analysis abilities of the new\nIntelligence Division of the Royal Army played a vital\nrole in locating the sky pirates' hideout.\nMeanwhile, General Morgan's Border Division tracked\nthe criminals' movements, showcasing an effective\ncollaboration between junior and senior officers in\nthe operation's successful conclusion.",
+    "◆ We Were on the Scene at the Moment of Arrest! ◆\nAs the army intervened, soldiers shouted, \"Royal Army!\nHands up!\" to the stunned pirates attempting to flee by\nairship. Despite their resistance, the bandits were\nquickly subdued and apprehended, bringing the 'Linde'\nincident to a dramatic, satisfying close.\nPerhaps in shock, the pirate leader Don (32) had a\nblank expression until the very end.\n\n◆ Bracers Also Contributed to the Operation ◆\nWhile the Intelligence Division's skills were vital to the\noperation's success, we cannot overlook the efforts of\nbracers behind the scenes.\nSeveral hours before the army launched its operation,",
+    "　a small group of bracers used discreet, resourceful\nmethods to infiltrate the sky pirates' hideout. Inside,\nthey engaged the pirates in fierce combat, paving the\nway for the Royal Army to strike. This incredible, if\nunexpected, alliance between the guild and the army\ncouldn't have happened at a more crucial time!\n\n◆ Suspects Transferred to Leiston Fortress ◆\nKey suspect Don and other pirate leaders have been\ntransported to Leiston Fortress for interrogation.\nThe military seized their small Imperial-made airship,\nnamed 'Bobcat', as evidence.",
+    "◆ Families Relieved as Hostages Return Safely ◆ \nIn the wake of the successful operation, families of\nrescued passengers expressed immense relief. Mayor\nMaybelle of Bose stated, \"This is the best possible \noutcome. We extend our deepest gratitude to everyone \ninvolved.\"\n\nFrom General Morgan, who oversaw nightly command\noperations, to all our heroes who worked tirelessly\nbehind the scenes, we at Liberl News salute you!",
+    "[Society] Duke Dunan Visits Ruan Region\nDuke Dunan, nephew of Her Majesty the Queen, is set\nto embark on a personal visit to Ruan.\nSpecific details regarding his trip destinations have\nnot been made public.\n\n[Society] Brazen Imperial Dines and Dashes\nA luxury restaurant, 'Anterose', located in the\nnorthern district of Bose, recently became the target\nof an attempted dine-and-dash. A traveler from the\nEmpire who proclaimed himself a \"humble musician\"\nwas apprehended at the scene.\nWhile it is highly unusual for someone to be imprisoned\nover dining and dashing, military officials explained",
+    "the decision was made due to the substantial financial\nloss and apparently premeditated nature of the crime."
+   ],
+   "where": []
   },
   {
    "id": 324,
    "name": "Liberl News Issue 5",
    "description": "Exclusive Interview with the Royal Army's Rising Star!",
    "series": "Liberl News",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "[Special Feature] Interview with Colonel Richard!\n\n◆ The Truth Behind the Royal Army's Rising Star ◆\nIf the Linde incident shook our entire kingdom to its\ncore, it was the Intelligence Division that brought us\nback to peace and order.\nAt the request of our readers, Liberl News has secured\nan exclusive interview with Colonel Richard, the\nfounder of the Intelligence Division. We extend our\nheartfelt gratitude to the Colonel for taking the\ntime to speak with us despite his demanding\nresponsibilities.\nColonel Alan Richard\nBorn in 1168 (34), unmarried.",
+    "　Colonel Richard is a distinguished graduate of the\nmilitary academy, currently serving as Colonel and\nCommander of the Royal Army Intelligence Division.\n\n◆ Establishment of Intelligence Division: 'Inevitable\nfor the Times' ◆\nLiberl News: First of all, thank you for all you did\nduring the Linde incident.\n\nColonel Richard (hereafter, Colonel): All we officers\ndid was sit behind a desk. The true credit belongs to\nour soldiers who carried out the operation.\n\nLiberl News: What commendable humility! Let's move\non to our first question. What was your role in the",
+    "　Hundred Days War?\n\nColonel: I was involved in everything from strategic\nplanning and frontline combat to communications and\nlogistics.\n\nLiberl News: Did those wartime experiences influence \nthe creation of the Intelligence Division?\n\nColonel Richard: No. I feel the Division's creation was\nmerely an inevitability for our times. With rapid\nadvancement of orbal technology, events today unfold\nmore rapidly than ever before. Our military must adapt\nto meet those changes.",
+    "◆ The Royal Army Requires a 'Transformation' ◆\nLiberl News: How do you envision the future of the\nRoyal Army?\n\nColonel: It's not really my place as an officer to\ncomment, but my personal opinion is that the Royal\nArmy must evolve into a stronger organization.\n\nLiberl News: So, an expansion of the military?\n\nColonel: No, not exactly. It's not about increasing our\nnumbers, per se, but rather achieving a qualitative\ntransformation. A total shift in organization, equipment,\nvirtually every aspect.",
+    "Liberl News: I'm afraid that's all the time we have for\ntoday. Thank you, Colonel.\n\n◆ Reporter's Thoughts ◆\nI found Colonel Richard to be frank and approachable,\na far cry from the archetypal \"elite\" officer. His swift\nestablishment of the Intelligence Division demonstrates\nthe rare combination of raw intelligence with political\nsavvy. A rising star in the Royal Army, his future\nendeavors will undoubtedly captivate the public.\n\n[Culture] Jenis Royal Academy Festival Approaches!\nThe much-anticipated annual school festival at Jenis\nRoyal Academy is on the horizon! The event promises",
+    "exhibitions, a diverse array of culinary delights, and\nthe cherished student theater performance.\nWe eagerly await the students' passionate showcase!\n\n[Culture] Exploring Ancient Ruins: Air-Letten in the\nRuan Region\nDiscover breathtaking beauty at Air-Letten, where a\npowerful waterfall cascades from an aqueduct perched\non a cliff. The aqueduct, a medieval ruin, stirs\ncuriosity about how it was constructed in an era well\nbefore orbments. Today, visitors can enjoy the ruins,\nwhich house a checkpoint and accommodations for\ntravelers, making it an ideal spot to experience the\nromantic ancient history of Ruan.",
+    "[Breaking News]\nOrphanage Completely Destroyed by Fire\nIn a tragic event early yesterday morning, a fire broke\nout at Mercia Orphanage in the Ruan region, completely \ndestroying the facility.\n\nFortunately, neither the matron nor the children\nresiding there suffered injuries. The cause of the fire is\ncurrently under investigation by the local branch of the\nBracer Guild."
+   ],
+   "where": []
   },
   {
    "id": 325,
    "name": "Liberl News Issue 6",
    "description": "A Mayor's Shocking Crime! Our Investigation Uncovers the Motive!",
    "series": "Liberl News",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "[Breaking News] Ruan Mayor Arrested for Arson!\n\n◆ Unexpected Arrest ◆\nYesterday afternoon, Mayor Dalmore (48) of Ruan was\narrested by the Royal Guard of the Royal Army on\nmultiple charges, including conspiracy to commit arson.\nHis secretary, Gilbert (25), was also arrested under the\nsame charges. Both suspects have been transferred to\nLeiston Fortress for further investigation by the\nIntelligence Division.\n\n◆ Shocking Crimes Committed by a Sitting Mayor ◆\nMayor Dalmore stands accused of orchestrating an\narson attack on the Mercia Orphanage, coupled with",
+    "　the assault and robbery of the orphanage's matron.\nWhile the identities of the actual arsonists remain\nunknown, Secretary Gilbert was arrested at the scene of\nthe conspiracy, and it appears to be a clear-cut case.\n\n◆Dramatic Daytime Capture:\nNew Cruiser 'Arseille' Joins the Pursuit◆\nDuring an interrogation by bracers, Mayor Dalmore\nsuddenly attempted to flee down the Roubine River\naboard his private yacht. In a rapid response, the newly\ncommissioned cruiser, the Arseille, cut off the mayor's\nescape route, leading to his capture. While Dalmore\nappeared disoriented initially, it appears he has\nsince regained his composure.",
+    "　◆ Why Target an Orphanage? ◆\nA closer examination of Dalmore's past reveals a\ntroubling motive. Coming from a former noble family\nand recognized for his reliable governance, the mayor\nallegedly turned to crime due to overwhelming debts.\n\nOur investigation revealed that Dalmore had been\ninvolved in speculative market trading and suffered\nsignificant financial losses from a failed investment\nin the Republic a year prior. Faced with dire fiscal\nchallenges, he misappropriated city funds and\nhastened plans for a resort area, hoping to quickly\nrecoup his money through land sales. Mercia\nOrphanage, however, refused to sell their land,",
+    "thwarting his plans. Driven into a corner, Dalmore\nresorted to the heinous act of arson and descended into\na string of violent crimes.\n\n[Society] Municipal Government in Turmoil: Swift\nElection Awaited!\nIn the wake of Mayor Dalmore's arrest,\nconfusion has gripped the municipal government\nof Ruan.\nAccording to the Royal Charter, which was\nestablished alongside the abolition of the aristocracy,\na prompt election must follow such an event.\n\nCitizens are eagerly anticipating a swift and fair",
+    "election to restore stability to the municipality.\n\n[Technology] World's Most Advanced Orbal Calculator:\nCapel\nAdvancements in orbment technology continue to\nrevolutionize mechanical calculations across various\nfields, including airship navigation systems.\nAt the forefront of this technology is Capel, located inthe Zeiss Central Factory. This revolutionary calculatorcan instantly access a wealth of information equivalentto several encyclopedias.Capel's developer, Professor Russell, is activelyresearching new applications for this groundbreakingtechnology."
+   ],
+   "where": []
   },
   {
    "id": 326,
    "name": "Liberl News Issue 7",
    "description": "Daylight Terror Attack! Where Did the Soldiers in Blue Uniforms Go?",
    "series": "Liberl News",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "[Breaking News] Kingdom Shaken!\n\nTerrorist Attack at Zeiss Central Factory\n◆ Daytime Terror Incident ◆\nAccording to an announcement by the Royal Army\nIntelligence Division, a terrorist attack took place\nyesterday at the Zeiss Central Factory. Although\nspecifics remain unknown, smoke grenades used by the\nperpetrators temporarily caused panic at the scene.\n\nEyewitness accounts from the scene reported seeingsoldiers in distinctive \"blue military uniforms\" leaving\nthe vicinity shortly after the incident.\nIn response to this alarming breach, the Royal Army has\nestablished checkpoints throughout the Zeiss region",
+    "and is actively pursuing these unknown soldiers.\nThe Royal Army is currently investigating a potential\nlink between this incident and the previous terrorist\nattack.\n\n◆ Deepening Suspicions Surround the Blue Military\nUniforms ◆\nEyewitnesses have quickly noted the resemblance of\nthe blue military uniforms to those worn by the Royal\nGuard. The Intelligence Division has not yet officially\ncommented, but if this information is confirmed, it\ncould escalate into a major incident that shakes the\nvery foundations of the Royal Army.\nWe will keep readers informed as we find out more...",
+    "　◆ Possible Connection to a Mysterious Phenomenon\nTwo Days Before! ◆\nTwo nights before the incident, a mysterious\nphenomenon occurred in Zeiss, causing all orbments\nin the area to temporarily cease functioning.\n\n◆ Possible Motives Behind the Terrorist Incident ◆\nThe motives behind this terrorist incident remain\nunclear. Below, we explore several possible scenarios\nbehind the attack.\n\n▼ Hypothesis 1: Imperial Conspiracy\nThis theory suggests that factions within the Imperial\nArmy may have orchestrated the attack to seize",
+    "advanced technology in the Central Factory. It is\nbelieved they may have enlisted mercenary groups, like\nthe Jaegers, to carry out this sinister plot.\n\n▼Hypothesis 2: Royal Army Internal Rebellion\nAnother theory suggests that a faction within the Royal\nArmy has staged a rebellion, aiming to occupy the\nCentral Factory and destabilize the kingdom.\nHowever, the lack of other signs of unrest has led many\nto question the credibility of this hypothesis.\n\n▼Hypothesis 3: Ancient Dragon Attack\nA peculiar theory posited by some researchers suggests\nthat ancient dragons, surviving in the surrounding",
+    "mountainous regions, attacked the Central Factory.\nThis captivating theory warrants further exploration\nas the investigation continues.\n[Culture] Exploring Historical Sites:\nAhnenburg in the Grancel Region\nAhnenburg served as the Kingdom's final line of\ndefense during the Hundred Days War, successfully\nprotecting the Royal Capital from the Imperial Army.\nOften described as the \"pearl oyster\" encircling\nGrancel, this impressive wall is one of the many\nancient ruins scattered across the kingdom. Visitors\nventuring atop the walls from Gurune Gate or\nSanktheim Gate can almost feel the ancient wisdom\nin this remarkable fortification.",
+    "[Travel] Make Your Next Visit Truly Special!\nThis time, we're highlighting the prestigious Hotel\nRoenbaum, widely known as the Kingdom's finest hotel.\nLocated mere minutes from the East Block and\nadjacent to Grancel Castle, it's a true dream\ndestination. For those wishing to fully experience\nthe Queen's Birthday Festival, there is simply\nno better place.\n\nRenowned for its exceptional service and luxurious\naccommodations, the Hotel Roenbaum is a destination\nnot to be missed!"
+   ],
+   "where": []
   },
   {
    "id": 327,
    "name": "Liberl News Issue 8",
    "description": "Sudden Suspicions Surround Elite Military Unit!",
    "series": "Liberl News",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "[Special Report] Shock in the Capital!\nRoyal Guard Plots Rebellion?!\n\n◆ Royal Guard Members Arrested ◆\nAccording to a late-night announcement by the\nIntelligence Division, the Royal Army's Royal Guard was\nplotting a rebellion from inside the Capital.\nThe shocking incident was thwarted when Special Ops\nforces from the Intelligence Division intervened to\nuncover and suppress the plot.\nIn response, Army Operations HQ has ordered\nthe immediate dissolution of the Royal Guard.\nFormer Lieutenant Julia Schwarz and several senior",
+    "　officials of the Royal Guard are at large, prompting a\nnationwide manhunt. Further investigations by the\nIntelligence Division have linked the recent Central\nFactory attack to the Royal Guard, orchestrated at the\ndirection of Lieutenant Schwarz. This revelation\ncaused the order for immediate suspension and\ndetainment of Royal Guard leadership.\n\n◆ Erbe Royal Villa Sealed ◆\nThe Intelligence Division has established a base of\noperations at Erbe Royal Villa amidst fears of potential\nattacks from rebel forces. As a result, entry to the\nvilla and the surrounding areas is prohibited until\nfurther notice.",
+    "◆ Why Would an Elite Unit Rebel?\nSuspicions Deepen! ◆\nThe sudden accusations against the Royal Guard\nfollowing the alleged rebellion plot and the Central\nFactory incident have left the citizens of the Capital\ngravely shaken. How could a unit so trusted by Her\nMajesty be capable of such treachery?\nThe time has come for the Intelligence Division to\nclarify the motives and circumstances behind these\nevents to restore public confidence.\n[Society] Her Majesty Unwell, Birthday Festival\nPotentially Postponed\nSources close to the royal family report that Her\nMajesty Queen Alicia has been unwell for several days",
+    "and is currently resting at the Royal Keep. Princess\nKlaudia is said to be at her side, closely attending to\nher. Duke Dunan will temporarily serve as the Queen's\nproxy. If Her Majesty's health fails to improve, the\nupcoming Birthday Festival may be postponed.\nAmid the recent turmoil and arrests in the Royal\nCapital, this news adds yet another heavy burden to\nthe Kingdom and its citizens. We sincerely pray for\nHer Majesty's swift recovery.\n\n[Society] Royal Tournament Prelim Rounds Begin!\nThe annual Royal Tournament, hosted by Duke Dunan\nin Her Majesty's absence, has begun its preliminary\nrounds as scheduled, despite the prevailing gloom in",
+    "the Capital. At the Duke's strong insistence, the\ntournament format has been changed to a four-on-four\nteam battle.\n\nCompetitors scrambled to quickly assemble teams, but\nnotably, a participant from the Republic has opted to\ncompete alone. Will this solitary martial artist's skill\nbe enough to propel him through the challenging\npreliminary rounds?"
+   ],
+   "where": []
   },
   {
    "id": 328,
    "name": "Liberl News Issue 9",
    "description": "Martial Arts Tournament Concludes - Unexpected Team Claims Victory!",
    "series": "Liberl News",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "[Special Feature] Tournament Champions Crowned!\n\n◆ Surprise Team Claims Victory! ◆\nFinally, the last member of the Special Ops team slowly\nsank to his knees. As the referee raised his hand toward\nthe sky, the arena erupted into thunderous applause.\nThis year's tournament was filled with surprises from\nthe start, beginning with a switch to team-based\ncombat, and the finals brought yet another surprise.\nVictory ultimately went to a mixed team led by Zin,\na skilled martial artist from the Republic.\nWho could have predicted such a remarkable\noutcome?! This unconventional lineup, composed of a\nmartial artist, two junior bracers, and a traveling",
+    "　musician, defied predictions and bested an elite Special\nOps team to claim the championship.\nTruly, a Royal Tournament for the ages!\n\nThe champions showcased remarkable strength that\ntranscended the sum of their individual abilities.\nTheir secret? Exceptional teamwork that allowed their\ndiverse skills to complement one another perfectly.\nThis thrilling triumph would not have been achievable\nwithout the switch to team-based combat, proving the\ntournament's innovative format a rewarding success.\n\nWe commend all participants for their efforts!",
+    "◆ Winning Team Invited to Royal Banquet ◆\nThe victorious team has been invited to attend this\nyear's illustrious royal banquet hosted by Duke Dunan.\nTheir prize includes a whopping 100,000 mira,\nalongside the honor of mingling with prominent figures\nacross the Kingdom, including the mayors of each city.\n\n[Society] Her Majesty the Queen Recovering\nIt has been confirmed that Her Majesty the Queen, who\nhad been battling a recent illness, is now showing signs\nof recovery and is expected to resume her official\nduties soon. The Birthday Festival, previously shrouded\nin uncertainty, will proceed as planned, bringing\nwelcome relief in these challenging times.",
+    "[Society] Intelligence Division Deploys Special Ops to\nRoyal Capital\nIn response to challenges tracking down former Royal\nGuard officers, the Intelligence Division has decided to\ndeploy its Special Ops units to the Royal Capital.\nThis decisive action aims to fortify internal defense\nmeasures, with expectations that security for the Royal\nCastle will soon be fully entrusted to these elite units.\n\n[Society] Ancient Dragons?\nIntriguing reports are emerging from Ravennue Village\nin the northern Bose region, where villagers claimed to\nwitness massive flying shadows in the sky.\nSpeculation is rife that these might be traces of",
+    "ancient dragons, a majestic species thought to have\nvanished after the Great Collapse. According to\nresearchers, the Bose region was the last known habitat\nfor these legendary beings, prompting excitement and\ninterest around the possibility that remnants of this\nancient lineage may still exist today. Enthusiasm for\nthese creatures has surged recently, capturing the\nimagination of many within the Kingdom."
+   ],
+   "where": []
   },
   {
    "id": 329,
    "name": "Liberl News - Special Edition",
    "description": "Full Coverage! The Complete Story of Her Majesty's Rescue Operation!",
    "series": "Liberl News",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "[Breaking News] Intelligence Division's Coup Foiled!\n\n◆ Heroic Rescue of Her Majesty the Queen ◆\nYesterday at noon, a coalition consisting primarily of\nbracers and members of the Royal Guard stormed\nGrancel Castle, rescuing Queen Alicia from what\nappears to be effectively house arrest by the\nIntelligence Division. The group swiftly subdued the\nSpecial Ops soldiers and reclaimed the castle.\n\nHigh-ranking officials, including Colonel Richard, have\nbeen taken into custody on charges of attempted coup\nd'etat. In this issue, we'll do a deep dive to uncover\nthe truth behind the chaos in the Capital.",
+    "◆ A Note to Our Readers ◆\nNo doubt many readers will be shocked by today's\nheadline. Until now, our publication has refrained from\nreporting on major events, including the occupation of\nthe castle and Her Majesty's confinement, as we\nsought to investigate and expose the Intelligence\nDivision's corrupt conspiracy.\nWe sincerely apologize for the abrupt nature of this\nrevelation and humbly request our readers'\nunderstanding. (Editor-in-Chief)\n\n◆ Behind the Plot: Richard's Dark Agenda ◆\nColonel Richard, the young reformer who founded the\nIntelligence Division, has been revealed as the",
+    "mastermind behind a meticulously planned coup.\nUnder the guise of reform, he used his Intelligence\nDivision to gather compromising information on high-\nranking Royal Army officials such as corruption and\nillicit relationships, while eliminating those known\nfor their integrity, such as General Morgan, through\nmore ruthless and direct means.\nThrough these tactics, Richard swiftly seized control\nof the Royal Army from within.\n\n◆ Central Factory Terrorist Incident Also Linked to\nIntelligence Division◆\nNew evidence links the Central Factory terrorist attack,\nwhich provided the pretext for the arrest of the Royal",
+    "Guard, to Richard's Special Ops unit of the Intelligence\nDivision. The incident appears to be part of a complex\nfalse-flag operation intended to frame the Royal Guard\nand secure military dominance. The Bracer Guild is\ncurrently investigating the full implications of this\nattack, which allegedly aimed to seize experimental\nequipment and abduct Professor Russell, a leading\norbment expert.\n\n◆ Princess Klaudia Taken Hostage ◆\nHaving gained control over most of the military,\nRichard finally enacted his coup plan. His goal was to\ninstall Duke Dunan, the Queen's nephew, on the\nthrone in place of Queen Alicia, allowing him to",
+    "rule behind the scenes. By taking Princess Klaudia\nhostage, he tried to force Her Majesty to abdicate.\nRichard's scheme, however, was uncovered by the\nRoyal Guard led by Lieutenant Schwarz. A fierce\nconfrontation ensued between the Royal Guard and\nSpecial Ops. Outnumbered, the Royal Guard was\ndefeated, and Princess Klaudia was captured.\nSubsequently, the Royal Guard was falsely branded as\nterrorists and driven underground. With all obstacles\nseemingly eliminated, the coup appeared certain to\nsucceed.\n\n◆ The Rise of Unexpected Heroes ◆\nJust as all seemed lost, unlikely heroes emerged.",
+    "These individuals managed to slip past the Special\nOps' security and infiltrate the castle, successfully\nmeeting with the Queen, who was under house arrest.\nIn accordance with the Bracer Guild's request, we will\nrefrain from disclosing their identities here. However,\nthanks to the information they provided, the guild,\npreviously unaware of the full situation due to\nIntelligence Division censorship, finally recognized\nthe true gravity of the crisis.\nFrom that point onward, the Bracer Guild became the\ncentral force opposing the Intelligence Division.\n\n◆ Liberation of Erbe Royal Villa and Her Majesty ◆\nUniting with Lieutenant Schwarz and the Royal Guard,",
+    "the Bracer Guild launched a coordinated midnight\noperation, liberating Erbe Royal Villa and rescuing \nPrincess Klaudia, among other hostages. At precisely\nnoon yesterday, as the bells of Grancel Cathedral\ntolled, rescue forces composed primarily of bracers \nand the Royal Guard launched a three-pronged attack\non Grancel Castle from air, ground, and underground.\nAs the Intelligence Division-controlled Royal Army\nsuppression forces closed in, a fierce battle erupted\nwithin Grancel Castle and its underground facilities\nagainst the Special Ops. While the bracers successfully\nrescued the Queen, the approaching Royal Army units\nwere stopped by General Morgan, who had escaped\ncaptivity and rushed to Grancel to halt their advance.",
+    "Thus ended Richard and the Intelligence Division's\ncoup, moments before he seemed poised for victory.\n\n◆ The Power of Nameless Heroes ◆\nIt has become abundantly clear that the ambitions of\nthe Intelligence Division were not foiled by the\nstrength of any single hero. Instead, it was the\ncumulative courage of countless unnamed individuals\nthat generated the strength necessary to overcome\nsuch a formidable conspiracy. Among the Royal Guard\nand bracers were several brave civilians. Indeed, even\nin the final battle, the liberation side was far from\nadequately manned.",
+    "Once again, it was the bravery of ordinary citizens\nthat made this operation possible.\n\nThis reporter, too, has drawn strength from such\nselfless courage. Of the many who stepped forward, I\nmust extend my heartfelt gratitude to two junior\nbracers, without whom writing this article would have\nbeen impossible. As I pen this final conclusion, my\ngratitude toward them only deepens. According to the\nBracer Guild, these two will soon receive the\npromotion they've been chasing after.\nAs a humble reporter, I ask readers to forgive this\nindulgence to honor these unsung heroes with a\npersonal message: Congrats! You have my blessings.",
+    "If you're ever in the mood for curry, I'll gladly treat\nyou to as many servings as you'd like. (N)\n\n[Society] Royal Guard's Honor Restored! Unit Officially\nReorganized!\nThe Royal Guards, previously branded as rebels and\nterrorists, and forced into hiding, have officially had\ntheir ranks and honor restored. Military HQ is expected\nto formally announce the Royal Guard's reorganization\nlater today, with all members, including Lieutenant\nJulia, anticipated to return to their original posts.\n\n[Society] General Morgan Appointed\nHead of Military HQ",
+    "In the aftermath of the recent coup attempt, the Royal\nArmy faces mounting calls for a comprehensive\nreorganization to prevent the recurrence of such chaos.\nThe Royal Assembly has proposed a restructuring plan\nwith General Morgan at its helm. The Royal Army is\nexpected to follow this proposal closely, with General\nMorgan expected to assume the position of Head of\nMilitary Headquarters soon.\nAdditionally, it has been announced that former Colonel\nCassius Bright, who notably served as General Morgan's\nright-hand man during the Hundred Days War, will return\nto active duty as his assistant. The former colonel\nstepped down from military service following the war\nand has since been active within the Bracer Guild.",
+    "[Society] Strange Phenomena at the Four Towers?!\nYesterday afternoon, numerous reports came in from\nacross the kingdom, describing sightings of mysterious\nlights. Witnesses claim beams of light shot upward from\nthe tops of the Four Towers.\n\nInvestigations are currently underway, and we await\nfurther details on the phenomena."
+   ],
+   "where": []
   },
   {
    "id": 330,
    "name": "Hundred Days War - A True Account",
    "description": "A book uncovering the historical truths of the Hundred Days War.",
    "series": "Other",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "Outbreak\nIn the spring of the Septian Calendar year 1192, a\nsingle artillery shell shook Haken Gate, that ancient\nsentinel standing in the northern region of the Kingdom\nof Liberl. This fateful event marked the onset of an\ninvasion that would be etched into history as the\n'Hundred Days War.' The moment when the fierce\ngolden stallion turned its gaze upon the white falcon.\nAt that time, Haken Gate was merely a medieval wall,\nits fortifications only mildly reinforced, and the\norbal shells fired from the Imperial Reinford\nCompany's orbal tanks shattered it as easily as glass.\nUnder the relentless rain of artillery, the kingdom's\ndefenses swiftly crumbled into piles of rubble.",
+    "Declaration of War\nSimultaneously with the first shattering impact of the\nartillery shell, a letter arrived from the Erebonian\nEmbassy in Grancel, the Royal Capital. Addressed to\nQueen Alicia at Grancel Castle, it was a formal\ndeclaration of war from the Erebonian Empire against\nthe Kingdom of Liberl. Per the established diplomatic\nconventions, the legitimacy of a declaration of war\nrelied upon its issuance before any preemptive strike.\nYet in this instance, the distinction became all but\nmeaningless; the declaration was issued in the blink of\nan eye, just as the artillery fire tore through Haken\nGate, cleverly sewing the shell's impact into a\nnarrative of preemptive aggression. This audacious",
+    "tactic could only have been orchestrated through\nmeticulous coordination enabled by burgeoning\norbal communication technology.\n\nLightning Strike\nWith Haken Gate shattered, the Imperial Army surged\nforth into Liberl. Their ranks swelled to thirteen\ndivisions, nearly half of the entire Imperial Army and\nthrice the size of Liberl's Royal Army. In a mere month\nsince the war's start, Imperial troops had occupied all\nof Liberl's territory, save for the Grancel region and\nLeiston Fortress near Valleria Lake. Even the Calvard\nRepublic, a close neighbor and longstanding rival of the\nEmpire, found itself unable to send reinforcements,",
+    "thwarted by the Empire's astonishingly swift offensive.\nThe Imperial Army seized control of Zeiss Central\nFactory and Malga Mine, setting their sights on the\nRoyal Capital, demanding Queen Alicia's surrender.\n\nCounteroffensive\nBut two months after the war began, fortune shifted\nunexpectedly. Within the walls of Leiston Fortress,\nthree military patrol ships were constructed, and under\nthe resolute command of the seasoned General Morgan,\na large-scale counteroffensive was set in motion. These\nformidable patrol ships, boasting armor far superior to\nthat of tanks and laden with a multitude of high-\nperformance orbal weapons, possessed extraordinary",
+    "mobility, achieving speeds of up to 1,800 selge per\nhour. With these vessels, the elite Independent Mobile\nUnit swiftly recaptured key checkpoints linking regions\nthroughout the kingdom. In short order, the entirety of\nthe Royal Army departed Leiston Fortress aboard these\npatrol ships, systematically dismantling the scattered\nImperial divisions across Liberl.\n\nEnd of the War\nThree months after the war's eruption, the majority of\nthe Imperial divisions still resisting in various locales\nsurrendered. Though whispers of additional Imperial\nreinforcements preparing to join the fray circulated,\nnations across the continent, led by the Calvard",
+    "Republic, began to voice their condemnation of the\nEmpire, taking concrete steps to dispatch their own\ntroops to aid Liberl. Amidst this escalating\ninternational clamor, the Septian Church and the Bracer\nGuild united in a call for a ceasefire, bringing the\nconflict to a close roughly one hundred days after its\ncataclysmic start. The following year, in 1193, a peace\ntreaty was forged at Erbe Royal Villa near the Royal\nCapital of Liberl. While no reparations were levied, the\nImperial government offered a formal apology, labeling\nthe conflict as \"an unfortunate mistake arising from\nmisunderstandings.\""
+   ],
+   "where": []
   },
   {
    "id": 331,
    "name": "Ruan's Economic History - Vol. 1",
    "description": "A book from the archives of the Jenis Royal Academy.",
    "series": "Other",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "Economic History of Ruan - Volume 1\n\nTable of Contents\n\nForeword - Economic History and Analytical Methods\n\n1. Ruan's Economy Before the Orbal Revolution:\nUrban Transformation Through Advances in\nMaritime Technology, Commercial Development\nand the Rise of the Third Estate\n\n2. Abolition of Aristocracy and the Collapse of\nRegional Economic Monopolies",
+    "[Foreword to Volume 1]\nEconomic history examines economic activities, one\nof humanity's fundamental pursuits, by tracing their\nhistorical development and considering their future\nimplications. It is no exaggeration to state that since\nthe Orbal Revolution, the world has been increasingly\nshaped by economic forces. Dramatic advancements in\ntransportation and productivity have created a\ncontinental-scale flow of goods and people, bringing the\ninterests of various nations into sharper focus. This\nvolume chronologically explores history from before the\nOrbal Revolution, analyzing regional economic\ndevelopments with particular emphasis on the Kingdom\nof Liberl and more specifically, the city of Ruan."
+   ],
+   "where": []
   },
   {
    "id": 332,
    "name": "Ruan's Economic History - Vol. 2",
    "description": "A book from the archives of the Jenis Royal Academy.",
    "series": "Other",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "Economic History of Ruan - Volume 2\n\nTable of Contents\n\nForeword - The World After the Orbal Revolution\n\n3. Ruan and the Orbal Revolution - The Advent of the\nAirship Era and Maritime Trade\n\n4. The Hundred Days War and the Empire - Shifts in\nLogistics Before and After the War, and Changing\nRelations with the Empire",
+    "[Foreword to Middle Volume]\nThe advancements brought by the Orbal Revolution\nsignificantly reshaped production and transportation,\ntwo cornerstones of economic activity. Introducing\norbments into the handicraft industries greatly improved\nproductivity, transforming traditional artisan guilds into\nmodern enterprises and establishing systems capable of\nconsistently supplying a wide array of products to the\nmarket. Simultaneously, innovations in transportation\ntechnology, especially airships, rapidly internationalized\neconomic competition, creating scenarios that could\neasily escalate into pragmatic conflicts between nations.\nIndeed, it can be said that beneath every regional\nconflict today lies an economic rivalry."
+   ],
+   "where": []
   },
   {
    "id": 333,
    "name": "Ruan's Economic History - Vol. 3",
    "description": "A book from the archives of the Jenis Royal Academy.",
    "series": "Other",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "Economic History of Ruan - Volume 3\n\nTable of Contents\n\nForeword - The Hundred Days War and Ruan\n\n5. Ruan's Post-War Economy - The Rise of New\nEntrepreneurs - Tourism Development Policies - Pros\nand Cons\n\n6. Challenges Facing the Next Generation - International\nExpansion of Airline Routes and Ruan",
+    "[Foreword to Volume 3]\nEven after the Orbal Revolution, which significantly\nadvanced transportation technology, Ruan's economy\ncontinued to rely heavily on imports and exports\nthrough its harbor, with the Erebonian Empire serving\nas its primary trading partner.\n\nConsequently, the strained relations with the Empire\nfollowing the Hundred Days War had profound\nimplications for this port city. This situation prompted\nRuan's business community to explore new avenues,\nleading to initiatives such as the development of\ntourism resources and the stimulation of domestic\ndemand.",
+    "Although these measures are finally beginning to bear\nfruit, significant challenges still remain to be\naddressed."
+   ],
+   "where": []
   },
   {
    "id": 334,
    "name": "Cat Talk for Dummies",
    "description": "A book found in the clinic of Zeiss Central Factory.",
    "series": "Other",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "[Notes on Usage]\nCat language varies by region and may not always\nmatch the provided written examples exactly, much like\nhuman dialects. Additionally, the lengthening of sounds\n(represented by \"~\" in examples) is closely tied to a\ncat's personality and emotions, resulting in\nconsiderable individual variation. The examples\nprovided here are representative only.",
+    "[Practical Examples]\nNyaaooo~: Indeed, it is so. (Strong affirmation)\nNyaa~go: This direction, if you please. (Guiding)\nNyaa~~o: That is correct.\nNyayayaa~: Hurrah! (Expression of jubilation)\nNyayaa~~go: Kindly hold a moment. (Cautioning)\nNyaa: My claws are such a bother. (Irritation)\nNyaa~~: I'm positively famished.\nNyaao~~n: Take heed.\nNyaon: I am beset by fatigue.\nNyaon?: Pray tell, who might you be?\nNyao-n: Yes, that is indeed correct.",
+    "Nyao?: Is something the matter?\nNya-o: Ah, we meet again. (Used when greeting\nsomeone again after a short interval)\nNya-go: It has been a while indeed. How have you\nfared? \nNya~on: Farewell.\nNya~o: Yes, precisely! (Strong affirmation)\nNya~~go: Salutations.\nFumyaaa: Yawn.\nMyaon?: Pardon, what did you say? (Expressed when\nasking again with slight reproach)\nMya~u: My tummy is rumbling. (A childish expression)\nMya~~go: I extend my apologies."
+   ],
+   "where": []
   },
   {
    "id": 335,
    "name": "Tomorrow's Cooking",
    "description": "A book found in the laboratory of Zeiss Central Factory.",
    "series": "Other",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "~ Cooking is Science! The Latest Recipes for a New\nCentury ~\n\nToday, exclusively for readers of this book, we reveal\nthe recipe for an ultra-modern dish:\nPortable Bouillabaisse!\n\nThis innovative recipe allows you to conveniently\nenjoy delicious bouillabaisse anytime, anywhere!",
+    "[Ingredients]\nOnion – as needed\nRed Pepper – as needed\nMonster Bone – as needed\nMonster Fish Meat – as needed\nMonster Fish Roe – as needed\nMonster Gelatin – as needed\n\n[Preparation]\n1. Thoroughly rinse the monster bones with water.\nIf odor is a concern, briefly boil them first.\n\n2. Finely chop the onion. Cut the bones and fish meat\ninto bite-sized pieces. Separate the monster fish ",
+    "roe and gelatin, lightly rinsing them with water.\nSeason the fish roe lightly and set aside.\n\n3. Heat a frying pan and sauté the ingredients.\nOnce the fish meat is lightly cooked, add water or broth\nand simmer until the liquid has reduced by half.\n\n4. Finally, add the monster gelatin and bring it to a\nboil once. Immediately remove from heat, then\nallow it to cool and solidify.",
+    "5. Once set, cut the gelatin into bite-sized pieces\nand garnish with the seasoned monster fish roe.\nYour Portable Bouillabaisse is now complete!\n\nEnjoy it as is or reheated. It's also a perfect addition\nif you're looking to add one more dish to your\nlunchbox!"
+   ],
+   "where": []
   },
   {
    "id": 336,
    "name": "Crystal Optical Theory",
    "description": "A book found in the design room of Zeiss Central Factory.",
    "series": "Other",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "[Collected Papers on Quartz Optics]\nPublished by the Zeiss Central Factory [Overview]\nCurrent Research in Orbal Technology [Specific Topics]\n\n1. Analysis of Orbal Properties at Quartz Interfaces\n2. Research and Development of High-Powered Orbal\nGuns Utilizing Defect-Free Crystals\n3. Statistical Prediction of Interference Field\nFormation Due to Precipitation Defects\n4. Relationship Between Blade Geometry and\nPropulsion Efficiency Under Low Orbal Pressure\n5. Accelerating Mechanical Computation Using Orbal\nStorage Gear Trains　",
+    "In the fifty years since the Orbal Revolution, the\nCentral Factory has continually pursued innovation in\norbal technology, leading to numerous practical\napplications. Today, the fruits of our research have\npermeated society, significantly contributing\nto industrial growth. However, despite these remarkable\nachievements, basic research has largely been\noverlooked. What exactly is \"orbal energy,\" and what\nfundamental principles govern the operation of\n\"orbments\"? Our understanding of these essential\nquestions has seen little progress over the past\ndecade or more.\n\nNow that technological research has gained",
+    "unquestionable recognition in society, it is time for\nus to revisit these fundamental questions."
+   ],
+   "where": []
   },
   {
    "id": 337,
    "name": "The Erbe Woodpecker",
    "description": "A book found inside a stone lantern near the pond in Elmo Village.",
    "series": "Other",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "[The Rare Bird]\nThe Erbe Scenic Route is lined with slender, graceful\ntrees. This renowned location frequently appeared in\nancient royal literature, and researchers believe that\nthe scenery knights once witnessed there was far more\nvibrant than what we see today. The lost color\nreferenced in poetry relates to a singular bird—the\nErbe Woodpecker.\n\nToday, sightings of this strikingly blue woodpecker\nare exceedingly rare, and its extinction has been\nsuspected on more than a few occasions. Yet, in the\nsongs of knights, sightings of this bird were\ndescribed as commonplace. There is no doubt that the",
+    "Erbe Woodpecker was once far more abundant than it\nis today. What fate could have befallen this bird in\njust a few hundred years?\n\n[Strange Habits]\nDespite their name, Erbe Woodpeckers never actually\npeck at trees. Rather than choosing not to, it's more\naccurate to say they're unable to. Their slender,\nflexible beaks are perfectly adapted for plucking\ninsects from beneath tree bark.\n\nTypically, woodpeckers drill holes into trees to\ncreate nests, but the Erbe Woodpecker lacks this\nability entirely. Instead, they've developed an",
+    "alternative strategy. Since they can't build their own\nnests, they simply take over existing ones made by\nother woodpeckers.\n\nWith their specialized insect-catching beaks and\nsturdy, borrowed wooden homes, it seemed their\nprosperity would last indefinitely.\n\n[Invasion of Introduced Species]\nChange arrived abruptly. A large, unfamiliar species\nof woodpecker suddenly appeared in the forest, having\ntraveled by ship from a distant land. As navigation\ntechnology improved and trade flourished, ship traffic\nincreased significantly. However, humans weren't the",
+    "only passengers hidden among the cargo; foreign\ncreatures also arrived in growing numbers.\n\nWith the introduction of this larger species, Liberl's\nnative woodpeckers gradually left Erbe Forest,\nscattering to new habitats. For the Erbe Woodpeckers,\nwhose survival relied on existing nests, these\nnewcomers with differently sized nests posed\nsignificant challenges. Yet, the Erbe Woodpeckers\nremained in the forest, aware that dispersing would\nmake finding suitable nests even harder.\nWithout nests, they couldn't reproduce, leading to a\nsteady decline in their chances for survival and\nplunging them into a prolonged period of decline.",
+    "[Cleverness Backfires]\nThe Erbe Woodpeckers once thrived by cleverly\nutilizing nests built by others. However, having\nabandoned their ability to survive independently, they\ncould not adapt to rapid environmental changes.\n\nMeanwhile, other woodpecker species continued to\nprosper despite repeated invasions by introduced\nspecies. There is much to learn from the fate of these\nsmall birds.\n\nIf you ever spot a blue bird along a tree-lined path,\nplease remember the long journey they have endured."
+   ],
+   "where": []
   },
   {
    "id": 338,
    "name": "Hertz's Adventure - Vol. 2",
    "description": "A book found near an unusual stone pillar on Tratt Plains Road.",
    "series": "Other",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "The Adventures of Young Hertz\nThe Battle with the Bespectacled Genie, Part 2\n\n\"Those spectacles are a fearsome magical tool that can \nreveal anyone's true nature! No lie can withstand their\npower!\" After dramatically trembling (this time carefully\nchecking first that its glasses hadn't slipped), the genie\nfixed young Hertz with an intense stare. \"Such an item is\nwasted on a brat like you. Hand it over quietly, or else—\"\n\nBefore finishing the sentence, its arm shot out again,\ngrabbing a stone large enough to require both hands\nand stuffing it into its wide-open, glowing red mouth.\nWith a gust of wind, the genie closed its mouth and",
+    "swallowed the stone whole. Immediately afterward,\na loud splash echoed, as if something had fallen into\nthe bottom of a deep well. \"—Do you understand now? If\nyou refuse to surrender the Spectaculus, next time\nit'll be you who becomes my sweet little candies!\"\n\nMidas looked fearfully at Hertz. \"D-Did you see that\nhuge mouth? What should we do? This must really be\nthe rumored genie!\"\n\"This is a problem...\" Hertz replied. \"Without my\nglasses, I can't continue my journey.\" Even as he spoke,\nanother rock at their feet disappeared into the genie's\nmouth, followed by a heavy splash echoing from within\nits cavernous black robe.",
+    "\"But if we get eaten, it'll all be over,\" Midas\nshuddered, imagining the fate of the swallowed candy.\n\n\"You're right. I suppose we have no choice.\" Hertz\nstepped toward the genie. \"Alright, I'll do as you say. I\nreally don't want to be eaten, after all.\"\n\n\"Oh, oh, clever child,\" the genie said, their eyes crinkling\ninto deep, mountainous wrinkles as it regarded Hertz.\nWithout a word, Hertz removed his glasses and placed\nthem at the genie's feet.\n\n\"T-This is the magical Spectaculus...\" the genie's voice\ntrembled as it leaned toward Hertz's glasses.",
+    "Impatiently discarding its own pair, it groped around\nuntil it found what it sought and firmly placed the\nSpectaculus on its face. \"Oh, this truly is the magical\nSpectaculus!\"\n\nThe genie spun around, its robe fluttering as it shook\nwith joy. \"With these, nothing can frighten me!\" With one\nfinal booming shout, the genie vanished as abruptly as it\nhad appeared. Only the echo of its voice lingered over\nthe white sand, leaving behind the two children alone.\n\nMidas slowly looked around. \"The genie... It's gone.\" The\nshadowy black robe was nowhere to be seen.\nNoticing Hertz's relieved expression, Midas felt a",
+    "pang of sympathy and searched his pocket for a candy.\nApproaching Hertz, who stood where the genie had\nbeen, Midas peeled back half the wrapper and offered it\nto him. \"Don't feel too down! You can always start your\njourney again.\"\n\"No, I think I'll be fine,\" Hertz replied warmly to\nMidas' comforting words. He picked something up from\nthe sand, gently blew on it, and continued thoughtfully,\nas if recalling something important: \"That genie really\ndid have terrible eyesight.\" When Hertz turned around,\nMidas smiled as well, at the sight of something familiar\nresting on his face.\n\n\"It seems the genie accidentally took its own glasses in",
+    "the end.\"\n\"Then the glasses you're wearing now are...\"\n\"Absolutely, positively mine,\" Hertz confirmed, accepting\nMidas' candy and carefully placing it into his mouth,\nmaking sure not to swallow it whole.\n\n\"Even if magical glasses really existed, they'd be\nuseless to the genie,\" Hertz said, pushing up his\nglasses as always. \"After all, it always removes its\nglasses at the most crucial moment.\"\n\n[End of 'The Battle with the Bespectacled Genie']"
+   ],
+   "where": []
   },
   {
    "id": 339,
    "name": "31 Cypress Trees",
    "description": "A book found behind a barrel on the 3rd floor of Sanktheim Gate.",
    "series": "Other",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "[31 Cypress Trees]\n\nGentle farmer Ciplot \nPlanted five cypress trees tall.\n\nGentle farmer Ciplot\nTended carefully to one and all.\n\nGentle farmer Ciplot\nThat year a plague of pests spread.\n\nGentle farmer Ciplot\nAll five beloved trees were dead.　",
+    "Gentle farmer Ciplot\nPlanted seven cypress trees more.\n\nGentle farmer Ciplot\nGave them fertilizer, more than before.\n\nGentle farmer Ciplot\nThat year, the snow fell nonstop.\n\nGentle farmer Ciplot\nAll his trees drooped and dropped.",
+    "Gentle farmer Ciplot\nPlanted nine more trees in rows.\n\nGentle farmer Ciplot\nGave them more fertilizer to grow.\n\nGentle farmer Ciplot\nHis trees were too close and blocked the sun.\n\nGentle farmer Ciplot\nThe snow came down again, and toppled each one.",
+    "Gentle farmer Ciplot\nPlanted eleven trees anew.\n\nGentle farmer Ciplot\nPulled out the weak ones so only strong ones grew.\n\nGentle farmer Ciplot\nThat year, the bugs and snow came through.\n\nGentle farmer Ciplot\nBut the strong trees grew and grew and grew.",
+    "Gentle farmer Ciplot\nPlanted thirty-two cypress trees.\n\nGentle farmer Ciplot\nHoped for one tree to grow with ease.\n\nGentle farmer Ciplot\nGave them love and care and trust.\n\nGentle farmer Ciplot\nLost thirty-one trees to the dust."
+   ],
+   "where": []
   },
   {
    "id": 340,
    "name": "Hertz's Adventure - Vol. 1",
    "description": "Unavailable",
    "series": "Other",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "The Adventures of Young Hertz\nThe Battle with the Bespectacled Genie, Part 1\n\nYoung Hertz continued his journey, pushing up his\nslipping glasses with one finger. As far as the eye\ncould see, the land stretched out in pure white.\nThe ground was thickly blanketed in grains of sand,\nfluffy and light like freshly fallen snow.\n\n\"Are we near the river yet?\" came the raspy voice of\nyoung Midas from behind. The slender boy, whose hair\nwas the color of tobacco spilling from a cigarette\nbutt, was Hertz's trusty companion, always\nfollowing him on adventures without complaint.",
+    "\"Almost there,\" Hertz answered without looking back.\nThe two friends were heading toward a lone river that\ncut through the heart of the 'White Desert.'\n\nThis was no ordinary river; its banks were known as\nthe final resting spot for travelers and their camels\nbefore braving the desert crossing. Young Hertz and\nhis friend Midas also planned to camp by the riverside\ntonight.\n\n\"But... are you sure it's safe?\" Midas asked, peeling\nthe silver wrapper off a half-melted candy. \"I've heard\nrumors there's a demon around here. They say it's\ncompletely indiscriminate and swallows anything whole.\"",
+    "\"I'm sure it's just a rumor,\" Hertz replied casually.\n\"We'll worry about it if a demon actually shows up.\"\n\nJust as he laughed, a voice spoke up from right behind\nhim. \"Then you'd better start worrying right now.\" Hertz\nspun around in surprise and saw an elderly genie\nwrapped in a pitch-black robe.\n\nThe figure was hunched over, its back even more\ncurved than a cat's. A pair of round glasses rested\nupon a hooked nose, and upon closer inspection, it was\ndifficult to tell whether the face belonged to an old man\nor an old woman. Midas stood frozen, staring at the\nrobed figure beside him.",
+    "\"I-I'm fine,\" he quickly stammered when he noticed\nHertz's gaze, his face paler than sand. \"I just swallowed\nmy candy whole, that's all.\"\n\nThe elderly genie's cheeks twisted into a strange grin,\nas if something else lived beneath their skin. \"Oh, oh,\nswallowed whole! How cruel! Poor little candy!\" The\ngenie shook its head rapidly, unconcerned that its\nglasses were slipping down its nose. \"I shall avenge the\npoor candy's suffering!\"\n\n\"I'll digest you filthy brats down to your bones and\nscatter you as dust across the desert!\" The genie's\ncloudy eyes rolled toward Midas. Suddenly, the robe",
+    "fluttered open, and a withered, branch-like arm shot\nout. The genie's fingertips, sharp as a trident, aimed\nstraight for Midas' terrified face—or so it seemed.\nInstead, the hand passed harmlessly in front of the\nboy's nose, stabbing uselessly into empty air.\n\nThe genie tilted its head in confusion for a moment,\nthen seemed to realize something. Hastily, it brought\nboth hands to its face and carefully adjusted the\nglasses that had slipped crookedly down its nose.\n\n\"I've had bad eyesight since I was little too,\" Hertz\nsaid to the genie. \"But yours must be really terrible.\"",
+    "At the boy's words, new wrinkles appeared on the\ngenie's face.\n\n\"How did you know?\" The genie pushed its glasses\nfirmly up its nose and turned toward Hertz. \"How did\nyou know my eyesight was bad?\" Hertz and Midas\nexchanged glances. Meanwhile, something else seemed\nto click inside the genie's head.\n\n\"Ah, I see now. Hey, boy—\" The genie pointed a skeletal\nfinger at Hertz's glasses. \"Those spectacles of yours,\nthey're magical spectacles, aren't they?\"\n\n\"Specta... what?\"",
+    "\"Oh, magical spectacles!\" Ignoring the boy's confusion,\nthe black-robed genie gazed dramatically skyward, its\nbody trembling once again.\n\n[To be continued]"
+   ],
+   "where": []
   },
   {
    "id": 341,
    "name": "Luke's Diary",
    "description": "Unavailable",
    "series": "Other",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "I'm a bracer!\n\nI live in a small rural town, and my job is to keep the\npeace around here. Today, I took on some requests and\nheaded out to do them. My first task was milking cows\nat the ranch, and the next one was plowing fields on\nthe farm. Those things were super easy for me!\n\nThen came my last request: babysitting. At first,\nI thought babysitting would be a piece of cake.",
+    "But I was too naive. There were seven kids in that\nhouse, and even for someone like me, handling them\nwas exhausting. I had to soothe crying babies,\nchange diapers, break up fights, do laundry, clean\nthe house, and even walk the dog! Tasks that went\nway beyond babysitting!\n\nAlthough I was starving and completely fed up, I\nmade sure to report back to the guild. It would\nhave been embarrassing to give up like a loser.",
+    "When I finally got back to the guild, the other bracers\nwere staring at me!\n\nThat's right, I'm quite a famous bracer in this town,\nso it's normal for others to pay attention.\nThey're probably just jealous of my achievements.\n\nAs I was about to go to the desk to report my bracer\nwork, someone suddenly grabbed the back of my collar\nand pulled me backward.",
+    "When I turned around, it was someone scarier than any\nmonster: my DAD! \n\nHe smacked me on the head and shouted,\n\"How long do you plan to keep playing bracer instead\nof helping out at home?!\" Then he dragged me back\nhome and lectured me for a long time.\n\nI didn't even do anything wrong! \nHow dare he treat a bracer like this!",
+    "I'm a self-appointed bracer!\n\nToday, once again, I'll protect the peace of the\nneighborhood and solve any requests that come my\nway!"
+   ],
+   "where": []
   },
   {
    "id": 342,
    "name": "Carnelia - Vol. 1",
    "description": "Volume 1 of a popular novel published in the Kingdom of Liberl.",
    "series": "Carnelia",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "I stood before the revolving door, lightly tapping the\nheels of my boots against the pavement. Pulling up the\ncollar of my coat and tucking my chin down, I glanced\nat my reflection in the curved glass. Short-cropped\nhair, a plain leather coat, and equally plain leather\nboots stared back at me. In truth, the boots were\ncustom-made and reinforced with steel plates, though\nno one would ever know at a glance. An utterly\nordinary appearance, something essential in my line of\nwork.\n\nFrom the pewter-colored morning mist came the\nrhythmic footsteps of passersby along the boulevard,\nas regular as the ticking of a clock.",
+    "Occasionally, the cries of street vendors interrupted\nthis flow, only to be soon swallowed by the melodic\ndrums of monotony. You see, mornings in the\nImperial Capital are always gray.\n\nI snatched a magazine from a nearby vendor, tossing\nsome mira behind me as payment. The Imperial\nChronicle, so familiar; even the ink smudges on the\npage seemed to remain constant. Roughly flipping open\nthe cover, my eyes skimmed over the pages until I drew\nin a sharp breath. At the very bottom of the society\nsection, I spotted those words. My gaze was instantly\ndrawn to them, frozen in place: \"Ein Selnate.\" I stared\nat the name until the letters lost all meaning,",
+    "becoming nothing more than smudges of darkness\non a page of white.\n\nA few seconds of emptiness followed, then my eyes\nfinally moved forward, continuing through the article. \nAs I read on, memories began to replay themselves in\nmy mind, taking me back to those fleeting days just\nthree years past when I first heard that name...\nThe Imperial Capital must have been just as gray then\nas it was today. At merely twenty-two, I was younger\nthen, more full of hope and recklessness...\n\nI checked my appearance in the boutique door as usual,\nthen lightly stepped toward the \"Micht Imperial",
+    "Factory.\" Its owner, Micht, had arranged for me to\npickup a new job. Micht was a dull, middle-aged man\nwho ran a small workshop. I had been tinkering with\norbments since I was a kid, and I was one of the few\nregulars at his shop.\n\nPassing through a damp alleyway and ducking under a\nrotting wooden door, I saw the dim glow of the orbment\nlamp at the entrance of his half-underground workshop.\nMicht first started giving me \"jobs\" during the turmoil\nof the Hundred Days War. Back then, relations between\nLiberl and the Empire were at their worst, and imports\nof orbments had almost completely stopped. Micht,\nteaming up with a cast of shady characters, got　　　　",
+    "involved in orbment smuggling and roped me in as his\naccomplice, giving me a role as a courier.\n\nBeing a teenager, with no connections or prospects to\nspeak of, I jumped at the opportunity. Even after\nrelations with the Kingdom normalized, I continued with\nthe work. Before long, I had become a courier\nspecializing in stolen goods. The thrill of it all was\nintoxicating, and despite my better judgment, I had no\nintention of quitting. No other job paid like this one.\nNo job I could get, anyway.\n\nDressing inconspicuously, I hid goods inside my hat and\ntrousers, repeatedly crossing the border into Liberl.",
+    "My wallet grew thicker with each trip, but the need to\nchange aliases often had led me to accumulate quite a\nfew identities over the years. There was easygoing\nPhil, quick-handed Rooney, and cowardly Chris. I was\nall of them and none of them.\n\nYet, Micht always called me Toby. It was the alias I\nused for our first job, and it was the one I liked best."
+   ],
+   "where": []
   },
   {
    "id": 343,
    "name": "Carnelia - Vol. 2",
    "description": "Volume 2 of a popular novel published in the Kingdom of Liberl.",
    "series": "Carnelia",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "\"Yo, Toby. Perfect timing,\" Micht called out to me,\nshifting around behind the counter. He placed the\npastry he'd been eating on his lap and clapped his\npowdered-sugar-covered hands together, releasing a\nsweet aroma of baked apples and spice that wafted\nthrough the dim store. \"The goods just arrived,\" he\nadded, twisting his upper body to pull something\nwrapped in old magazine paper from the shelf behind\nhim. He quickly handed it over to me.\n\n\"What's it this time?\" I asked, already knowing it was\npointless to inquire further.\n\"The usual spot in the Kingdom,\" Micht replied,\nignoring my question, as he spread out a set of",
+    "train and airship tickets. \"Don't worry about the\ndetails, Toby. Just be your usual smart self.\" He\nsighed deeply before reaching down to grab another\nbear-shaped pastry. Before he could even lift it to his\nmouth, I was already out the door.\n\nThe old paper parcel bounced lightly inside my bag, and\nfeeling it jostle by my side, I realized that whatever\nit was, it was probably stolen. Not that it bothered\nme; carrying unknown items was just part of the job,\nand I'd never had any trouble before. Thanks to my\nwork, my knowledge and skill with orbments and orbal\narts had become quite advanced. So when I noticed \nsome men looking at me suspiciously at the station, I",
+    "didn't feel overly nervous.\n\nThe platform was crowded with passengers waiting for\nthe train bound for the Kingdom. The benches were full,\nleaving me no choice but to stand near the entrance. As\nI shifted my bag around, I spotted two men among the\ncrowd. They stood in front of the ticket gate, right on\nthe spot where the imperial crest, a horse's head, was\ndepicted on the tiled floor. They spoke in hushed\ntones. Soon, another man joined them.\nThey were hardly inconspicuous. Exceptionally large\nand sporting similar hairstyles, the trio stood out\neven in the bustling station.",
+    "I turned my gaze away from them, adjusted my grip on\nthe bag, and let my fingertips brush up against the\norbment in my pocket. A woman's voice announced the\ntrain's arrival, cutting through the tension in the\nair. The distant, low hum of the orbal engine pressed\ndown upon my shoulders. \"It'll be fine,\" I whispered\nsoftly to myself.\n\nWith a loud screech of brakes, the gleaming black iron\nmass slid down the tracks. I could feel the vibrations\nin the air as the orbal engine reversed thrust. Swept\nalong with the surge of passengers leaving the waiting\narea, I was carried toward the passenger car door. As I\npassed the conductor, I glanced briefly toward the",
+    "ticket gate. The men from earlier had vanished. Only\nthe tile depiction of the horse remained, leering at my\nflushed face, as I stepped forward into the unknown."
+   ],
+   "where": []
   },
   {
    "id": 344,
    "name": "Carnelia - Vol. 3",
    "description": "Volume 3 of a popular novel published in the Kingdom of Liberl.",
    "series": "Carnelia",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "The train sped through the mist as though it were\nflying, with water droplets splashing against the\nwindow glass, forming streaks that wriggled endlessly\nin place. Resting my forehead against the cool surface,\nI rubbed two tickets together between my fingers. From\nthe Imperial Capital, the railway would take me far\nsouth to a border city, where I would transfer to an\nairship bound for the Kingdom. Both tickets were for\nfirst-class seats. The passenger car was nearly full,\nyet no one sat beside me. Perhaps Micht had\ndeliberately arranged it that way, suggesting this was\nlikely a big score for him too.\n\n\"Are you heading to the Kingdom?\" Startled, I raised",
+    "my head. A lone woman stood in the aisle.\nShe was in her mid-thirties and wore a fur coat,\nfastened with three buckles. Light brown hair barely\nreached her shoulders, and her eyes mirrored that same\nhue. \"May I?\" she asked politely, bending her knees\nslightly as she gestured to the empty seat beside me.\n\"The smoke back there is absolutely terrible,\" she\nmurmured, glancing toward the rear, where a dank\npurple haze lingered. I nodded and moved my bag\ncloser to the window. She thanked me and sat down.\n\nSoon, she began chatting eagerly, and I played along,\npretending I was traveling to the Kingdom on\norbment-related business. She shared that she was　　　",
+    "involved in church charity work and had business in a\nborder town. \"They call me Sister, actually,\" she said,\ncrossing her black leather boot-clad legs. She chuckled\nsoftly, adding, \"It's just a nickname, though.\"\n\nSister Carnelia—that's what they called her.\n\nSister Carnelia and I continued chatting casually for\nsome time. As the sun began to fade in the west, orange\nrays swept across the car, illuminating the fluttering\ngroves outside. Bathed in the evening glow, her brown\neyes took on a reddish hue, and I found myself\nwondering if her nickname had something to do with\nthe rich crimson color of carnelia.",
+    "Eventually, the train began to slow, and she returned\nto her seat to gather her belongings. Out of habit, I\nchecked my bag and the orbment I used for arts. Both\nthe parchment-wrapped package and the orbment were\nsecured snugly to my waist by a chain. A woman's\nvoice announced our on-time arrival and mentioned\ndrizzly weather at our destination. Several passengers\nsighed in disappointment. Soon, raindrops began to\nsplatter against the window, and the dark silhouette\nof the town quickly drew close. The station's signal\nlights scattered angular reflections through the\ndroplets, sending a foreboding chill down my spine.\n\nA metallic screech filled the air, accompanied by the",
+    "jolt of the orbal engine's reversing thrust. An\nannouncement echoed, reminding passengers to watch\ntheir belongings, and slowly, people began rising from\ntheir seats. I stood up as well, gripping my bag\ntightly, my eyes following the station attendant as he\nwaved a signal flag through the rain.\n\nIn the aisle, I encountered Sister Carnelia again. As I\nstepped back to let her pass, she suddenly stumbled,\nfalling toward me and grabbing my shoulder to steady\nherself. She gave me an embarrassed smile before\nstepping aside. I nodded slightly and moved forward\ninto the aisle, yet almost immediately, Carnelia\nfollowed closely behind me. A swell of unease bubbled",
+    "within me. My right hand instinctively slipped into my\npocket, searching for the orbment—but the familiar\ntouch of cold metallic brass was gone.\n\nSuddenly, a powerful force twisted my wrist upward. A\nsharp metallic click rang through the air, followed by\na sharp pinch in my back, near my kidneys.\n\n\"I've got what you're looking for right here, Toby,\"\nSister Carnelia whispered softly behind my ear. \"Don't\nmove or make a fuss. No sense in unnecessary \nbloodshed here, right?\" She shifted her grip slightly on\nmy wrist, and colorless sparks exploded behind my\neyes."
+   ],
+   "where": []
   },
   {
    "id": 345,
    "name": "Carnelia - Vol. 4",
    "description": "Volume 4 of a popular novel published in the Kingdom of Liberl.",
    "series": "Carnelia",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "Sister Carnelia spoke gently, yet my right hand\nthrobbed with intense pain. \"You'll behave yourself,\nwon't you, Toby?\" Tears streamed uncontrollably down\nmy face—genuine sobs, not single tears. I nodded\nvigorously, and immediately, the pressure on my wrist\neased, the pain vanishing in an instant.\n\n\"Don't misunderstand, Toby. I'm your guardian, sent by\nthe Goddess Aidios,\" she whispered into my ear,\ninstructing me to look out the window. The way she\nemphasized the \"by\" in \"Toby\" sent a strange shiver\ndown my spine.\n\nPassengers began slowly filing out of the train. Nudged",
+    "forward by Carnelia, I peered out onto the platform. At\nthe foot of the stairs leading to the main gate stood\nthe trio I'd seen at the Imperial Capital station.\n\n\"Looks like they're giving you quite the welcome,\" she\nchuckled softly under her breath. \"Give me back my\norbment,\" I pleaded, twisting my neck to try and face\nher, yet Carnelia offered no reply. Attendants greeted\nus on either side as we stepped onto the dull, gray\nplatform. (Damn it, you idiots. How can you not see\nwhat's happening to me?!)\n\nSquinting against the misty rain spraying into my eyes,\nI slowly descended the wet stairs, half a step at a",
+    "time. From behind, Carnelia effortlessly matched my\npace. My welcoming party waited just below, and I\nwondered if she merely planned to hand me over to\nthese people. As the trio's faces drew nearer, heat\ngathered in my left hand, the one gripping the bag.\n\nHalfway down the stairs, Carnelia suddenly spoke.\n\"Toby, look down.\" Obediently, I lowered my gaze to\nthe rain-soaked tips of my boots. Just as I exhaled,\nCarnelia shoved me forcefully. I watched as little\ndroplets flung from my boots back up toward the sky.\n\nMy body came crashing backward into the group at the\nbottom of the stairs. I felt my ribs crunch painfully",
+    "before snapping back into place. Tumbling between the\ntwo military-looking men, I knocked them down and\nplunged into a puddle. The passengers' screams rang\nout like the screeching brakes of the train. As the world\nspun around me, I lay on the cold, tiled ground, my\neyes darting to my left hand. My fingers still gripped\nthe bag tightly. Trying to pull myself from the ground,\nI slipped and landed face-first, my chin slamming\nagainst the hard surface.\n\nFrantically looking around, I saw no sign of the men\nfrom before. Only Sister Carnelia remained visible on\nthe platform above, casually holding a man slung over\nher shoulder like a sack of grain. Turning toward the",
+    "train, she tossed him onto the tracks without\nhesitation. Finally, I managed to push myself onto one\nknee, the world still spinning around me.\n\nSister Carnelia's boots approached, and she took me by\nthe hand. At first, I didn't notice the strange\nsensation that ran through me as she gripped me. \"Let's\ngo, Toby.\" Pulling me to my feet, we soon broke into a\nfull sprint. The crowd of onlookers parted noisily to\nlet us through. My bag swung loosely from my left arm,\ntapping rhythmically against my thigh.\n\nOnly after passing through the ticket gate did Sister\nCarnelia release my hand, which was accompanied by a",
+    "tearing sound. It was then I noticed her hands were\nstained red with blood. Still running, I glanced back\ntoward the platform. The three who had come to\nconfront me were nowhere to be found."
+   ],
+   "where": []
   },
   {
    "id": 346,
    "name": "Carnelia - Vol. 5",
    "description": "Volume 5 of a popular novel published in the Kingdom of Liberl.",
    "series": "Carnelia",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "I stared blankly at the butter slowly melting atop the\ncold pancakes. Picking up my fork, I gently prodded at\nit before flipping it over and smearing it around. The\nlonger I did this, the less interested I became in what\nwas on my plate. Above me, the lamp buzzed softly,\ncasting a flickering amber glow. Outside, the rain\nshowed no signs of stopping.\n\nLeaning close to the glass, I peered through the\nwatery veil streaming down the window, trying to make\nout the dim street beyond. The station should have\nbeen at the end of the road, but from this tavern, it\nwas obscured behind a number of buildings, offering no\nclear view of the platform.",
+    "\"You don't need to worry,\" Sister Carnelia said,\nreturning as she wiped her hands with a pristine white\nhandkerchief. \"They won't be following us anytime\nsoon.\" She then spread the square piece of cloth\nneatly across her lap like a napkin. Watching the\ngraceful movement of her fingertips, the metallic\nscent of blood returned viscerally to my nostrils.\n\n\"How can you be so sure?\"\n\"It's how they operate,\" she replied simply.\n\nA server approached and noisily placed a plate in front\nof her. Sister Carnelia pulled the porcelain dish\ncloser, eyeing the freshly grilled slab of meat before",
+    "lightly sucking the sauce from her fingertips. I tossed\nmy fork down and leaned heavily back in my chair.\n\nOutside the window, the town gradually darkened into\nshades of ever-deepening blue. By the time Sister\nCarnelia had finished her steak, night had completely\ndescended upon the city.\n\n\"How do you know they won't come after us?\" I asked\nonce more. Carnelia wiped her plate clean with a piece\nof dark bread.\n\"It's their formation. Three men per unit—\" she began,\nthen added as an afterthought, \"By them, I mean the\nJaeger Corps.\" My mind immediately flashed back to the",
+    "men I'd seen at the station. The Jaeger Corps...\nAn honorary title given to certain mercenary groups.\n\nAs Micht had told me about them once, they followed\nmira, and wherever mira flowed, they would work. His\nwords echoed in my head: \"They're warmongers. \nBorders don't matter to them. Don't get involved with\nguys like that.\" Unconsciously, I tapped my foot\nagainst my bag to reassure myself it was still there.\n\n\"It's simple,\" Sister Carnelia said, reaching for her\ndessert. \"You're carrying something dangerous, Toby,\nand someone hired the Jaeger Corps to eliminate you.\"\n\"So they're not after me? It's the package they want?\"",
+    "I asked nervously.\n\"It's all the same to them,\" Carnelia said, finishing\nher tea in one swift gulp. \"They'll kill the owner\nbefore ever checking the contents. You slaughter the\ncow before grilling the steak, don't you?\" As she\nspoke, she sliced into an apple pie with a knife still\ndrizzled with animal fat. Powdered sugar danced up\nfrom her dish and into the golden light of the lamps,\nand I felt a sharp pain pierce my stomach.\n\nI couldn't help but wonder how Micht was doing. My\nrestless thoughts halted as I noticed Sister Carnelia's\nhand freeze. She stared into the darkness with the\nintensity of a hunting dog, then abruptly tossed",
+    "something shiny onto the table and stood up. It was my\norbment.\n\n\"Where are you going?\" Ignoring my question, Sister\nCarnelia swiftly fastened her coat buckles.\n\"You have good taste, Toby,\" she remarked, placing one\nfoot at a time on her chair to tighten her boot laces.\n\"If you can operate that orbment, you're quite\nimpressive. You'd make a decent bracer.\"\n\"I asked you where you're going,\" I repeated\nimpatiently.\n\"Don't worry,\" she replied calmly. \"We'll meet again\ntomorrow morning.\" With those parting words, she\ndisappeared through the entrance to the washroom.",
+    "Almost immediately after, two men entered the\nestablishment. They walked straight toward me and\nstopped at my table. One of them, bearing a shining\nemblem on his chest, spoke without even looking at me.\n\"We're from the Bracer Guild. Sorry to interrupt your\nmeal, but you're coming with us.\""
+   ],
+   "where": []
   },
   {
    "id": 347,
    "name": "Carnelia - Vol. 6",
    "description": "Volume 6 of a popular novel published in the Kingdom of Liberl.",
    "series": "Carnelia",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "On the table lay my orbment, my empty bag, and the\nold parchment-wrapped parcel. The bracer's eyes\nshifted repeatedly between my face and the items\nscattered before him, as if he were comparing them. He\nstroked his chin thoughtfully, deliberately showing\noff the heavy leather gauntlet on his right hand. They\nhad brought me to the second floor of an inn and\ntavern. After carefully examining the layout, the\nbracers led me to a room at the far end of the hall.\nApparently, there was no guild branch nearby.\n\nThe thinner of the two sat down in front of me first. I\nasked their names but quickly forgot which one was\nClay and which was Pavel. After they searched me,",
+    "the one with the gauntlet—either Pavel or Clay—\nreturned and whispered something to his partner. It\nseemed they hadn't found the woman after all. Their\ninterest seemed entirely focused on Sister Carnelia\nand the Jaegers. In response to their questions, I\ntold them everything Carnelia had said on the train.\n\nThen, playing the victim, I asked them about her in\nreturn. (Though, I did consider myself a victim.)\n\n\"The woman's name is Selnate, Ein Selnate,\" the thinner\none said, reading from his notebook. \"She's a former\nJaeger, but her current affiliation and activities are\nunknown.\"",
+    "\"She's certainly not someone an upstanding citizen\nshould associate with,\" the gauntleted man remarked\npompously, reaching for the parchment-wrapped\nparcel. Watching me carefully, he unfolded the parcel\nin the center of the table. Inside was a lump of metal\ncovered in clay. \"I was delivering it to a research\nfacility,\" I lied smoothly, listing addresses of\nnonexistent clients. The bracers dutifully recorded\nevery word.\nUltimately, I was to stay at the same inn as the\nbracers. They planned to escort me to the guild branch\nthe next day to file a report about the incident at the\nstation. That was fine by me. All I wanted was to\nsurvive the night.",
+    "I woke at sunrise, breathing a sigh of relief to see\nthe morning sun. The bracers were not in the room,\nthough I could hear their voices from the hallway. As I\nslipped my arm into my jacket, a sharp pain in my right\nelbow reminded me of Sister Carnelia.\n\nSuddenly overcome by indescribable anxiety, I hurriedly\nbegan adjusting my orbment. Opening the back cover, I\ncarefully picked up the quartz with an oil-treated\ndeerskin cloth. It took less than five minutes to\nrearrange the quartz into different slots, switching up\nmy focus to lighter arts. As I tightened each screw\nback into place, my nerves finally settled, and I lay\nback down on the bed.",
+    "Just then, a tall woman, apparently an inn servant,\nentered, carrying hot water for washing. She placed the\nsteaming basin heavily onto the table and silently\nbegan stripping the sheets from the bed. Forced out of\nbed, I reluctantly approached the basin. At that\nmoment, two shadows swiftly passed by the open door.\n\"They're here,\" I heard myself whisper.\n\nWith remarkable calmness, I closed the door, locked\nit, and stood against the wall, still clutching a bar\nof soap. On the other side of the earthen wall, shouts\nerupted simultaneously with the sound of flesh and\nbone colliding. I grasped the orbment I had just\nadjusted, pulling the chain at my waist. Two bracers",
+    "and two attackers, myself included. We had the\nadvantage in terms of numbers. As I turned toward the\ndoor, I heard myself mutter again from somewhere far\naway, \"Two?\" The Sister had said one unit always\nconsisted of three people. Then, where was the third?\nBefore I could finish the thought, something wrapped\naround my neck, yanking me backward before I could \ncry out. Then, everything went dark.\n\nFrom the corner of my blurred vision, I saw the woman\ngripping the sheets with bloodshot eyes, the same one\nwho had brought the basin earlier. Still collapsed on\nthe floor, I activated my orbment and unleashed an art.\nCompressed air sliced past my thigh, folding the woman",
+    "in half and hurling her toward the window. White linen\nand fresh blood swirled in the wake of the gusting\nwind."
+   ],
+   "where": []
   },
   {
    "id": 348,
    "name": "Carnelia - Vol. 7",
    "description": "Volume 7 of a popular novel published in the Kingdom of Liberl.",
    "series": "Carnelia",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "I inhaled sharply, the sound like a draft whistling\nthrough a crack. With my hand still clutching the\norbment, I loosened the sheets that were digging into\nmy neck. Turning my head aside, saliva spilled from my\nmouth. Behind me, something moved with a heavy thud.\nThe female Jaeger sprang upright like a clockwork doll.\nEven though I had struck her squarely in the stomach\nwith my art, she moved as if nothing had happened.\n\nInstinctively, I stepped back, and a sound like\nsplintering wood echoed near my shoulder. In the next\ninstant, Sister Carnelia burst into the room, fragments\nof the now shattered door scattering in her wake. Her\narm snapped like a whip, striking the female Jaeger's",
+    "neck as she passed. The woman spun through the air,\ncrashing headfirst onto the floor. Sister Carnelia leapt\ngracefully, knees tucked high like a dancer, and drove\nher boot heel into the fallen woman's throat. She\nglanced at me, beckoning briefly, then leapt casually\nout the window to the ground below, as easily as\nstepping off a stool.\n\nGrabbing my bag, I pulled it close to my chest and\nfollowed after her. Sister Carnelia caught me as she\nwaited below, and together we dashed into the early\nmorning streets. The whistle of the first train echoed\nsharply in our ears. Sister Carnelia handed me a\nticket, and as I reached to take it, I finally tossed",
+    "aside the bar of soap I had been tightly gripping all\nthis time.\n\nThe train car was filled with the haze of tobacco\nsmoke, mingling with the scent of freshly printed\nmagazines and the sound of clearing throats. I felt\nterribly uneasy. Boarding the train bound for the\nImperial Capital while clutching my bag felt strangely\nsurreal. \"It's just like an orbment,\" Carnelia said,\npressing a white handkerchief to my leg, which had\nbeen torn open by the art. She placed a folded\nmagazine on her knee and tapped it lightly with her\nfinger. It was the Imperial Chronicle, freshly\npublished that morning. A brief article reported",
+    "the suspicious death of a workshop owner in the\nImperial Capital, and for the first time, I learned\nhow old Micht was...\n\n\"We just barely made it,\" Sister Carnelia said,\nslipping the magazine into her coat pocket. \"Five more\nminutes in that place, Toby, and you'd have been on\nyour way to meet Aidios too.\"\n\n\"I don't understand,\" I said, shaking my head. I\nsimultaneously pictured Micht's cold body behind the\ncounter and the lump of metal wrapped in scrap paper.\nWhat exactly was this thing? And why was I risking my\nlife for it?",
+    "\"It's an Artifact,\" she replied, to which I snorted\ndismissively. \"An ancient relic? I've smuggled plenty\nof those before.\" Artifacts were remnants of ancient\ncivilizations, mysterious devices resembling orbments.\nThey were popular among nobles as antiques, and\namong the stolen goods I'd smuggled, there were many \nthat were deemed relics.\n\nAn announcement of our arrival echoed through\nthe train, and Sister Carnelia again crossed her legs.\n\"The Jaegers are after it, and the Church sent me. I'm\nhere to protect both you and keep the artifact from\nfalling into their hands.\" I stared down anxiously at\nthe bag resting at my feet as the train quietly slowed."
+   ],
+   "where": []
   },
   {
    "id": 349,
    "name": "Carnelia - Vol. 8",
    "description": "Volume 8 of a popular novel published in the Kingdom of Liberl.",
    "series": "Carnelia",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "We moved between the seats, concealing ourselves\nbehind the backs of passengers. Every brush of the bag\nagainst my knee heightened my awareness of the relic's\npresence, as if I had accidentally touched another\nperson. Inside that cheap cloth tote was an ancient\nrelic that the Jaegers were desperately pursuing.\n(Micht, you old fool! This was way too much for us to\nhandle.) I closed my eyes and called out to Carnelia,\n\"Are we heading straight to the church once we get\noff?\"\n\n\"Yes, that's the plan,\" she answered, her gaze\ncasually drifting toward the window. \"It's the only way\nyou'll survive.\" The morning station was bustling with",
+    "arriving trains and packed with passengers. The sky\nhung in its usual pale gray, and everyone stood\nmotionlessly on the platform, collars turned up,\nhuddled together like waterfowl on a winter mudflat.\n\n\"No pushing me down the stairs this time, got it?\" I\nmuttered.\n\n\"Not this time,\" she replied with a hint of mischief.\n\"Though if there were more of you, I'd seriously\nconsider it.\"\n\nApparently, the number of people awaiting our arrival\nhad significantly increased. \"I don't like our odds,\"",
+    "she whispered into my ear. \"We can't leave through the\nticket gate.\" We stepped out of line, pushed open the\ndoor opposite the platform, and jumped down onto the\nrailroad tracks. The frigid wind of the Imperial\nCapital blew unhindered along the tracks.\n\n We slipped between train cars and pressed ourselves\ninto the shadows of a large freight car. On the cargo\nplatform, workers busily unloaded containers. For a\nsmuggler, sneaking in and out of a station building was\nchild's play. I showed my ticket and approached one of\n the workers, spinning my usual tale about a celebrity\nand their manager. Midway through my explanation, I\ngestured toward the Sister.",
+    "She struck a graceful pose, flashing a seductive smile.\nThough she claimed to be an opera singer, she looked\nmore like a barroom diva. Still, the workers gladly let\nus pass. \"You've got real talent, Toby,\" she said as we\nhurried through the warehouse district. \"You should\nseriously consider a career change.\"\n\n\"Again with the bracer stuff?!\" I joked. Expecting her\nto dismiss the idea, I turned the question back on her.\n\"If you're so in love with the idea of being a bracer,\nwhy don't you become one?\"\n\nWe stopped in front of a wire fence at the edge of the\ndistrict. \"Don't be ridiculous,\" she laughed, shifting",
+    "aside a drainage cover. \"They'd shoot me dead the\nmoment I stepped foot in the guild.\" Below, we entered\na winding stone tunnel that stretched endlessly beneath\nthe Imperial Capital.\n\nAs we crawled forward, faint beams of light filtered\ndown from the street gutters above, illuminating our\npath like scattered streetlamps. People's shoes passed\nright above our noses, yet no one noticed us. I gazed\nlongingly at the world above, just beyond the thin\npaving stones. Jaegers, artifacts, sudden and senseless\ndeath. Things I'd never even considered now seemed to\nbe closing in around me.",
+    "Eventually, the seemingly endless tunnel opened into a\nhigh-ceilinged, stone-built sewer. \"We'll take this\nroute to get close to the cathedral,\" Sister Carnelia\nsaid, raising an eyebrow and pointing upward. \"It\nshould be safer than going above ground.\"\n\"But what if they attack the church?\" I asked, the\nsound of splashing water echoing from somewhere afar.\n\nCarnelia grabbed my hand and stepped forward into the\nconsuming darkness. \"Don't worry, Toby,\" she said\nreassuringly. \"Faith isn't the only thing protecting\nthe church.\""
+   ],
+   "where": []
   },
   {
    "id": 350,
    "name": "Carnelia - Vol. 9",
    "description": "Volume 9 of a popular novel published in the Kingdom of Liberl.",
    "series": "Carnelia",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "The flickering of a dying orbal lamp cast thin streaks\nof light across the filthy water. Sister Carnelia\ndashed past, leaving only the sound of rushing air in\nher wake. Breathless, I chased after her shadow as it\nstretched diagonally into the distant darkness. Without\nslowing down, Carnelia and I ran across the\nmoss-covered stone pavement, heading for the Septian\nChurch cathedral.\n\nAbove ground, the distance from the railway station to\nthe cathedral spanned about three city blocks. If we\ncould climb up through the drainage channel beyond\nthe water-level control gate, we'd emerge in the plaza\nin front of the cathedral. In the distance, another orbal",
+    "lamp flickered into view. Sister Carnelia glanced back\nat me and extended her right arm, signaling that we\nwould turn right at the next corner. She then rolled\nher shoulders, preparing—for what, I didn't know.\nPerhaps Sister Carnelia already saw what awaited us.\nBeneath the flickering glow, her figure vanished around\nthe corner.\n\nOne, two, three. Three dull thuds echoed rapidly,\nfollowed by something splashing into the water. As I\nrounded the corner, two men sprawled awkwardly on\nthe ground came into view, forcing me to instinctively\ndodge to the side of the path. Ahead of me, Carnelia\ncontinued running at her usual pace, as if nothing had　",
+    "happened.\n\n\"It's Carnelia!\" A furious shout erupted from behind,\ncausing me to turn around. One of the men lying on the\nground opened his bloodied mouth and screamed,\n\"Carnelia's here!\" Sister didn't even glance back.\n\n\"Looks like they're serious,\" she said, her eyes fixed\non an empty point in the air. \"Were those men back\nthere your former comrades?\"\n\nCarnelia turned her reddish-brown eyes toward me. I\nnodded, deciding not to press the matter. I simply kept\nmoving forward, watching the shadows at my feet shift",
+    "beneath the orbment lamp's glow.\n\n\"Do you remember the woman I fought at the inn?\"\nCarnelia suddenly asked. \"The reason I quit being a\nmercenary was because I didn't want to die like that.\"\nI glanced up at her profile. \"I didn't want to\ndisappear like that...\" Sister repeated softly. \"So, if\nI'm going to die anyway— I want to fight for\nsomething, leave proof that I lived...\"\n\nFeeling an indescribable sense of dread, I continued\nrunning alongside her. Suddenly, between my breaths, I\nthought I heard a faint splash behind us and quickly\nturned around. \"Toby, you noticed it too, didn't you?\"",
+    "She gradually slowed her pace, eventually coming to a\nhalt. \"Their reinforcements are catching up...\"\n\nWe reached an intersection where two waterways\ncrossed. Across the wide, foul-smelling current, the\ndimly lit gate was visible. Leaning against the damp\nbrick wall, I paused to catch my breath.\n\n\"They're probably waiting to ambush us...\" she said,\nglaring at the opposite bank. Then, she cast a wary\nglance behind us. \"But we don't have time for a\ndetour.\"\n\nShe inhaled deeply two or three times, her breaths",
+    "sharp and controlled. With sweaty palms, I grasped my\norbment tightly and secured my bag's strap around my\nwrist. After quickly checking her shoes as usual, she\nstraightened her posture.\n\nHolding our breath, we plunged headlong into the dark,\nsticky current."
+   ],
+   "where": []
   },
   {
    "id": 351,
    "name": "Carnelia - Vol. 10",
    "description": "Volume 10 of a popular novel published in the Kingdom of Liberl.",
    "series": "Carnelia",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "Sister Carnelia dashed toward the opposite bank,\ngliding swiftly over the water, and leaving dark spray\nin her wake. In an instant, she was far ahead of me.\nFrom the distant gate, flashes of arts magic tore\nthrough the air in rapid succession, but none reached\nher. Instead, they blasted apart the sludge at the\nbottom of the waterway, sending shockwaves pounding\nagainst my body. Dodging the last strike with a\ngraceful leap, Sister landed on the shore at\nterrifying speed. Vaulting over the sandbag\nwall, she whipped her arms around fluidly, collapsing\nthe Jaegers in one fell strike. Her arms spun swiftly\nlike windmills, faster than any blade. Striking from\nunimaginable angles, her hands pierced throats,",
+    "severed arteries, and withdrew just as quickly. By the\ntime I finally reached the stone pavement, she stood\nalone, the only figure still on her feet.\n\n\"Up ahead, climb the ladder to reach the cathedral,\"\nCarnelia said. She waved her hand, flinging off\ndroplets of blood like a child who had dirtied herself\nbut had forgotten her handkerchief, her eyes sparkling\nin the lingering thrill of battle.\n\n\"Reinforcements are coming. Let's hurry.\" The low\nsound of footsteps splashing through water was already\nclose enough to hear clearly. Stepping over the bodies\nof the fallen Jaegers, we headed toward the dried-up",
+    "canal. Bracing myself against the wet stones, I\nducked beneath the half-open sluice gate. As a droplet\nsplashed onto the back of my neck, I paused, noticing\na whirring sound above me, the unmistakable noise of\nan orbment powering arts.\n\n\"Toby!\" A flash of white filled my vision. I thought I\nheard Carnelia's voice, yet at the same moment, I felt a\nhand reach out from somewhere, grabbing my shoulder\nand yanking me backward. I was pulled clear just as the\nmagic exploded against the stones. The deafening roar\npummeled my entire body as I crashed to the ground,\nlanding hard on my back.\nI flipped over onto my stomach, choking on filthy water",
+    "as I raised my head. Through the swirling dust, I saw\nthe sluice gate, now billowing thick clouds of debris.\nLike something from a nightmare, Jaegers burst forth\nfrom within, blades gleaming in their hands. I struggled\nin the mud, watching helplessly as their faces drew\nnearer, leaping forward to strike me down.\n\nInstinctively, I rolled to the side, narrowly evading a\nsword slash, then blocked the next strike with my bag.\nThe fabric tore silently, sending the wrapped bundle of\nold paper tumbling onto the stones. My fingers\ndesperately reached out for my orbment, but felt only\nuseless chains. One mercenary fixed his eyes on my\nthroat, raising his long sword high.　",
+    "Suddenly, a shadow appeared behind him: Carnelia.\nHer hand moved effortlessly, and the man vanished,\nleaving only his sword clattering to the ground. With a\nsharp ringing sound, she dropped to one knee.\n\n\"I'm sorry, Toby,\" she murmured, eyes downcast as\ntrails of blood ran down her cheeks.\n\"Perhaps the Goddess calls for you too,\" she said\nsoftly, rising once more. Her fluttering coat was torn\nto shreds, damaged from the arts attacks earlier. She\nmust have shielded me from it. Frothy, red blood\nseeped from her chest.\n\nPicking up the fallen artifact from the ground, I peeled",
+    "away the soaked paper and grasped the cold metal\ntightly against my orbment. The Jaegers no longer\nadvanced; instead, they stood shoulder-to-shoulder,\nblades drawn, blocking the path to the gate.\n\nAs Sister Carnelia let out a wordless battle cry, I\nactivated my orbment. Just as I unleashed my art, a\nscorching blade grazed my cheek. Immediately, I was\nshoved aside, falling forward onto the ground. Above\nme, I saw Sister Carnelia's back. Her right arm fell limp,\nhanging uselessly from her shoulder.\n\nShe tilted her head downward slightly, and collapsed\nbefore me, sliding gently to the ground. I caught her in",
+    "my arms, blasting away an attacking Jaeger with an\nart. But I knew that was the end. Countless swords\nglared at us menacingly.\n\nRaising my right hand, still gripping the activated\norbment, I shielded us as best as I could. The blades\nsliced through the air, and I closed my eyes, awaiting\nthe blow.\n\nAnd yet... Behind the darkness of my eyelids, an endless\nexpanse of white began to unfold..."
+   ],
+   "where": []
   },
   {
    "id": 352,
    "name": "Carnelia - Vol. 11",
    "description": "The last volume of a popular novel published in the Kingdom of Liberl.",
    "series": "Carnelia",
-   "chapter": 1
+   "chapter": 1,
+   "subtitle": null,
+   "pages": [
+    "Swallowed by a world of white, I was suddenly spat \non solid ground, tumbling downward. Warm\nearth-scented sunlight met my fingertips; heaven's floor\nfelt like cobblestones beneath my hands. As I groped\naround, my fingers brushed against coarse hair. It\nseemed Sister Carnelia had also joined me on this\n\"journey to Aidios.\" A warm feeling welled deep within\nmy chest, and I sprawled out, letting my body relax.\n\nIt was then I sensed movement around me. Someone\nappeared to be peering closely at my face. As my vision\nadjusted, I saw a young girl smiling gently. (She's far\ntoo young to be the Goddess Aidios...) At that moment,\na bell chimed overhead, sounding exactly like the",
+    "cathedral's hourly ring. Confused, I sat up, finally\nawakening from my dream. Anxiously glancing around\nlike a startled pigeon, I noticed curious onlookers. Their\neyes gathered on me, a silent weight pressing in from\nall sides.\n\nFamiliar streets stretched before me, familiar sounds\nechoing in the distance, and familiar scents riding the\nbreeze. There could be no mistake: I stood once again\nin the plaza before the cathedral, at the heart of the\nImperial Capital. I opened my right hand and looked\ndown at the lump of metal Micht had placed in my care.\nOn the Artifact, golden threads of light coiled across its\nsurface, like veins pulsing with a quiet, ancient life.　",
+    "I remembered the Sister's words: \"It's alive.\" As the\nglow slowly dimmed, I held it tighter.\n\nLeaning against each other for support, we walked\ntoward the towering cathedral. Overhead, the stained\nglass wings of the Goddess Aidios shimmered in the\nsun, stretched wide in silent vigil. What happened next\nunfolded with mechanical precision. The bloodstained\nrelic, the very Artifact Sister Carnelia had risked\neverything to protect, was handed over to His Eminence\nthe Cardinal, who received us at the cathedral gates.\nWithout a word, he turned and disappeared with it\nbehind massive, sealed doors.",
+    "Inside, the grand hall filled quickly. Representatives\nof the Imperial family, powerful nobles, and\nhigh-ranking officers of the Imperial Army gathered,\nvoices hushed, movements sharp, as they launched into\nceaseless negotiations. In the haze of political\nscheming, even the seasoned mediators dispatched by\nthe Bracer Guild found themselves worn thin. Through\nit all, I remained at Sister Carnelia's side. She lay\non a church pew, her breaths shallow, as the real\nsisters gently removed her coat and carefully cut away\nthe blood-soaked garments clinging to her body.\nBeneath them, to everyone's surprise, was chainmail\nhidden under her robes. The discovery left the sisters\nin disbelief.　",
+    "By the next day, the noble who had orchestrated the\nJaeger attack finally conceded. He agreed to a\nsettlement in exchange for an estate, and the Artifact\nwas placed under the protection of the Church.\nAs for me? I was handed a bag heavy with hush money\nand promptly sent off to the Republic, an elegant way\nof sweeping me aside. The Bracers assigned to escort\nme were none other than Pavel and Clay.\nJust before our departure, without explanation, they\nbrought me to her.\nShe was awake. We spoke for only a few moments,\nsimple words between us. But as I turned to leave, she\nreached out silently and offered me her hand.",
+    "\"Ein. My name is Ein.\"\nI clasped her pale hand, unblemished by the world,\nwith quiet resolve.\n\nThree years have passed since that moment.\nAnd now, today, her name stares back at me from the\npages of the Imperial Chronicle.\n\"Ein Selnate\". A short article follows:\n\"Early yesterday morning, found dead under mysterious\ncircumstances in the Imperial Capital. The body bore\nnumerous external injuries. During her lifetime, the\ndeceased was involved in charitable activities through\nthe Septian Church, saving countless lives across the\nland.\"",
+    "As I reached the final line, an image pierced my\nthoughts—her lying motionless in the street, her\nblood-streaked face, so hauntingly serene. And despite\neverything—despite the horror—she wore a faint smile.\n\nI tightly rolled up the magazine and gently touched the\nbracer emblem gleaming on my chest. Nearly two years\nhave passed since I'd followed Sister's advice and\nchosen this path. At last, I grew comfortable using\nmy real name.\n\"Toby...\"\nSister's soft whisper echoed gently in my ears. But I\nwas no longer Toby. Not really. I pressed my forehead\nagainst the cold, fogged-up window. In my memories,",
+    "Sister's eyes sparkled like carnelia gems, her coat\nfluttering gracefully as she vanished into the shadows.\n\nSlowly, I opened my eyes and stared out the window.\nOutside, the lights of the Imperial Capital melted into\na hazy red blur, gradually fading into the pale white\nmist."
+   ],
+   "where": []
   }
  ]
 }

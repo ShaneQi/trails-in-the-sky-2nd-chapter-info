@@ -132,10 +132,12 @@ export function parseSave(buf) {
     parties.push(members);
   }
 
-  const items = [];
+  const items = [], everObtained = new Set();
   for (let id = 0; id < 5000; id++) {
     const n = dv.getUint16(OFF.inventory + id * 4, true);
+    const flags = dv.getUint16(OFF.inventory + id * 4 + 2, true);
     if (n) items.push({ id, count: n });
+    if (flags & 1) everObtained.add(id);   // set the first time the item is obtained; never cleared
   }
 
   let scenarioFlags = 0;
@@ -164,7 +166,7 @@ export function parseSave(buf) {
     mira: u32(OFF.mira), medals: u32(OFF.medals),
     sepith: Array.from({ length: 8 }, (_, k) => u32(OFF.sepith + k * 4)),
     map: cstr(OFF.map, 32),
-    activeParty: u32(OFF.activeParty), parties, characters, items,
+    activeParty: u32(OFF.activeParty), parties, characters, items, everObtained,
     quests, questsImported: parseQuests(dv, OFF.questsImported).length, questsFC: parseQuests(dv, OFF.questsImported),
     scenarioFlags, monstersRecorded, fishTypesCaught,
     fishCaught: Array.from({ length: 4 }, (_, k) => u32(OFF.fishCounts + k * 4)),

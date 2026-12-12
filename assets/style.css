@@ -120,3 +120,6 @@ details.card summary { cursor: pointer; font-weight: 600; }
 .ing { margin: 0; padding-left: 1rem; white-space: nowrap; }
 .tags .tag { display: inline-block; margin: 0 .25rem .25rem 0; }
 .dish .small { margin-top: .25rem; }
+h3.series { margin: 1.5rem 0 .25rem; }
+.page { border-top: 1px solid var(--line); margin-top: .75rem; padding-top: .5rem; }
+.page-no { font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
