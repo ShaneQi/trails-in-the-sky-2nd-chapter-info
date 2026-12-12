@@ -55,7 +55,7 @@ export async function render(root) {
     return h('tr', { class: save && opened(c) ? 'row-done' : null },
       h('td', { class: 'nowrap' }, h('div', { class: 'name' }, label(c)), c.spot && c.spot !== c.place ? h('div', { class: 'small muted' }, c.spot) : null, kind),
       h('td', {}, itemList(c.items)),
-      h('td', { class: 'small' }, c.alt
+      h('td', {}, c.alt
         ? itemList(c.alt)
         : h('span', { class: 'muted' }, '—')),
       save ? h('td', {}, opened(c) ? tag('Opened', 'status-done') : tag('Not opened')) : null);
