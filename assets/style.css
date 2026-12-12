@@ -123,3 +123,11 @@ details.card summary { cursor: pointer; font-weight: 600; }
 h3.series { margin: 1.5rem 0 .25rem; }
 .page { border-top: 1px solid var(--line); margin-top: .75rem; padding-top: .5rem; }
 .page-no { font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+
+/* items */
+.items .item-cell { min-width: 16rem; }
+.items .desc { font-size: .85rem; color: var(--muted); white-space: pre-line; margin-top: .15rem; }
+.items .stat-tags { display: flex; flex-wrap: wrap; gap: .3rem; margin-bottom: .25rem; }
+.items .stat-tags .tag + .tag { margin-left: 0; }
+.items .effect { font-size: .88rem; }
+.items .price { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }

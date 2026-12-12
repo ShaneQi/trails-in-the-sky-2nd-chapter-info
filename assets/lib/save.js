@@ -120,6 +120,7 @@ export function parseSave(buf) {
       slot: i, id, level: u32(o + 4), exp: u32(o + 8),
       hp: [u32(o + 0x0C), u32(o + 0x10)], ep: [u32(o + 0x14), u32(o + 0x18)], cp: [u32(o + 0x1C), u32(o + 0x20)],
       crafts: u16s(0x16C, 16), arts: u16s(0x18C, 80),
+      quartz: Array.from({ length: 7 }, (_, k) => u32(o + 0x22C + k * 4)).filter(Boolean),
       slotLevels: Array.from({ length: 7 }, (_, k) => u32(o + 0x248 + k * 4)),
       equipment: Array.from({ length: 10 }, (_, k) => u32(o + 0x264 + k * 4)).filter(Boolean),
     });
