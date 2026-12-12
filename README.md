@@ -16,6 +16,7 @@ No build step: plain HTML, CSS and ES modules, so it runs on GitHub Pages as is
 | Items | `data/item_catalog.json` (1382 `t_item` rows; stats, effect text from `t_itemhelp`, price; via the context repo's `tools/items.js`); owned counts from inventory + equipment + set quartz |
 | Fish | `data/fish.json` (26, `t_minigame_fishing` FishInfo/FishingSpot/bait/rod tables, `t_place` names; built by the context repo's `tools/fish_site.js`); caught count, best length and Rank A from the save's fish records |
 | Treasure Chests | `data/treasure_chests.json` (566, `t_tbox` `TBoxParam` + `t_place` names; context repo `tools/tboxes.js`); opened = save scenario flag 1500 + table row, total from global work 57 |
+| Combat Handbook | `data/combat_handbook.json` (414 enemies, `t_notemenu` `NoteMonsRecordData` + `t_status` `StatusParam`: base-level stats, elements, status efficacy, sepith, drops); recorded entries and max level seen from the save's enemy notebook, counter = global work 51 (410) |
 | Rewards | `data/reward_objectives.json` (222, `t_achievement` AchievementTableData); progress from save global work + reward flags |
 | My Save | the user's own save, parsed in the browser; names from `data/characters.json` (`t_name`) and `data/items.json` (`t_item`) |
 

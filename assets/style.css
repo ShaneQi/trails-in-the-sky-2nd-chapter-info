@@ -136,3 +136,19 @@ h3.series { margin: 1.5rem 0 .25rem; }
 .chests td.nowrap { white-space: nowrap; }
 .chests .tag.monster { color: #b03a2e; border-color: #b03a2e; display: inline-block; margin-top: .25rem; }
 .chests tr.row-done td { background: rgb(46 139 87 / .08); }
+
+/* combat handbook */
+.mons .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.mons .mon-cell { min-width: 15rem; }
+.mons td.tags { min-width: 9rem; }
+.mons td { padding-left: .5rem; padding-right: .5rem; }
+.mons .desc { font-size: .82rem; color: var(--muted); margin-top: .15rem; }
+.mons .ing { white-space: normal; min-width: 9rem; }
+.mons .tag.strong { font-weight: 600; }
+.mons .tag.immune { opacity: .55; text-decoration: line-through; }
+.mons .small-tag { font-size: .7rem; margin-left: .4rem; }
+.mon-details { margin-top: .35rem; }
+.mon-details summary { cursor: pointer; color: var(--accent); font-size: .82rem; }
+.mon-grid { display: grid; gap: .6rem; margin-top: .4rem; }
+.mon-grid h4 { margin: 0 0 .25rem; font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.mon-stats { display: grid; grid-template-columns: repeat(4, minmax(4rem, 1fr)); gap: .35rem .75rem; }
