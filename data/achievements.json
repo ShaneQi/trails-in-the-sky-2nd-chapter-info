@@ -1,5 +1,5 @@
 {
- "source": "t_achievement.tbl (PlayRecordData + AchievementTableData) from table_en.pac, Steam ids from sora_2nd.exe; game build 26290169",
+ "source": "t_achievement.tbl (PlayRecordData + AchievementTableData) from table_en.pac, Steam ids from sora_2nd.exe; game build 26290169; unlock records = scenario flags 900+index, BP = global work 18, difficulty = global work 10",
  "count": 49,
  "achievements": [
   {
@@ -659,6 +659,60 @@
    "descriptionLocked": "Complete the Final Chapter: Trails in the Sky.",
    "hidden": true,
    "grade": 2
+  }
+ ],
+ "bracerRanks": [
+  {
+   "name": "Rank G",
+   "bp": 0
+  },
+  {
+   "name": "Rank G+",
+   "bp": 15
+  },
+  {
+   "name": "Rank F",
+   "bp": 30
+  },
+  {
+   "name": "Rank F+",
+   "bp": 50
+  },
+  {
+   "name": "Rank E",
+   "bp": 80
+  },
+  {
+   "name": "Rank E+",
+   "bp": 120
+  },
+  {
+   "name": "Rank D",
+   "bp": 160
+  },
+  {
+   "name": "Rank D+",
+   "bp": 200
+  },
+  {
+   "name": "Rank C",
+   "bp": 240
+  },
+  {
+   "name": "Rank C+",
+   "bp": 280
+  },
+  {
+   "name": "Rank B",
+   "bp": 320
+  },
+  {
+   "name": "Rank B+",
+   "bp": 360
+  },
+  {
+   "name": "Rank A",
+   "bp": 450
   }
  ]
 }

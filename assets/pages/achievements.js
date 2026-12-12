@@ -1,6 +1,6 @@
 import { h, progressCell } from '../lib/dom.js';
 import { getSave, progressOn } from '../lib/store.js';
-import { achievementProgress } from '../lib/achievement-progress.js';
+import { achievementProgress, unlockedInSave } from '../lib/achievement-progress.js';
 
 const GRADE = ['Grade 0', 'Grade 1', 'Grade 2', 'Grade 3'];
 
@@ -28,14 +28,14 @@ export async function render(root) {
   search.addEventListener('input', () => { q = search.value.trim().toLowerCase(); draw(); });
 
   function row(a) {
-    const veiled = a.hidden && !revealed.has(a.id) && !q;
+    const veiled = a.hidden && !revealed.has(a.id) && !q && !(save && unlockedInSave(save, a.no - 1));
     const text = veiled
       ? h('button', { type: 'button', class: 'link', onclick: () => { revealed.add(a.id); draw(); } }, 'Hidden achievement: show spoiler')
       : a.description;
     return h('tr', {},
       h('td', { class: 'num' }, String(a.no)),
       h('td', {}, h('div', { class: 'name' }, veiled ? '???' : a.name), h('code', { class: 'apiname' }, a.id)),
-      h('td', {}, text, save && progressCell(achievementProgress(a, save, ro.objectives))),
+      h('td', {}, text, save && !veiled && progressCell(achievementProgress(a, save, { all: list, objectives: ro.objectives, ranks: data.bracerRanks }))),
       h('td', {}, h('span', { class: `tag grade-${a.grade}` }, GRADE[a.grade] ?? `Grade ${a.grade}`),
         a.hidden ? h('span', { class: 'tag' }, 'Hidden') : null),
     );
@@ -52,7 +52,7 @@ export async function render(root) {
   root.append(
     h('h2', {}, 'Achievements'),
     h('p', { class: 'lead' }, `All ${list.length} Steam achievements, in the game's own order and words.`),
-    save ? h('p', { class: 'note' }, 'Showing progress from your save. Steam keeps the real unlock state; this is what the save itself records.') : '',
+    save ? h('p', { class: 'note' }, `Your save has ${list.filter(a => unlockedInSave(save, a.no - 1)).length} of ${list.length} achievements unlocked. The game records each unlock in the save, so this is exact; the rest show progress.`) : '',
     h('div', { class: 'toolbar' }, search, chips),
     count,
     h('div', { class: 'table-wrap' }, h('table', {},
