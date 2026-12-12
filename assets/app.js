@@ -12,6 +12,7 @@ const TABS = [
   { id: 'cooking', title: 'Cooking', load: () => import('./pages/cooking.js') },
   { id: 'items', title: 'Items', load: () => import('./pages/items.js') },
   { id: 'fish', title: 'Fish', load: () => import('./pages/fish.js') },
+  { id: 'chests', title: 'Treasure Chests', load: () => import('./pages/chests.js') },
   { id: 'rewards', title: 'Rewards', load: () => import('./pages/rewards.js') },
   { id: 'my-save', title: 'My Save', load: () => import('./pages/my-save.js') },
 ];

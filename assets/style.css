@@ -131,3 +131,8 @@ h3.series { margin: 1.5rem 0 .25rem; }
 .items .stat-tags .tag + .tag { margin-left: 0; }
 .items .effect { font-size: .88rem; }
 .items .price { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+/* Treasure Chests */
+.chests td .small { margin-top: .15rem; }
+.chests td.nowrap { white-space: nowrap; }
+.chests .tag.monster { color: #b03a2e; border-color: #b03a2e; display: inline-block; margin-top: .25rem; }
+.chests tr.row-done td { background: rgb(46 139 87 / .08); }
